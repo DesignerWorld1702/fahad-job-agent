@@ -5,7 +5,7 @@ Automated job discovery, matching, application preparation and tracking for Faha
 ## Current pipeline
 
 GitHub Actions (runs while the PC is off)
-→ public job discovery
+→ rotating worldwide public job discovery across 55 configured markets\n→ direct employer careers/contact-page recruitment email discovery
 → Pakistan + international relocation/sponsorship + remote/FlexJobs search
 → optional signed-in Facebook + Instagram discovery through TinyFish
 → duplicate filtering
@@ -26,7 +26,7 @@ GitHub Actions (runs while the PC is off)
 - Company career pages
 - Google job/news-indexed public listings
 - Pakistani job boards and public vacancy pages
-- International public listings
+- International public listings across 55 configured markets, rotated across scheduled runs\n- Direct employer careers, jobs, recruitment, HR, talent and contact-page email discovery (public pages only)
 - FlexJobs publicly indexed listings (membership/login-protected applications remain manual)
 - Remote-first and work-from-home vacancies in Pakistan and internationally
 - Publicly indexed Facebook and Instagram hiring posts
@@ -93,7 +93,7 @@ The workflow runs automatically twice daily (10:00 AM and 6:00 PM Pakistan time)
 
 - `config/profile.json` — master profile and account sources
 - `config/job_preferences.json` — job targeting rules
-- `src/job_search.py` — public job discovery
+- `src/job_search.py` — rotating worldwide public job discovery\n- `src/company_contact_discovery.py` — bounded same-site careers/contact-page email discovery
 - `src/social_media_search.py` — optional authenticated Facebook/Instagram discovery via TinyFish
 - `src/job_matcher.py` — CV selection and scoring
 - `src/application_generator.py` — tailored application content
