@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T13:59:46.227716+00:00",
+  "generated_at": "2026-11-30T06:00:44.636276+00:00",
   "recent_window_days": 20,
   "salary_preference_pkr": 70000,
   "company_size_policy": "Do not reject small, local, startup, newly established, or lesser-known employers merely because of company size. Also actively target established national companies and international multinationals.",
@@ -22,17 +22,7 @@
       "source": "Rozee.pk",
       "match_score": 65,
       "cv": "graphic_designer_cv",
-      "query": "site:rozee.pk \"Graphic Designer\" Pakistan"
-    },
-    {
-      "title": "Graphic Designer & Video Editor Intern Job, Lahore, Techinoid - Rozee.pk",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQckVLckl1QWk2N0Nxam0wME44N2pkVWpuaTNPdWU4X3RzOWNsM1dwU2RDWDRmREdLSEVwVW1OYV9LVE5fUlM1am1hN1dCT0NKWVIxWE5mLVpiTFMxampxQndkeUI3cDlDYkkxREdQWjhHTmtkRXhCU3MxN2ktMHFudlh3OG1DNjQ?oc=5",
-      "published": "Wed, 11 Nov 2026 08:00:00 GMT",
-      "description": "Graphic Designer & Video Editor Intern Job, Lahore, Techinoid &nbsp;&nbsp; Rozee.pk",
-      "source": "Rozee.pk",
-      "match_score": 65,
-      "cv": "graphic_designer_cv",
-      "query": "site:rozee.pk \"Graphic Designer\" Pakistan"
+      "query": "site:rozee.pk \"Graphic Design\" Pakistan"
     },
     {
       "title": "Data Entry & Administrative Assistant Job, Faisalabad, Hwits - Rozee.pk",
@@ -43,6 +33,16 @@
       "match_score": 65,
       "cv": "business_computer_cv",
       "query": "site:rozee.pk \"Administrative Assistant\" Pakistan"
+    },
+    {
+      "title": "Graphic Designer & Video Editor Intern Job, Lahore, Techinoid - Rozee.pk",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQckVLckl1QWk2N0Nxam0wME44N2pkVWpuaTNPdWU4X3RzOWNsM1dwU2RDWDRmREdLSEVwVW1OYV9LVE5fUlM1am1hN1dCT0NKWVIxWE5mLVpiTFMxampxQndkeUI3cDlDYkkxREdQWjhHTmtkRXhCU3MxN2ktMHFudlh3OG1DNjQ?oc=5",
+      "published": "Wed, 11 Nov 2026 08:00:00 GMT",
+      "description": "Graphic Designer & Video Editor Intern Job, Lahore, Techinoid &nbsp;&nbsp; Rozee.pk",
+      "source": "Rozee.pk",
+      "match_score": 65,
+      "cv": "graphic_designer_cv",
+      "query": "site:rozee.pk \"Graphic Designer\" \"Lahore\""
     },
     {
       "title": "Executive Officer- Business Coordinator Job, Karachi, EFU Life Assurance Ltd. - Rozee.pk",
@@ -62,7 +62,7 @@
       "source": "Rozee.pk",
       "match_score": 65,
       "cv": "graphic_designer_cv",
-      "query": "site:rozee.pk \"Graphic Designer\" Pakistan"
+      "query": "site:rozee.pk \"Graphic Designer\" \"Karachi\""
     },
     {
       "title": "Graphic Designer & Video Editor Job, Rawalpindi, SP Builders - Rozee.pk",
@@ -115,6 +115,16 @@
       "query": "site:rozee.pk \"Operations Coordinator\" Pakistan"
     },
     {
+      "title": "Graphic Designer and Social Media Content Manager Job, Lahore, Career Advisory Service - Rozee.pk",
+      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxQdUdyUS03VGpfVGNkMnVFaWFRMkQ2WE00eHl6czhETS1TX0pMZEFmYkFEWTFxTy1MVlNQZDNrRy11V3Mtdkdnam5RbkhWbXVaSFNJQWxyeExsSTNQVUVTbUVHVU52X1JoRlBjZ3huS0dueWFEYmZSbDdRLVRJUndUczJTRnNndVZndDBDcTFxY3Q1dHR4MUtpWW9lTnFteEJYNnhfMjZZX041ZS1IUkI2RTdsaEp1d3Q5VlFFYUpCVURkRHVoV0JRS3F0VktGUnBmU0N1c3Y2UXk0T19EdENYLXFzakhUZVg2ZjkzRVNtWExyV2syblVwQW1WdTJMTzhuc2R3MERlMmR1ZjA4YXNLTk1ta0tjUjZHYXI3WklwLWZ6d2tIWGhoai1Id0hCWEVDcG1iVQ?oc=5",
+      "published": "Sun, 29 Nov 2026 23:43:21 GMT",
+      "description": "Graphic Designer and Social Media Content Manager Job, Lahore, Career Advisory Service &nbsp;&nbsp; Rozee.pk",
+      "source": "Rozee.pk",
+      "match_score": 65,
+      "cv": "graphic_designer_cv",
+      "query": "site:rozee.pk \"Graphic Design\" Pakistan"
+    },
+    {
       "title": "Graphic Designer Job, Lahore, Urban Developers (A Chartered Town Planner) - Rozee.pk",
       "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPVkdBTFVsOFZrVHRlUFNyZGRyaFM2Y3RHTG1UT3ZVQW9oazFHUHIwMmM5cTFVdmprYkVUNUczcTdNRmM3MHZxTmFsYVMzdHpSc1VTOHdwOUdYQk1DU25GaXZOSGxFdi1iS3QwcmVlanN5WnEwNV9fYWpKbWtDRy1Jd3kxbkkzbzhJOFZTMUticzdweVFEMXJqcXNQVWlGaUNDVFc0RHBEdVR3NzZGODREeWpRUW9lRUtkbzZJcE9OSTg3SHZYa1pMRUpJdjBBRlZhaUtTVGJRaXczN3NEMVdqYXRtOWItR0ZVX2RqREhyUGxtY3FTUXZjSHoxbmxXMmw1cGhKamlINl9zSEFEaUFPOURWNG5qeWJIVjdtYi13MU4?oc=5",
       "published": "Sat, 28 Nov 2026 09:01:49 GMT",
@@ -122,7 +132,7 @@
       "source": "Rozee.pk",
       "match_score": 65,
       "cv": "graphic_designer_cv",
-      "query": "site:rozee.pk \"Graphic Designer\" Pakistan"
+      "query": "site:rozee.pk \"Graphic Designer\" \"Lahore\""
     },
     {
       "title": "GRAPHIC DESIGNER & VIDEO Editor Job, Gujranwala, Waqas Electronics - Rozee.pk",
@@ -167,7 +177,7 @@
     {
       "title": "Graphic Designer & Social Media Manager Job, Islamabad, Islamabad Chamber of Commerce and Industry - Rozee.pk",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcXJINFBNOW53em9mdzZ6VHpUMFpnbGx5ZWZnMWptMzQ2UGlJWEdwSUltM2Y4UTJKS2FUSmwyN3lTQlpGNkdzRlo0VkZmcGktZnphOWFLNmY1bTlTVEx4SDg3WDl5UDBoZDFCSlZSbkN5c2JfMnIzY0hzX1hMUUNxRDdSb1F1aGoxOFNqcFRya3AwYjhYYVlZM1doY2JsVmJnOWRsdHFWTExmX004M0ZUcWNKZzQ?oc=5",
-      "published": "Fri, 20 Nov 2026 15:10:47 GMT",
+      "published": "Fri, 20 Nov 2026 08:00:00 GMT",
       "description": "Graphic Designer & Social Media Manager Job, Islamabad, Islamabad Chamber of Commerce and Industry &nbsp;&nbsp; Rozee.pk",
       "source": "Rozee.pk",
       "match_score": 65,
