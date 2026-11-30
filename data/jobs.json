@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T12:05:06.945537+00:00",
+  "generated_at": "2026-11-30T12:08:08.978065+00:00",
   "recent_window_days": 20,
   "salary_preference_pkr": 70000,
   "company_size_policy": "Do not reject small, local, startup, newly established, or lesser-known employers merely because of company size. Also actively target established national companies and international multinationals.",
@@ -103,6 +103,16 @@
       "match_score": 65,
       "cv": "business_computer_cv",
       "query": "site:rozee.pk \"Sales Coordinator\" Pakistan"
+    },
+    {
+      "title": "Junior Video Editor & Graphic Designer (Remote - Urgent Hiring) - Indeed",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5lc0RWX3pDQnJHSHhaSzhGRld3VG13X0pyckkyZGsxQ19rTUZsT0xzdGVRNk9CYk9zNlJSZjRja0dzQTFuWW1wU2YySnRkajJidVVxSWtUd2lOdVpjRGc?oc=5",
+      "published": "Thu, 12 Nov 2026 04:16:33 GMT",
+      "description": "Junior Video Editor & Graphic Designer (Remote - Urgent Hiring) &nbsp;&nbsp; Indeed",
+      "source": "Indeed",
+      "match_score": 65,
+      "cv": "graphic_designer_cv",
+      "query": "site:pk.indeed.com \"Graphic Designer\" Pakistan"
     },
     {
       "title": "Graphic Designer and Social Media Content Manager Job, Lahore, Career Advisory Service - Rozee.pk",
