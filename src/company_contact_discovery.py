@@ -12,13 +12,13 @@ QUEUE_PATH = ROOT / "data" / "application_queue.json"
 MAX_JOBS = 100
 MAX_PAGES_PER_JOB = 5
 TIMEOUT = 12
-EMAIL_RE = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}")
+EMAIL_RE = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}")
 CONTACT_HINTS = ("career", "recruit", "talent", "hiring", "hr", "jobs", "contact", "work-with-us", "join-us", "vacanc")
 INVITE_RE = re.compile(
-    r"(?:send|email|submit|share)\\s+(?:your\\s+)?(?:cv|resume|application)|"
-    r"(?:apply|application)\\s+(?:by|via|through|to)\\s+email|"
-    r"email\\s+(?:your\\s+)?(?:cv|resume|application)|"
-    r"send\\s+(?:your\\s+)?application\\s+to\\s+[a-z0-9._%+-]+@",
+    r"(?:send|email|submit|share)\s+(?:your\s+)?(?:cv|resume|application)|"
+    r"(?:apply|application)\s+(?:by|via|through|to)\s+email|"
+    r"email\s+(?:your\s+)?(?:cv|resume|application)|"
+    r"send\s+(?:your\s+)?application\s+to\s+[a-z0-9._%+-]+@",
     re.I
 )
 GENERIC_EMAILS = ("noreply", "no-reply", "donotreply", "example.com")
