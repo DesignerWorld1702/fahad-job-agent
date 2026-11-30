@@ -74,6 +74,9 @@ jobs:
           WEB_AUTO_APPLY_MAX_PER_RUN: "30"
         run: python src/web_apply.py
 
+      - name: Discover public employer careers and recruitment contacts
+        run: python src/company_contact_discovery.py
+
       - name: Yahoo email applications
         env:
           AUTO_EMAIL_ENABLED: "true"
