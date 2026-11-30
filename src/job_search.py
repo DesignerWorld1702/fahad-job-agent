@@ -110,7 +110,7 @@ def build_queries():
     for country in PREF.get("countries", []):
         if country == "Pakistan":
             continue
-        for role in international_roles[:6]:
+        for role in international_roles:
             qs.extend([
                 f'"{role}" "{country}" ("visa sponsorship" OR "visa sponsor" OR relocation OR "overseas applicants")',
                 f'"{role}" "{country}" ("international applicants" OR "foreign applicants" OR "work permit")',
