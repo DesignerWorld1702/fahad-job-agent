@@ -9,9 +9,10 @@ on:
       - ".github/workflows/job-agent.yml"
       - "cvs/**"
   workflow_dispatch:
+  # Run every 2 hours (12 scheduled runs per day). GitHub cron is UTC.
+  # Pakistan time (UTC+5): 01:00, 03:00, 05:00, ... 23:00.
   schedule:
-    - cron: "0 5 * * *"
-    - cron: "0 13 * * *"
+    - cron: "0 */2 * * *"
 
 concurrency:
   group: fahad-job-agent-main
