@@ -293,6 +293,28 @@ def build_queries():
     # Preserve broad international coverage while keeping the run bounded.
     return list(dict.fromkeys(qs))[:250]
 
+def rotate_query_batch(all_queries, limit=250):
+    """Persist a round-robin cursor so bounded runs cover the entire global query set."""
+    state_path = ROOT / "data" / "job_search_state.json"
+    state = {}
+    try:
+        state = json.loads(state_path.read_text(encoding="utf-8")) if state_path.exists() else {}
+    except Exception:
+        state = {}
+    unique = list(dict.fromkeys(all_queries))
+    if not unique:
+        return [], state
+    start = int(state.get("query_cursor", 0)) % len(unique)
+    count = min(limit, len(unique))
+    batch = [unique[(start + offset) % len(unique)] for offset in range(count)]
+    state["query_cursor"] = (start + count) % len(unique)
+    state["query_count_total"] = len(unique)
+    state["last_batch_count"] = len(batch)
+    state_path.parent.mkdir(exist_ok=True)
+    state_path.write_text(json.dumps(state, indent=2), encoding="utf-8")
+    print(f"Global query rotation: {len(batch)} of {len(unique)} queries this run; next cursor {state['query_cursor']}.")
+    return batch, state
+
 def recent_enough(published):
     if not published:
         return True
@@ -392,8 +414,9 @@ def main():
     jobs=[]
     successful_queries=0
     consecutive_service_errors=0
-    queries=build_queries()
-    print(f"Starting {len(queries)} prioritized search queries.")
+    all_queries=build_queries()
+    queries, query_state = rotate_query_batch(all_queries, limit=250)
+    print(f"Starting {len(queries)} rotating global search queries.")
     for q in queries:
         try:
             rss_data=google_news_rss(q)
