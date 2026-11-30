@@ -110,7 +110,7 @@ jobs:
         run: |
           git config user.name "Fahad Job Agent"
           git config user.email "actions@users.noreply.github.com"
-          git add data/jobs.json data/applications.json data/application_queue.json data/sent_applications.json JOB_REPORT.md
+          git add data/jobs.json data/job_search_state.json data/applications.json data/application_queue.json data/sent_applications.json JOB_REPORT.md
           git diff --cached --quiet || git commit -m "Update job matches and application queue"
           git fetch origin main
           # The workflow's generated job data/report are the outputs of this run.
