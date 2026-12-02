@@ -54,7 +54,7 @@ jobs:
 
       - name: Search signed-in Facebook and Instagram (optional TinyFish)
         env:
-          TINYFISH_SOCIAL_SEARCH_ENABLED: ${{ secrets.TINYFISH_SOCIAL_SEARCH_ENABLED }}
+          TINYFISH_SOCIAL_SEARCH_ENABLED: "false"
           TINYFISH_API_KEY: ${{ secrets.TINYFISH_API_KEY }}
           TINYFISH_PROFILE_ID: ${{ secrets.TINYFISH_PROFILE_ID }}
         run: python src/social_media_search.py
