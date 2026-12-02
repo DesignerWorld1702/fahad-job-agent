@@ -288,10 +288,10 @@ def build_queries():
         '"graphic designer" Australia "relocation" "apply"',
         '"graphic designer" Canada "relocation" "apply"'
     ]
-    # Deduplicate and cap the RSS workload so a single run stays practical.
-    # All countries remain represented; broad role variants are prioritized first.
-    # Preserve broad international coverage while keeping the run bounded.
-    return list(dict.fromkeys(qs))[:250]
+    # Deduplicate here, but let rotate_query_batch() enforce the per-run cap.
+    # Keeping the full query pool is essential so the persisted cursor can rotate
+    # across the complete country/role search space instead of only the first 250.
+    return list(dict.fromkeys(qs))
 
 def rotate_query_batch(all_queries, limit=250):
     """Persist a round-robin cursor so bounded runs cover the entire global query set."""
