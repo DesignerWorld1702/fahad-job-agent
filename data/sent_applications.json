@@ -179,6 +179,26 @@
       "score": 65,
       "region": "pakistan",
       "sent_date": "2026-11-28"
+    },
+    {
+      "key": "email|https://news.google.com/rss/articles/CBMiygFBVV95cUxNRktpYUE0QWdTU3dQOHpYSmRoLVA4X1N5N3VsRTRHVGpwOXpSTnpIRWVYSTJfQ2Z3QTVFSjBpdDg5cGdXeWtIVUxVVldZSzJzeE5Fd21mbHk1SFhsc1BtLUxiUmV5TC1leGNiTmd4MXRqbWN6Q3M0cjZEX0dKXy1rTU1aczNLdER4aW9KbDEydEdNUWVrMEU1bGNfWU9vUEt3S2Q5b25aRkVyUFVUc0JPU0xuN2N5S1VLWlZxdWptaVdyTW9ZbGFHSUNn?oc=5|hr@avicennapharmaceuticals.org",
+      "channel": "email",
+      "recipient": "hr@avicennapharmaceuticals.org",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRktpYUE0QWdTU3dQOHpYSmRoLVA4X1N5N3VsRTRHVGpwOXpSTnpIRWVYSTJfQ2Z3QTVFSjBpdDg5cGdXeWtIVUxVVldZSzJzeE5Fd21mbHk1SFhsc1BtLUxiUmV5TC1leGNiTmd4MXRqbWN6Q3M0cjZEX0dKXy1rTU1aczNLdER4aW9KbDEydEdNUWVrMEU1bGNfWU9vUEt3S2Q5b25aRkVyUFVUc0JPU0xuN2N5S1VLWlZxdWptaVdyTW9ZbGFHSUNn?oc=5",
+      "title": "Graphic Designer",
+      "score": 65,
+      "region": "pakistan",
+      "sent_date": "2026-12-03"
+    },
+    {
+      "key": "email|https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KeFYyWi11bE5FUGxrbEFfM3dlVFA4S0k4R2d0NmdNaWRVaVhob09TcG1GNXlrN0ZPTFpmNm0ta040a0xVRklIMlFqNFI5Y1Y3dnc?oc=5|office@doolnews.com",
+      "channel": "email",
+      "recipient": "office@doolnews.com",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KeFYyWi11bE5FUGxrbEFfM3dlVFA4S0k4R2d0NmdNaWRVaVhob09TcG1GNXlrN0ZPTFpmNm0ta040a0xVRklIMlFqNFI5Y1Y3dnc?oc=5",
+      "title": "Graphic Designer",
+      "score": 65,
+      "region": "pakistan",
+      "sent_date": "2026-12-03"
     }
   ]
 }
