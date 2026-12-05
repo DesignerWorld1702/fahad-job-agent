@@ -28,8 +28,8 @@ queue = []
 
 for job in jobs:
     app = by_url.get(job.get("url"), {})
-    emails = app.get("emails", [])
-    phones = app.get("phones", [])
+    emails = list(dict.fromkeys((app.get("emails", []) or []) + (job.get("discovered_contact_emails", []) if job.get("email_application_invited") else [])))
+    phones = list(dict.fromkeys((app.get("phones", []) or []) + (job.get("discovered_contact_phones", []) or [])))
     url = job.get("url", "")
     description = (job.get("description") or "").lower()
     search_context = (job.get("query") or "").lower()
@@ -67,7 +67,11 @@ for job in jobs:
         combined_post_text, re.I
     ))
 
-    if emails and phones and has_whatsapp_signal and whatsapp_opt_in:
+    if job.get("meta_ad_review_only") and not emails and not whatsapp_opt_in:
+        mode = "REVIEW"
+        priority = "manual review of Meta ad and destination required"
+        action = "Open the original Meta advertisement, verify the employer and application instructions, then apply manually. No unsupported or ad-library search page will be auto-submitted."
+    elif emails and phones and has_whatsapp_signal and whatsapp_opt_in:
         mode = "EMAIL_AND_WHATSAPP_READY"
         priority = "email automatic; WhatsApp one-click daily send"
         action = "Automatically email the tailored CV to the hiring-post email; also prepare a one-click WhatsApp link for the daily send."
