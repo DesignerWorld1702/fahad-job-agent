@@ -109,7 +109,37 @@ def source_queries():
         'site:facebook.com "we are hiring" "graphic designer" Pakistan after:2026-11-10',
         'site:instagram.com "we are hiring" "graphic designer" Pakistan after:2026-11-10',
         'site:linkedin.com/posts Pakistan "email your CV" designer after:2026-11-10',
-        # Remote worldwide.
+        # Meta/Facebook/Instagram job advertisements. Search the public Meta Ad Library
+    # and publicly indexed sponsored hiring creatives/landing pages. A search hit is
+    # NOT assumed to be a paid ad unless the landing page or result confirms it.
+    meta_roles = [
+        "graphic designer", "visual designer", "creative designer",
+        "social media designer", "marketing designer", "brand designer",
+        "packaging designer", "digital designer", "content designer",
+        "business coordinator", "sales coordinator", "administrative assistant",
+        "office assistant", "computer operator", "data entry operator"
+    ]
+    for role in meta_roles:
+        q += [
+            f'site:facebook.com/ads/library "{role}" (hiring OR vacancy OR "job opening")',
+            f'site:facebook.com "{role}" ("Sponsored" OR "sponsored post" OR "paid ad") (job OR hiring OR vacancy)',
+            f'site:instagram.com "{role}" ("Sponsored" OR "paid partnership" OR "we are hiring")',
+        ]
+    q += [
+        'site:facebook.com/ads/library "jobs in Lahore" hiring',
+        'site:facebook.com/ads/library "graphic designer" Pakistan',
+        'site:facebook.com/ads/library "social media designer" Pakistan',
+        'site:facebook.com/ads/library "office assistant" Pakistan',
+        'site:facebook.com/ads/library "data entry" Pakistan job',
+        'site:facebook.com "Apply Now" "graphic designer" Pakistan hiring',
+        'site:facebook.com "Send CV" "Sponsored" Pakistan jobs',
+        'site:instagram.com "Apply Now" "graphic designer" Pakistan hiring',
+        'site:instagram.com "Send CV" "Sponsored" job Pakistan',
+        '"Facebook job ad" "graphic designer" Pakistan',
+        '"Instagram job ad" "graphic designer" Pakistan',
+        '"Meta Ads Library" jobs Pakistan hiring',
+    ]
+    # Remote worldwide.
         '"graphic designer" remote worldwide hiring after:2026-11-10',
         '"visual designer" remote worldwide hiring after:2026-11-10',
         '"creative designer" remote worldwide hiring after:2026-11-10',
@@ -180,17 +210,22 @@ def main():
                 if score < 55 or not cv:
                     continue
                 emails = sorted(set(EMAIL_RE.findall(title + " " + snippet)))
+                is_meta_query = any(x in query.lower() for x in ("facebook.com/ads/library", "sponsored", "paid ad", "paid partnership", "meta ads library", "facebook job ad", "instagram job ad"))
+                host = urllib.parse.urlsplit(url).netloc.lower()
+                meta_destination = any(x in host for x in ("facebook.com", "instagram.com"))
                 row = {
                     "title": title,
                     "url": url,
                     "published": "",
                     "description": snippet,
-                    "source": f"{provider} indexed web search",
+                    "source": ("Meta/Facebook/Instagram ad discovery via " + provider) if is_meta_query else f"{provider} indexed web search",
                     "match_score": score,
                     "cv": cv,
                     "query": query,
                     "indexed_search": True,
                     "date_unverified": True,
+                    "meta_ad_candidate": bool(is_meta_query and meta_destination),
+                    "meta_paid_status": "unverified",
                     "discovered_contact_emails": emails,
                     "email_application_invited": bool(re.search(r"(send|email|submit).{0,30}(cv|resume|application)", title + " " + snippet, re.I))
                 }
@@ -217,6 +252,8 @@ def main():
         "failures": failures,
         "source_specific_boards": ["Indeed", "Rozee.pk", "Glassdoor"],
         "social_sources": ["Facebook", "Instagram", "LinkedIn"],
+        "meta_ad_discovery": True,
+        "meta_ad_paid_status_requires_page_verification": True,
         "remote_search": True
     }
     jobs_path.write_text(json.dumps(payload, indent=2, ensure_ascii=False), encoding="utf-8")
