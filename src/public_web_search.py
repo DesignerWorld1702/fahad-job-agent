@@ -69,14 +69,12 @@ def source_queries():
         "customer support executive"
     ]
     q = []
-    # These are deliberately kept in every run so the requested boards are not
-    # dependent on the rotating 2256-query RSS pool.
     for role in roles[:10]:
-        q += [
+        q.extend([
             f'site:pk.indeed.com/viewjob "{role}" Pakistan after:2026-11-10',
             f'site:rozee.pk/job "{role}" Pakistan after:2026-11-10',
-            f'site:glassdoor.com/Job "{role}" Pakistan after:2026-11-10',
-        ]
+            f'site:glassdoor.com/Job "{role}" Pakistan after:2026-11-10'
+        ])
     q += [
         'site:pk.indeed.com/viewjob "Graphic Designer" Lahore after:2026-11-10',
         'site:pk.indeed.com/viewjob "Graphic Designer" Karachi after:2026-11-10',
@@ -90,26 +88,18 @@ def source_queries():
         'site:pk.indeed.com "remote graphic designer" Pakistan after:2026-11-10',
         'site:rozee.pk "remote graphic designer" Pakistan after:2026-11-10',
         'site:glassdoor.com/Job "remote graphic designer" Pakistan after:2026-11-10',
-        'site:pk.indeed.com "work from home" designer Pakistan after:2026-11-10',
-        'site:rozee.pk "work from home" designer Pakistan after:2026-11-10',
-        'site:glassdoor.com/Job "work from home" designer Pakistan after:2026-11-10',
         'site:pk.indeed.com "Graphic Designer" "visa sponsorship" after:2026-11-10',
         'site:rozee.pk "Graphic Designer" "visa sponsorship" after:2026-11-10',
         'site:glassdoor.com/Job "Graphic Designer" "visa sponsorship" after:2026-11-10',
-        # Public social hiring posts/ads, plus remote roles and other Pakistan boards.
-    q += [
         'site:facebook.com/posts "Graphic Designer" Pakistan hiring "send CV" after:2026-11-10',
         'site:facebook.com/posts "Graphic Designer" Lahore hiring after:2026-11-10',
-        'site:facebook.com/posts "designer required" Pakistan "WhatsApp" after:2026-11-10',
+        'site:facebook.com/posts "designer required" Pakistan WhatsApp after:2026-11-10',
         'site:instagram.com/p/ "Graphic Designer" Pakistan hiring after:2026-11-10',
         'site:instagram.com/reel/ "Graphic Designer" Pakistan hiring after:2026-11-10',
         'site:linkedin.com/posts "Graphic Designer" Pakistan hiring after:2026-11-10',
-        'site:linkedin.com/posts "designer required" Pakistan "send CV" after:2026-11-10',
         'site:linkedin.com/posts "remote graphic designer" hiring after:2026-11-10',
         'site:facebook.com "jobs in Lahore" "send CV" designer after:2026-11-10',
-        'site:facebook.com "we are hiring" "graphic designer" Pakistan after:2026-11-10',
         'site:instagram.com "we are hiring" "graphic designer" Pakistan after:2026-11-10',
-        'site:linkedin.com/posts Pakistan "email your CV" designer after:2026-11-10',
         '"graphic designer" remote worldwide hiring after:2026-11-10',
         '"visual designer" remote worldwide hiring after:2026-11-10',
         '"creative designer" remote worldwide hiring after:2026-11-10',
@@ -127,16 +117,9 @@ def source_queries():
         'site:brightspyre.com "Graphic Designer" Pakistan after:2026-11-10',
         'site:careerjoin.com "Graphic Designer" Pakistan after:2026-11-10'
     ]
-    # Meta's public Ad Library is searched directly by meta_ad_library_search.py.
-    # These indexed searches are supplemental only; they are not treated as verified ads.
-    meta_roles = [
-        "graphic designer", "visual designer", "creative designer",
-        "social media designer", "marketing designer", "brand designer",
-        "packaging designer", "digital designer", "content designer",
-        "business coordinator", "sales coordinator", "administrative assistant",
-        "office assistant", "computer operator", "data entry operator"
-    ]
-    for role in meta_roles:
+    # Supplemental indexed references to Meta hiring ads; the dedicated crawler below
+    # reads the public Ad Library itself rather than relying on search-engine indexing.
+    for role in roles:
         q.extend([
             f'site:facebook.com/ads/library "{role}" hiring Pakistan',
             f'site:facebook.com "{role}" sponsored hiring vacancy Pakistan',
