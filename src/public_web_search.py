@@ -15,7 +15,7 @@ RECENT_DAYS = 20
 EMAIL_RE = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}")
 RESULT_LINK_RE = re.compile(r'<a[^>]+class="result__a"[^>]+href="([^"]+)"[^>]*>(.*?)</a>', re.I | re.S)
 RESULT_SNIP_RE = re.compile(r'<a[^>]+class="result__snippet"[^>]*>(.*?)</a>', re.I | re.S)
-BING_RE = re.compile(r'<li class="b_algo".*?<h2><a[^>]+href="([^"]+)"[^>]*>(.*?)</a></h2>.*?(?:<p>(.*?)</p>)?', re.I | re.S)
+BING_RE = re.compile(r'<li\b[^>]*class=["\'][^"\']*\bb_algo\b[^"\']*["\'][^>]*>.*?<h2\b[^>]*>\s*<a\b[^>]*href=["\']([^"\']+)["\'][^>]*>(.*?)</a>.*?</h2>(.*?)(?=<li\b|</ol>|$)', re.I | re.S)
 
 def clean(value):
     value = re.sub(r"<[^>]+>", " ", value or "")
@@ -48,8 +48,15 @@ def bing(query):
     url = "https://www.bing.com/search?" + urllib.parse.urlencode({"q": query, "count": 10, "setlang": "en-US"})
     data = fetch(url)
     rows = []
-    for href, title, snippet in BING_RE.findall(data)[:10]:
-        rows.append((clean(title), html.unescape(href), clean(snippet), "Bing"))
+    if any(x in data.lower() for x in ["captcha", "unusual traffic", "verify you are human"]):
+        raise RuntimeError("Bing returned a bot-check page")
+    for href, title, section in BING_RE.findall(data)[:10]:
+        match = re.search(r"<p\\b[^>]*>(.*?)</p>", section, re.I | re.S)
+        snippet = clean(match.group(1)) if match else clean(section)
+        href = html.unescape(href)
+        if href.startswith("//"):
+            href = "https:" + href
+        rows.append((clean(title), href, snippet, "Bing"))
     return rows
 
 def source_queries():
