@@ -2,6 +2,8 @@
 
 Generated matches: **0**
 
+Active Meta Ad Library matches: **0** (these are active ad-library results, not merely Google/Bing indexed mentions).
+
 Confirmed email applications: **26**; confirmed web-form applications: **0**.
 
 Email applications are sent automatically to the email address published in the hiring post. WhatsApp applications are prepared as free prefilled **one-click daily send** links; clicking opens WhatsApp with the message ready, then press Send.
