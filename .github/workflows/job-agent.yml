@@ -71,6 +71,9 @@ jobs:
           pip install playwright
           playwright install chromium --with-deps
 
+      - name: Monitor active Meta Ad Library job advertisements
+        run: python src/meta_ad_library_search.py
+
       - name: Inspect and apply through public employer forms
         env:
           WEB_AUTO_APPLY_ENABLED: "true"
