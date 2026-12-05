@@ -49,7 +49,7 @@ jobs:
       - name: Search public job sources
         run: python src/job_search.py
 
-      - name: Search free public web sources (Indeed, Rozee, Glassdoor, remote and social)
+      - name: Search public web sources (Indeed, Rozee, Glassdoor, remote, social and Meta job ads)
         run: python src/public_web_search.py
 
       - name: Search signed-in Facebook and Instagram (optional TinyFish)
