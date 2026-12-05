@@ -9,6 +9,7 @@ sent_data = json.loads((ROOT / "data/sent_applications.json").read_text(encoding
 jobs = jobs_data.get("jobs", [])
 queue = queue_data.get("queue", [])
 sent_rows = sent_data.get("sent", [])
+meta_ads = [x for x in jobs if "meta ad library" in (x.get("source") or "").lower()]
 email_sent = [x for x in sent_rows if x.get("channel") == "email"]
 web_sent = [x for x in sent_rows if x.get("channel") == "web_form"]
 wa_ready = [x for x in queue if x.get("whatsapp_ready") and x.get("whatsapp_opt_in")]
@@ -33,6 +34,7 @@ def whatsapp_link(item):
 lines = [
     "# Fahad Job Agent Report", "",
     "Generated matches: **%d**" % len(jobs), "",
+    "Active Meta Ad Library matches: **%d** (these are active ad-library results, not merely Google/Bing indexed mentions)." % len(meta_ads), "",
     "Confirmed email applications: **%d**; confirmed web-form applications: **%d**." % (len(email_sent), len(web_sent)), "",
     "Email applications are sent automatically to the email address published in the hiring post. WhatsApp applications are prepared as free prefilled **one-click daily send** links; clicking opens WhatsApp with the message ready, then press Send." , "",
     "## CVs in use", "",
