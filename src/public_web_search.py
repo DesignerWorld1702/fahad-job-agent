@@ -96,7 +96,8 @@ def source_queries():
         'site:pk.indeed.com "Graphic Designer" "visa sponsorship" after:2026-11-10',
         'site:rozee.pk "Graphic Designer" "visa sponsorship" after:2026-11-10',
         'site:glassdoor.com/Job "Graphic Designer" "visa sponsorship" after:2026-11-10',
-        # Public social hiring posts/ads. These do not require a paid browser service.
+        # Public social hiring posts/ads, plus remote roles and other Pakistan boards.
+    q += [
         'site:facebook.com/posts "Graphic Designer" Pakistan hiring "send CV" after:2026-11-10',
         'site:facebook.com/posts "Graphic Designer" Lahore hiring after:2026-11-10',
         'site:facebook.com/posts "designer required" Pakistan "WhatsApp" after:2026-11-10',
@@ -109,37 +110,6 @@ def source_queries():
         'site:facebook.com "we are hiring" "graphic designer" Pakistan after:2026-11-10',
         'site:instagram.com "we are hiring" "graphic designer" Pakistan after:2026-11-10',
         'site:linkedin.com/posts Pakistan "email your CV" designer after:2026-11-10',
-        # Meta/Facebook/Instagram job advertisements. Search the public Meta Ad Library
-    # and publicly indexed sponsored hiring creatives/landing pages. A search hit is
-    # NOT assumed to be a paid ad unless the landing page or result confirms it.
-    meta_roles = [
-        "graphic designer", "visual designer", "creative designer",
-        "social media designer", "marketing designer", "brand designer",
-        "packaging designer", "digital designer", "content designer",
-        "business coordinator", "sales coordinator", "administrative assistant",
-        "office assistant", "computer operator", "data entry operator"
-    ]
-    for role in meta_roles:
-        q += [
-            f'site:facebook.com/ads/library "{role}" (hiring OR vacancy OR "job opening")',
-            f'site:facebook.com "{role}" ("Sponsored" OR "sponsored post" OR "paid ad") (job OR hiring OR vacancy)',
-            f'site:instagram.com "{role}" ("Sponsored" OR "paid partnership" OR "we are hiring")',
-        ]
-    q += [
-        'site:facebook.com/ads/library "jobs in Lahore" hiring',
-        'site:facebook.com/ads/library "graphic designer" Pakistan',
-        'site:facebook.com/ads/library "social media designer" Pakistan',
-        'site:facebook.com/ads/library "office assistant" Pakistan',
-        'site:facebook.com/ads/library "data entry" Pakistan job',
-        'site:facebook.com "Apply Now" "graphic designer" Pakistan hiring',
-        'site:facebook.com "Send CV" "Sponsored" Pakistan jobs',
-        'site:instagram.com "Apply Now" "graphic designer" Pakistan hiring',
-        'site:instagram.com "Send CV" "Sponsored" job Pakistan',
-        '"Facebook job ad" "graphic designer" Pakistan',
-        '"Instagram job ad" "graphic designer" Pakistan',
-        '"Meta Ads Library" jobs Pakistan hiring',
-    ]
-    # Remote worldwide.
         '"graphic designer" remote worldwide hiring after:2026-11-10',
         '"visual designer" remote worldwide hiring after:2026-11-10',
         '"creative designer" remote worldwide hiring after:2026-11-10',
@@ -153,11 +123,25 @@ def source_queries():
         '"sales coordinator" remote worldwide hiring after:2026-11-10',
         '"administrative assistant" remote worldwide hiring after:2026-11-10',
         '"data entry" remote worldwide hiring after:2026-11-10',
-        # Other Pakistan boards requested/known in the agent.
         'site:mustakbil.com "Graphic Designer" Pakistan after:2026-11-10',
         'site:brightspyre.com "Graphic Designer" Pakistan after:2026-11-10',
         'site:careerjoin.com "Graphic Designer" Pakistan after:2026-11-10'
     ]
+    # Meta's public Ad Library is searched directly by meta_ad_library_search.py.
+    # These indexed searches are supplemental only; they are not treated as verified ads.
+    meta_roles = [
+        "graphic designer", "visual designer", "creative designer",
+        "social media designer", "marketing designer", "brand designer",
+        "packaging designer", "digital designer", "content designer",
+        "business coordinator", "sales coordinator", "administrative assistant",
+        "office assistant", "computer operator", "data entry operator"
+    ]
+    for role in meta_roles:
+        q.extend([
+            f'site:facebook.com/ads/library "{role}" hiring Pakistan',
+            f'site:facebook.com "{role}" sponsored hiring vacancy Pakistan',
+            f'site:instagram.com "{role}" sponsored hiring vacancy Pakistan'
+        ])
     return list(dict.fromkeys(q))
 
 def looks_relevant(title, snippet, url):
