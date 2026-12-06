@@ -69,7 +69,7 @@ jobs:
 
       - name: Inspect and apply through public employer forms
         env:
-          WEB_AUTO_APPLY_ENABLED: "true"
+          WEB_AUTO_APPLY_ENABLED: "false"
           WEB_AUTO_APPLY_MIN_SCORE: "65"
           WEB_AUTO_APPLY_MAX_PER_RUN: "30"
         run: python src/web_apply.py
