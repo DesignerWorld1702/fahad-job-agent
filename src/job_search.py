@@ -421,7 +421,7 @@ def main():
     successful_queries=0
     consecutive_service_errors=0
     all_queries=build_queries()
-    queries, query_state = rotate_query_batch(all_queries, limit=250)
+    queries, query_state = rotate_query_batch(all_queries, limit=100)
     print(f"Starting {len(queries)} rotating global search queries.")
     for q in queries:
         try:
