@@ -128,11 +128,25 @@ def source_queries():
     return list(dict.fromkeys(q))
 
 def looks_relevant(title, snippet, url):
-    text = (title + " " + snippet).lower()
+    # A role must appear in the actual result headline. A role mentioned only
+    # inside an article snippet is not evidence of a vacancy.
+    headline = clean(title).lower()
+    text = headline + " " + clean(snippet).lower()
     roles = [x.lower() for x in PREF["graphic_roles"] + PREF["business_roles"]]
-    role_hit = any(x in text for x in roles) or any(x in text for x in ["data entry", "computer operator", "office assistant"])
-    signal = any(x in text for x in ["hiring", "vacancy", "apply", "job", "career", "required", "opening", "position"])
-    bad = ["salary guide", "career advice", "course", "training", "interview questions", "resume tips", "job search results"]
+    role_hit = any(re.search(r"(?<![a-z])" + re.escape(x) + r"(?![a-z])", headline) for x in roles)
+    role_hit = role_hit or any(x in headline for x in ["data entry", "computer operator", "office assistant"])
+    signal = any(x in text for x in ["hiring", "vacancy", "apply", "job", "career", "required", "opening", "position", "recruiting", "send cv", "submit resume"])
+    bad = [
+        "salary guide", "career advice", "course", "training", "interview questions",
+        "resume tips", "job search results", "what does a graphic designer do",
+        "how to become", "how to be a", "career path", "degree in graphic design",
+        "learn graphic design", "graphic design tutorial", "best graphic design courses",
+        "job description example", "sample resume", "portfolio tips"
+    ]
+    host = urllib.parse.urlsplit(url).netloc.lower()
+    bad_hosts = ("coursera.org", "udemy.com", "skillshare.com", "edx.org", "youtube.com", "wikipedia.org")
+    if any(x in host for x in bad_hosts):
+        return False
     return role_hit and signal and not any(x in text for x in bad)
 
 def dedupe_key(title, url):
