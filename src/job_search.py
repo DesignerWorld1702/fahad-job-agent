@@ -328,15 +328,18 @@ def recent_enough(published):
         return True
 
 def looks_like_job(row):
-    title=(row["title"]+" "+row["description"]).lower()
     headline=row["title"].lower().strip()
+    title=headline+" "+row["description"].lower()
 
     # Reject career content, search/result pages, listicles, and clearly closed vacancies.
     bad_phrases=[
         "how a ", "how to ", "salary guide", "career advice", "course",
         "training", "tips for", "interview questions", "resume tips",
         "job search", "jobs in ", "jobs near ", "job openings in ",
-        "find jobs", "search jobs", "browse jobs",
+        "find jobs", "search jobs", "browse jobs", "what does a graphic designer do",
+        "how to become", "career path", "graphic design tutorial",
+        "learn graphic design", "degree in graphic design", "sample resume",
+        "portfolio tips", "job description example",
         "expired", "position filled", "no longer accepting",
         "applications closed", "job expired", "vacancy closed"
     ]
@@ -365,13 +368,16 @@ def looks_like_job(row):
     if re.search(r'\b(?:female|women|woman|ladies|lady)\b', title) and not re.search(r'\b(?:male|men|man)\b', title):
         return False
 
+    # Require the actual vacancy role in the headline, not merely in an article
+    # snippet or the search query. Hiring signals may be in the source description.
     role_terms=[r.lower() for r in PREF["graphic_roles"]+PREF["business_roles"]]
-    role_hit=any(r in title for r in role_terms) or any(x in title for x in [
+    role_hit=any(r in headline for r in role_terms) or any(x in headline for x in [
         "data entry","computer operator","office assistant","administrative assistant"
     ])
     hiring_signal=any(x in title for x in [
         "hiring","vacancy","vacancies","job","career","apply","recruiting",
-        "opening","position","required","needed","walk in","walk-in"
+        "opening","position","required","needed","walk in","walk-in",
+        "send cv","submit resume","applications"
     ])
     return role_hit and hiring_signal
 
