@@ -1,6 +1,6 @@
 # Fahad Job Agent Report
 
-Generated matches: **0**
+Generated matches: **1**
 
 Active Meta Ad Library matches: **0** (these are active ad-library results, not merely Google/Bing indexed mentions).
 
@@ -27,3 +27,4 @@ Email applications are sent automatically to the email address published in the 
 
 | Score | CV | Mode | Web status | Job | Source | Hiring email | Contacts | WhatsApp | Application |
 |---:|---|---|---|---|---|---|---|---|
+| 65 | graphic_designer_cv | WEB_APPLICATION | submitted_unconfirmed_check_manually | Graphic Designer | Bing indexed web search | — |  | — | [Open application](https://www.coursera.org/specializations/web-design) |

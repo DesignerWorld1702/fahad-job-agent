@@ -1,14 +1,31 @@
 {
-  "generated_at": "2026-12-06T20:42:08.674028+00:00",
+  "generated_at": "2026-12-06T22:41:24.648782+00:00",
   "recent_window_days": 20,
   "salary_preference_pkr": 70000,
   "company_size_policy": "Do not reject small, local, startup, newly established, or lesser-known employers merely because of company size. Also actively target established national companies and international multinationals.",
-  "jobs": [],
+  "jobs": [
+    {
+      "title": "What Does a Graphic Designer Do? (And How to Become One)",
+      "url": "https://www.bing.com/ck/a?!&&p=5039288779b6bf15cca23c3ccf153d349097afd138365b7555c1f8ed182b8a12JmltdHM9MTc5NjUxNTIwMA&ptn=3&ver=2&hsh=4&fclid=270fcb1f-9077-64fc-13e2-d338916f65fd&u=a1aHR0cHM6Ly93d3cuY291cnNlcmEub3JnL2FydGljbGVzL3doYXQtZG9lcy1hLWdyYXBoaWMtZGVzaWduZXItZG8_bXNvY2tpZD0yNzBmY2IxZjkwNzc2NGZjMTNlMmQzMzg5MTZmNjVmZA&ntb=1",
+      "published": "",
+      "description": "Mar 13, 2026 · Explore exciting graphic design jobs such as user experience designer, web designer, art director, illustrator, and … // // \"+t,u=o.childNodes,o.removeChild(u[0]),f=o.getElementsByTagName(l),f)for(e=0;e",
+      "source": "Bing indexed web search",
+      "match_score": 65,
+      "cv": "graphic_designer_cv",
+      "query": "site:facebook.com/posts \"designer required\" Pakistan WhatsApp after:2026-11-10",
+      "indexed_search": true,
+      "date_unverified": true,
+      "meta_ad_candidate": false,
+      "meta_paid_status": "unverified",
+      "discovered_contact_emails": [],
+      "email_application_invited": false
+    }
+  ],
   "public_web_search": {
-    "provider": "ddg",
-    "queries_attempted": 58,
-    "added_this_run": 0,
-    "failures": 8,
+    "provider": "bing",
+    "queries_attempted": 118,
+    "added_this_run": 1,
+    "failures": 0,
     "source_specific_boards": [
       "Indeed",
       "Rozee.pk",
@@ -24,7 +41,7 @@
     "remote_search": true
   },
   "meta_ad_library_search": {
-    "checked_at_utc": "2026-12-06T20:45:54.911245+00:00",
+    "checked_at_utc": "2026-12-06T22:45:53.747455+00:00",
     "queries_attempted": 36,
     "ad_cards_seen": 0,
     "matching_ads_added": 0,
