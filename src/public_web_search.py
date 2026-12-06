@@ -51,7 +51,7 @@ def bing(query):
     if any(x in data.lower() for x in ["captcha", "unusual traffic", "verify you are human"]):
         raise RuntimeError("Bing returned a bot-check page")
     for href, title, section in BING_RE.findall(data)[:10]:
-        match = re.search(r"<p\\b[^>]*>(.*?)</p>", section, re.I | re.S)
+        match = re.search(r"<p\b[^>]*>(.*?)</p>", section, re.I | re.S)
         snippet = clean(match.group(1)) if match else clean(section)
         href = html.unescape(href)
         if href.startswith("//"):
@@ -162,6 +162,10 @@ def main():
     from job_matcher import score_job
 
     queries = source_queries()
+    # Keep search-engine date filters aligned with the same rolling window used
+    # by the main RSS collector, rather than freezing them to an old date.
+    since = (datetime.now(timezone.utc) - __import__("datetime").timedelta(days=RECENT_DAYS)).date().isoformat()
+    queries = [q.replace("after:2026-11-10", "after:" + since) for q in queries]
     # Two search engines are attempted, but each query is only sent to one engine
     # per run to keep runtime polite. Alternate engines across runs.
     state_path = ROOT / "data" / "public_web_search_state.json"
@@ -169,7 +173,9 @@ def main():
         state = json.loads(state_path.read_text(encoding="utf-8")) if state_path.exists() else {}
     except Exception:
         state = {}
-    engine = "bing" if state.get("engine") == "ddg" else "ddg"
+    # DuckDuckGo HTML has repeatedly returned HTTP 403 from GitHub runners.
+    # Use Bing consistently until a second reliable free provider is implemented.
+    engine = "bing"
     state["engine"] = engine
     state["last_run_utc"] = datetime.now(timezone.utc).isoformat()
     state_path.write_text(json.dumps(state, indent=2), encoding="utf-8")
