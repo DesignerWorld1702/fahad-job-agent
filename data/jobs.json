@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-06T16:40:08.596149+00:00",
+  "generated_at": "2026-12-06T18:39:09.939060+00:00",
   "recent_window_days": 20,
   "salary_preference_pkr": 70000,
   "company_size_policy": "Do not reject small, local, startup, newly established, or lesser-known employers merely because of company size. Also actively target established national companies and international multinationals.",
   "jobs": [],
   "public_web_search": {
-    "provider": "ddg",
-    "queries_attempted": 58,
+    "provider": "bing",
+    "queries_attempted": 118,
     "added_this_run": 0,
-    "failures": 8,
+    "failures": 0,
     "source_specific_boards": [
       "Indeed",
       "Rozee.pk",
@@ -24,7 +24,7 @@
     "remote_search": true
   },
   "meta_ad_library_search": {
-    "checked_at_utc": "2026-12-06T16:43:55.275651+00:00",
+    "checked_at_utc": "2026-12-06T18:43:30.057982+00:00",
     "queries_attempted": 36,
     "ad_cards_seen": 0,
     "matching_ads_added": 0,
