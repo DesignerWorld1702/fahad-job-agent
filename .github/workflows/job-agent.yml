@@ -77,9 +77,9 @@ jobs:
       - name: Discover public employer careers and recruitment contacts
         run: python src/company_contact_discovery.py
 
-      - name: Yahoo email applications
+      - name: Yahoo email applications (paused pending vacancy verification)
         env:
-          AUTO_EMAIL_ENABLED: "true"
+          AUTO_EMAIL_ENABLED: "false"
           YAHOO_EMAIL: ${{ secrets.YAHOO_EMAIL }}
           YAHOO_APP_PASSWORD: ${{ secrets.YAHOO_APP_PASSWORD }}
           AUTO_EMAIL_MIN_SCORE: "65"
