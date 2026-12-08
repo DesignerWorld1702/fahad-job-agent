@@ -1,9 +1,40 @@
 {
-  "generated_at": "2026-12-08T16:59:38.297861+00:00",
+  "generated_at": "2026-12-08T18:51:25.985254+00:00",
   "recent_window_days": 20,
   "salary_preference_pkr": 70000,
   "company_size_policy": "Do not reject small, local, startup, newly established, or lesser-known employers merely because of company size. Also actively target established national companies and international multinationals.",
-  "jobs": [],
+  "jobs": [
+    {
+      "title": "Assistant Graphic Designer, Creative Marketing - A&F Co. (Remote) - abercrombie.wd108.myworkdayjobs.com",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQRDFXZURGU1g0YXl2U0t6Vk45eWZ6VzdqZ19ndHVVcFZueGFPQ3FmRUlMdS1NS0Y3azhZY1hFRks5T3JodWd6aEhYbzdETWw0UC02bllNejZZd1JiM1N2V2VkNmpHcEQ1d1RHaGhJTW9sbmcwUVJCbFE5UlFWWnk3N3pjdmM1VFlQTHF6MWZseWpiZkYtTV96aW5FS1RmbDFIYnNHYVUyYzBqbG1GTjd1dGEyV05QUW0wTkV6dHg2WHFtUDlIc1hGZmVCVXYzcmdDUjNaVXoxU1J2T2c2UjJyTWxBdWR1LXhaN1g2WGNTMGtoTm4wWU9nRHdhTHNRVDhDQWc?oc=5",
+      "published": "Tue, 08 Dec 2026 15:50:38 GMT",
+      "description": "Assistant Graphic Designer, Creative Marketing - A&F Co. (Remote) &nbsp;&nbsp; abercrombie.wd108.myworkdayjobs.com",
+      "source": "abercrombie.wd108.myworkdayjobs.com",
+      "match_score": 65,
+      "cv": "graphic_designer_cv",
+      "query": "site:myworkdayjobs.com \"graphic designer\" remote"
+    },
+    {
+      "title": "Graphic Designer - kramp.wd502.myworkdayjobs.com",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZndQOVctaFBMX0xkSUR0UzZaTVBzeHNnTEhlZkZYcjdtVk1iX0xzOXhjbmF6UGN4U0k5dXhVRHVMS3lHOWRHTS01amxqbVp2RU1MbXBhMm1mR3FEUWFmSUNUa05sOEMwRDdkdjhZbGVxQndWVnVuT2pfSEpvMXptRVBGeExLdFFULU9YOXYwQXc3eDNx?oc=5",
+      "published": "Sat, 05 Dec 2026 13:41:31 GMT",
+      "description": "Graphic Designer &nbsp;&nbsp; kramp.wd502.myworkdayjobs.com",
+      "source": "kramp.wd502.myworkdayjobs.com",
+      "match_score": 65,
+      "cv": "graphic_designer_cv",
+      "query": "site:myworkdayjobs.com \"graphic designer\" remote"
+    },
+    {
+      "title": "Jobgether - Graphic Designer - Freelance - Lever",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1pc04wZE5yY0hrTzdTNjRyLURWWmpyR1V2T2kxTnhKWm9yNnNRTDJrTmpmV1ptU2lpb09wcktmNG5fSC15d19YMkxxMlptMS1HZHFpVkNSOEhUWnRFeWRiUDRIQnhWeE5JSGZfUlBlYlNuU2I4UE9V?oc=5",
+      "published": "Fri, 04 Dec 2026 10:05:57 GMT",
+      "description": "Jobgether - Graphic Designer - Freelance &nbsp;&nbsp; Lever",
+      "source": "Lever",
+      "match_score": 65,
+      "cv": "graphic_designer_cv",
+      "query": "site:jobs.lever.co \"graphic designer\" remote"
+    }
+  ],
   "public_web_search": {
     "provider": "bing",
     "queries_attempted": 118,
@@ -24,7 +55,7 @@
     "remote_search": true
   },
   "meta_ad_library_search": {
-    "checked_at_utc": "2026-12-08T17:04:50.128704+00:00",
+    "checked_at_utc": "2026-12-08T18:55:47.797211+00:00",
     "queries_attempted": 36,
     "ad_cards_seen": 0,
     "matching_ads_added": 0,
