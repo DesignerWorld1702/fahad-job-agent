@@ -1,30 +1,13 @@
 {
-  "generated_at": "2026-12-08T04:57:51.887272+00:00",
+  "generated_at": "2026-12-08T07:01:10.622507+00:00",
   "recent_window_days": 20,
   "salary_preference_pkr": 70000,
   "company_size_policy": "Do not reject small, local, startup, newly established, or lesser-known employers merely because of company size. Also actively target established national companies and international multinationals.",
-  "jobs": [
-    {
-      "title": "Administrative Assistant Jobs - GovernmentJobs.com",
-      "url": "https://www.bing.com/ck/a?!&&p=870bc1bcbe27bc02af6140b5de7549bd8a6a6c429652d7f49a575ffe3172f942JmltdHM9MTc5NjYwMTYwMA&ptn=3&ver=2&hsh=4&fclid=01a3ee9d-204e-6e93-1376-f6b421fd6fe8&u=a1aHR0cHM6Ly93d3cuZ292ZXJubWVudGpvYnMuY29tL2NhdGVnb3J5L2FkbWluaXN0cmF0aXZlLWFzc2lzdGFudC1qb2Jz&ntb=1",
-      "published": "",
-      "description": "Aug 19, 2025 · Administration opportunities abound on the web, and this is the best spot to find the position that best fits you! … Read more",
-      "source": "Bing indexed web search",
-      "match_score": 65,
-      "cv": "business_computer_cv",
-      "query": "\"administrative assistant\" remote worldwide hiring after:2026-11-18",
-      "indexed_search": true,
-      "date_unverified": true,
-      "meta_ad_candidate": false,
-      "meta_paid_status": "unverified",
-      "discovered_contact_emails": [],
-      "email_application_invited": false
-    }
-  ],
+  "jobs": [],
   "public_web_search": {
     "provider": "bing",
     "queries_attempted": 118,
-    "added_this_run": 1,
+    "added_this_run": 0,
     "failures": 0,
     "source_specific_boards": [
       "Indeed",
@@ -41,7 +24,7 @@
     "remote_search": true
   },
   "meta_ad_library_search": {
-    "checked_at_utc": "2026-12-08T05:02:14.500955+00:00",
+    "checked_at_utc": "2026-12-08T07:05:28.520055+00:00",
     "queries_attempted": 36,
     "ad_cards_seen": 0,
     "matching_ads_added": 0,
