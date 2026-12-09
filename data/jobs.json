@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T22:49:53.051239+00:00",
+  "generated_at": "2026-12-09T00:59:57.449581+00:00",
   "recent_window_days": 20,
   "salary_preference_pkr": 70000,
   "company_size_policy": "Do not reject small, local, startup, newly established, or lesser-known employers merely because of company size. Also actively target established national companies and international multinationals.",
@@ -12,7 +12,7 @@
       "source": "Rozee.pk",
       "match_score": 65,
       "cv": "graphic_designer_cv",
-      "query": "site:rozee.pk \"Graphic Designer\" Pakistan"
+      "query": "site:rozee.pk \"Graphic Designer\" \"Islamabad\""
     },
     {
       "title": "Creative Graphic Designer Job, Lahore, BuraqSystems - Rozee.pk",
@@ -22,7 +22,27 @@
       "source": "Rozee.pk",
       "match_score": 65,
       "cv": "graphic_designer_cv",
-      "query": "site:rozee.pk \"Graphic Designer\" Pakistan"
+      "query": "site:rozee.pk \"Graphic Designer\" \"Lahore\""
+    },
+    {
+      "title": "Operations Coordinator Job, Islamabad, OakSpace - Rozee.pk",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQZVVtUS0zdmxyLUowSEpKY1cxTG1MWkdDT0hnRTZnc2lnWkZNemhPbWwtR0pDSkxDVGpqZV9oWU1nV3JoWWhWX09oRkN4UXl4V2RIbkRLTVM0dHpPNDFxc2xyN2FuUHdVN19DQmV2WUVMaThVY3ZkbjNnTzZFWXVHbUlBbzJ2RE1CTG5kSWl1blpyUWZoLVpfb1JXWEJNRUhSMWVQWEdfWDN3cDlMaHBqRHRVNEswTFJ2S0ZfWnBWQlktaUNmbF9Lak9lTmIxMlV0MjJ3Tm5nY193QXhidzhtZFdaRjhWbFRkc2diV2doeC02cDlYMmZKSGQ4NTg?oc=5",
+      "published": "Tue, 24 Nov 2026 08:00:00 GMT",
+      "description": "Operations Coordinator Job, Islamabad, OakSpace &nbsp;&nbsp; Rozee.pk",
+      "source": "Rozee.pk",
+      "match_score": 65,
+      "cv": "business_computer_cv",
+      "query": "site:rozee.pk \"Operations Coordinator\" Pakistan"
+    },
+    {
+      "title": "Staffing Services Operations Coordinator Job, All Cities, US Based Company for IT Services - Rozee.pk",
+      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPb0N3RlkzMVRqY09vUHZ0dXVCOVZGVDJsRDBFNFkyTkNGMGRCa1FHWWtBZGZnUThDT0RDVV94dnZHVWlGdXdvdW1uZEVGaHQwQmdTbWxULTRoZVIxTUVDQlZhSVdrYU1iNVJJMjZzTFY1UXk0alcyWjFFYlZnR0JkTFFHZnZYYmVLMDQ3ZEtyLWlJZmUybDdaOGtXdnZRRmdOUDNQa0R3M01Bb2JaVU1tZUE2eGFnS0pzSjFSS1ZwQjNFZnRVdC1VLWVBQTljcm1HZUppaHNYY0pETGxDQXVjb2JKUHlMNUI1VVhIb05uU1V6U2E4bF9jZ0MyNnZDWDQxMWQxazl0VVhHbnN2azJjZm03UThjcE5TSWN3b3ZLbGVCcEdpQ3R4b3VvOFYwczluaWdpQw?oc=5",
+      "published": "Tue, 08 Dec 2026 09:15:27 GMT",
+      "description": "Staffing Services Operations Coordinator Job, All Cities, US Based Company for IT Services &nbsp;&nbsp; Rozee.pk",
+      "source": "Rozee.pk",
+      "match_score": 65,
+      "cv": "business_computer_cv",
+      "query": "site:rozee.pk \"Operations Coordinator\" Pakistan"
     },
     {
       "title": "Creative Designer Job, Muslim Aid - Rozee.pk",
@@ -32,7 +52,7 @@
       "source": "Rozee.pk",
       "match_score": 65,
       "cv": "graphic_designer_cv",
-      "query": "site:rozee.pk \"Creative Designer\" Pakistan"
+      "query": "site:rozee.pk \"Creative Designer\" \"Lahore\""
     },
     {
       "title": "Graphic Designer & Video Editor Job, Lahore, Work Together - Rozee.pk",
@@ -42,7 +62,7 @@
       "source": "Rozee.pk",
       "match_score": 65,
       "cv": "graphic_designer_cv",
-      "query": "site:rozee.pk \"Graphic Designer\" Pakistan"
+      "query": "site:rozee.pk \"Graphic Designer\" \"Lahore\""
     },
     {
       "title": "Graphic Designer and Social Media Executive Job, Karachi, Moti Estate & Builders - Rozee.pk",
@@ -52,17 +72,17 @@
       "source": "Rozee.pk",
       "match_score": 65,
       "cv": "graphic_designer_cv",
-      "query": "site:rozee.pk \"Graphic Designer\" Pakistan"
+      "query": "site:rozee.pk \"Graphic Designer\" \"Karachi\""
     },
     {
-      "title": "Graphic Designer (UAE National) - parsons.wd5.myworkdayjobs.com",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQYnJmSGxldE9JSUEtTHZuaGU2Ui1PNkVaTElVc3JOOXpqUUVtWHdoQkhHODVGeUlPdTJheFdTTFhmWHl2d3UyMVNJUkJDVHZ6M0I3emJtNlM2MnBrVmRzMmNoVTl5U1RPN2Ita3dVdkotdGptaTJMN3FWYUpST245WWE5bkdQd2c4VzVLLTJqZEFRMTRMNER1WXVrUzZPTEhMekxNdDZDQW5VNDVxNHZOd0tsUFRadkhBU1l1OUQxeWNMOFZTVXp6a1l6Z1RSM1BtYVVkOXpGVDJFYWlEQW5HV1EzU1Y4aUtUOVgzejBlNnJHTGVKM1VCNkJRQzZENk91bXpNLUNUVTdqSTQ?oc=5",
-      "published": "Thu, 03 Dec 2026 22:15:15 GMT",
-      "description": "Graphic Designer (UAE National) &nbsp;&nbsp; parsons.wd5.myworkdayjobs.com",
-      "source": "parsons.wd5.myworkdayjobs.com",
+      "title": "Data Entry Job - Indeed",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9hcjhHellVWXFvbGpFOVNKakFVMk11Wi1lNzVPdTNLY2ZiVkgwWHNvT3NBYlgtTFJoZGlEMlpFYjlMYXNMM3QyOFVPU1dBVk40dDJ2M0R4cXJfRlpEREE?oc=5",
+      "published": "Thu, 03 Dec 2026 07:48:11 GMT",
+      "description": "Data Entry Job &nbsp;&nbsp; Indeed",
+      "source": "Indeed",
       "match_score": 65,
-      "cv": "graphic_designer_cv",
-      "query": "site:myworkdayjobs.com \"graphic designer\" UAE"
+      "cv": "business_computer_cv",
+      "query": "site:pk.indeed.com/viewjob \"Data Entry Clerk\" Pakistan"
     },
     {
       "title": "Graphic Designer (Signage & Printing) Job, Karachi, MAKTECH - Rozee.pk",
@@ -72,27 +92,17 @@
       "source": "Rozee.pk",
       "match_score": 65,
       "cv": "graphic_designer_cv",
-      "query": "site:rozee.pk \"Graphic Designer\" Pakistan"
+      "query": "site:rozee.pk \"Graphic Designer\" \"Karachi\""
     },
     {
-      "title": "GRAPHIC DESIGNER & VIDEO Editor Job, Gujranwala, Waqas Electronics - Rozee.pk",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWUxPWHFveVA2Ykg3b1dwTS1GT2RDMDlfdFNnZHVwTXdHNjdHblFXZGtBM0hwdVJyV1NPU1BfbHkwTWYxd1JSUWRid3FtQ29GSGlmcUhNNW9wNm0zenNBbGtXOWgyS2RLdXNjZUd6cjZHLXpQNGFIZFZKLXJMdEtzVmsxV1FUMFUt?oc=5",
-      "published": "Sat, 21 Nov 2026 08:00:00 GMT",
-      "description": "GRAPHIC DESIGNER & VIDEO Editor Job, Gujranwala, Waqas Electronics &nbsp;&nbsp; Rozee.pk",
+      "title": "WE ARE HIRING – IT TEACHER / FULL-STACK Graphic Designer And DEVELOPER ACTMA – - Rozee.pk",
+      "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxQWHliZ3hDU0xHakVXTFJoTGRQVEQwZjRYRlh1NlhjTTJUMURNc2NpZTlxd2NtVS1SMWM2eFIwZXZlTHZFc0p3T0dka290WFJxUk9UZ0Y2U09BQjBNZGNySHBDU2pDVndNbS1LSHdKS1lUU3NDcUdJU0pTd29TdlNqeG5EYk9yb0RtZ2VGNldFLVRqUkRLYno4WHRXdDN6OFpYOXBqVG5xRGM1TVpINXZOWnVxS24zYUNmWW1PSzFpQU1DS0NPR2ctaXhBSUwyME9DRjdzSEZIeHpKYm9vUlg4VktjWmtPZm1JY2ZPR2hEQVZ2eEJsbUtNSTQ4OUVsOGZMMTl0UGktbHN6MldmbS1jUEJBcUhjMEdORXFwaFllUFZzUTFDWXp5WHM4VER1TDBlV194ajlnczdnWFplaGdvSmZtOEZCd0ZMVWNmaGpXZmhvRGU3eWljTHJRSHpkX0p1SnVZZmgtOHYtaGZyUTVJZkVPSDdHZzNwS0NXVEpn?oc=5",
+      "published": "Mon, 07 Dec 2026 05:38:33 GMT",
+      "description": "WE ARE HIRING – IT TEACHER / FULL-STACK Graphic Designer And DEVELOPER ACTMA – &nbsp;&nbsp; Rozee.pk",
       "source": "Rozee.pk",
       "match_score": 65,
       "cv": "graphic_designer_cv",
-      "query": "site:rozee.pk \"Graphic Designer\" Pakistan"
-    },
-    {
-      "title": "Junior Graphic Designer Job, Rawalpindi, Glam & Curious - Rozee.pk",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOZEk3TVFBbU00QVBwNS1saDhMV1o3VXFOeHV0T3FkWTg2WVRDVG1NU0NkTzJJYzNFdmYwWHZGcklrcEZBTTB1RnBCd294Q3ppZ3BPY2p0YU9IVTFsbkgwandOdGNfRFd6Wnc0c0NUc2dlczZGWXBsOGZJNjQ0c1hhQW4zQkhOOFE3OWFMMlFJTE4ybTNVVnRCRzJZcGc3aE9tanEyVDNiRWZ5OERUQU8ydFhCTmw0T3A5UHlyaVo4cDZNbWxVLWNrX21ncHpucHc4Y1pBaXEyXzA2WXhPaVprcm1vZy00MnJqYUZYaVpzWnpTVGg2MlB3dE9NbVR5aS00YllR?oc=5",
-      "published": "Sat, 05 Dec 2026 12:30:16 GMT",
-      "description": "Junior Graphic Designer Job, Rawalpindi, Glam & Curious &nbsp;&nbsp; Rozee.pk",
-      "source": "Rozee.pk",
-      "match_score": 65,
-      "cv": "graphic_designer_cv",
-      "query": "site:rozee.pk \"Graphic Designer\" Pakistan"
+      "query": "site:rozee.pk \"Graphic Designer\" \"Lahore\""
     },
     {
       "title": "Graphic Designer & Social Media Manager Job, Islamabad, Islamabad Chamber of Commerce and Industry - Rozee.pk",
@@ -102,7 +112,7 @@
       "source": "Rozee.pk",
       "match_score": 65,
       "cv": "graphic_designer_cv",
-      "query": "site:rozee.pk \"Graphic Designer\" Pakistan"
+      "query": "site:rozee.pk \"Graphic Designer\" \"Karachi\""
     },
     {
       "title": "Senior Graphic Designer & UI/UX Developer Job, Texas Lab Technologies - Rozee.pk",
@@ -112,17 +122,7 @@
       "source": "Rozee.pk",
       "match_score": 65,
       "cv": "graphic_designer_cv",
-      "query": "site:rozee.pk \"Graphic Designer\" Pakistan"
-    },
-    {
-      "title": "Assistant Marketing Designer Job, Karachi, SZABIST - Rozee.pk",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOdTNxMWhQYnlYbUdyUUZaOEFqSGx0SHk0eTh2ZjIxUTFXSDN2UnV6OEJ0RjM5MFRtSFpWMHRobUVaOURtYWc3RTI4TXNVcElqZ2g2OEVHWm9jNE5JN0dpaXVMLURQWHBCUWNmc3ZpX2dZMzNhUndDYWlnNFVLWlJqWkZrWF90VFpqYktqdjAzcTR4clRiMzVmNUpjSHJVZTc0bnZWZ25GbGx4WUdRLTlWMTVVQ3BBb0VIS2Y1bklJWXp1by1zM3VoSVFsZVVpcVI5YUp0YjFnV2tkdjM1YnZiUG1PSFhkTzBzOENiUGlPMnFRRmtUcDZKZGlCVVZtcGEtdzd3?oc=5",
-      "published": "Fri, 20 Nov 2026 08:00:00 GMT",
-      "description": "Assistant Marketing Designer Job, Karachi, SZABIST &nbsp;&nbsp; Rozee.pk",
-      "source": "Rozee.pk",
-      "match_score": 55,
-      "cv": "graphic_designer_cv",
-      "query": "site:rozee.pk \"Marketing Designer\" Pakistan"
+      "query": "site:rozee.pk \"Graphic Designer\" \"Karachi\""
     }
   ],
   "public_web_search": {
@@ -145,7 +145,7 @@
     "remote_search": true
   },
   "meta_ad_library_search": {
-    "checked_at_utc": "2026-12-08T22:54:35.200316+00:00",
+    "checked_at_utc": "2026-12-09T01:04:32.728019+00:00",
     "queries_attempted": 36,
     "ad_cards_seen": 0,
     "matching_ads_added": 0,
