@@ -1,8 +1,8 @@
 # Fahad Job Agent Report
 
-Generated matches: **0**
+Generated matches: **1**
 
-Active Meta Ad Library matches: **0** (these are active ad-library results, not merely Google/Bing indexed mentions).
+Active Meta Ad Library matches: **1** (these are active ad-library results, not merely Google/Bing indexed mentions).
 
 Confirmed email applications: **26**; confirmed web-form applications: **0**.
 
