@@ -1,678 +1,48 @@
 {
-  "generated_at": "2026-12-21T20:44:48.570600+00:00",
+  "generated_at": "2026-12-22T03:00:14.946053+00:00",
   "recent_window_days": 20,
   "salary_preference_pkr": 70000,
   "company_size_policy": "Do not reject small, local, startup, newly established, or lesser-known employers merely because of company size. Also actively target established national companies and international multinationals.",
   "jobs": [
     {
-      "title": "Now Hiring: Graphic Designer 💻 We’re looking for someone creative, detail-obsessed, and ready to bring ideas to life. If you live in Photoshop, Illustrator, and Canva, apply now. - Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OSzlFNW0xcEwxN0NxSzYxaWI1WlRha1ZUOUZmdUhLeGRYY0VqWm5Wd0NRRXZ4X2t4aDJITFFqdjEwRm93WFhvMEkyNU50QXVfeHc?oc=5",
-      "published": "Wed, 09 Dec 2026 08:00:00 GMT",
-      "description": "Now Hiring: Graphic Designer 💻 We’re looking for someone creative, detail-obsessed, and ready to bring ideas to life. If you live in Photoshop, Illustrator, and Canva, apply now. &nbsp;&nbsp; Instagram",
-      "source": "Instagram",
+      "title": "Senior Web & Graphic Designer (UI/UX, Social Media & Branding Job, Lahore, ItsWebSoft - Rozee.pk",
+      "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQX2M1N3BRSHBNVXBIY1FJNnhvYm9lWFBUeHJaaHFIVTk4QjhQbm5kLTZ1WUppRTdBVG40NDJVNmVrcFRKdU1EOXdpQmxBaDdnX0FTTXlwRkd6Ry1vVDJtRWdsdDF1bjVPODhDSHhFczBUMmtFU3ZLSnFlNllQb2pZYXZEb0Jrb3c0Umw2THpjdGMxR2VpRTg4NmNoZHJHTHpTclFTb0ZOWUxpdnZ4ck45cGNLckxPeUo3TTU0U2dMMFBIWm1JbXh0NzhCTWx0VTBrdlF6bmd3TWpvbW5rOGhSUDhFcnRxQ0xBcmE3b2xmdDFkbUQ2LVc5WXRqb1VXdG5Id2hYdXhGbEN0WjdEM3RPRzZHVUpzd3MwX2x5dXppVEx4ZEotN0xNTXBUem1JVmlvWU5n?oc=5",
+      "published": "Fri, 18 Dec 2026 06:38:20 GMT",
+      "description": "Senior Web & Graphic Designer (UI/UX, Social Media & Branding Job, Lahore, ItsWebSoft &nbsp;&nbsp; Rozee.pk",
+      "source": "Rozee.pk",
       "match_score": 70,
       "cv": "graphic_designer_cv",
-      "query": "site:instagram.com \"Graphic Designer\" Pakistan (hiring OR vacancy OR \"send CV\" OR WhatsApp)"
+      "query": "site:rozee.pk \"Graphic Designer\" Pakistan"
     },
     {
-      "title": "We’re Hiring! We’re looking for passionate designers to join our creative team and craft standout brand visuals and campaigns. Available Positions: Senior Graphic Designer: 3–4 years of experience, strong creative and design skills, and proficiency in Photosh - Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB5VWwzalNSU2hCMmROeW9aanEyX1pqbzk5UzFyczY3cEpjMElzLW9GTllrRHcxVXlySDhLZndNQU1WS2kwY3V4QW9NcVMzWGNDdFE?oc=5",
-      "published": "Mon, 07 Dec 2026 08:00:00 GMT",
-      "description": "We’re Hiring! We’re looking for passionate designers to join our creative team and craft standout brand visuals and campaigns. Available Positions: Senior Graphic Designer: 3–4 years of experience, strong creative and design skills, and proficiency in Photosh &nbsp;&nbsp; Instagram",
-      "source": "Instagram",
-      "match_score": 70,
-      "cv": "graphic_designer_cv",
-      "query": "site:instagram.com \"Visual Designer\" Pakistan (hiring OR vacancy OR \"send CV\" OR WhatsApp)"
-    },
-    {
-      "title": "Sr. Administrative Assistant - Remote - primetherapeutics.wd1.myworkdayjobs.com",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNaXQxNGU4SmFFc1B4U3dJcEFuOHlLODMyMTlrbFJ0Z3hNYXNPNWtaOXBKaGhuRlYwcEhYdHU5Nl9ReVFMb2tSVVBIQzBzeDdpT3JiVnpOMzNsZkNsTWVROEZwNHhnV1JUOHo0WkxyVktnYlE4RXBWM1ZhVi1sS3JsRzFyVXNOcW5jUVdHR051QWh3c3NfTlpWdHVjSGxKS25IZG84cjg3TjBEZ2NXck1VcEQyQ3dEallzbkpqYUw3LWdPSjY4Zm9XT3lybVlXeVQzdDJxNU1Ddnh4ckpqMlExczFydVB3Y1hsRUNLRDFaeDE?oc=5",
-      "published": "Wed, 16 Dec 2026 23:44:46 GMT",
-      "description": "Sr. Administrative Assistant - Remote &nbsp;&nbsp; primetherapeutics.wd1.myworkdayjobs.com",
-      "source": "primetherapeutics.wd1.myworkdayjobs.com",
-      "match_score": 65,
-      "cv": "business_computer_cv",
-      "query": "site:myworkdayjobs.com \"administrative assistant\" remote"
-    },
-    {
-      "title": "Administrative Assistant Job at Mineralys Therapeutics - FlexJobs",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQN2t6M043VzFQT2JRTXZ5LUZJUkJ3elBoT21iSzJLZDBmNlo0VTc5LWduclBJcU9KcGZ3LUlYZnpRSUt0c2R1RE91S0l2T19hZDNVUXc4NEtIUDlZNGlXbHZWV0JqbnBDbUdXdVlKMWhGOTk2NHlSdUZncTlQVGdvTjZZMUVLQlVJSExmbTNfUjhhbnR3czJYRy1ZZGd2TzZrSkxHcGZqaV9iODVHVWtwemc4aEQyNUx6S2haTWQ2Q3ZRcFYzeGc?oc=5",
-      "published": "Wed, 16 Dec 2026 21:33:55 GMT",
-      "description": "Administrative Assistant Job at Mineralys Therapeutics &nbsp;&nbsp; FlexJobs",
-      "source": "FlexJobs",
-      "match_score": 65,
-      "cv": "business_computer_cv",
-      "query": "site:flexjobs.com \"administrative assistant\" remote"
-    },
-    {
-      "title": "𝗪𝗵𝗲𝗻 𝗬𝗼𝘂'𝗿𝗲 𝗔𝗽𝗽𝗹𝘆𝗶𝗻𝗴 𝗳𝗼𝗿 𝗮 𝗚𝗿𝗮𝗽𝗵𝗶𝗰 𝗗𝗲𝘀𝗶𝗴𝗻𝗲𝗿 𝗝𝗼𝗯, 𝗕𝘂𝘁 𝘁𝗵𝗲 𝗖𝗼𝗺𝗽𝗮𝗻𝘆 𝗧𝗵𝗶𝗻𝗸𝘀 𝗬𝗼𝘂'𝗿𝗲 𝗕𝘂𝗶𝗹𝗱𝗶𝗻𝗴 𝗜𝘁𝘀 𝗡𝗲𝘅𝘁 𝗖𝗿𝗲𝗮𝘁𝗶𝘃𝗲 𝗔𝗴𝗲𝗻𝗰𝘆! 😂 So, I recently received a test assignment for a Graphic Designer position with a salary of 𝗣𝗞 - LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPby1fbTBqR0t0WHJQNjFoRmFEeE85Uk5YNGhXelNwUG9KcmFNc1dadWZ3MkFmQWJUQW9hLS1VYkRJSWtYTEwyUWFGMXFpX3RCNk05SWFyR1hzS0dqcnVoRGxrTUEzVjlTZHRoN2tvYm9QRmlEVU1DcDZhbGxncFFKNjlCX3ZoVy0xamxjR2xiVnJTUkljUkFIeUhvbHc1ZmgyS2dlNGd6NVVqTVJj?oc=5",
-      "published": "Wed, 16 Dec 2026 13:41:09 GMT",
-      "description": "𝗪𝗵𝗲𝗻 𝗬𝗼𝘂'𝗿𝗲 𝗔𝗽𝗽𝗹𝘆𝗶𝗻𝗴 𝗳𝗼𝗿 𝗮 𝗚𝗿𝗮𝗽𝗵𝗶𝗰 𝗗𝗲𝘀𝗶𝗴𝗻𝗲𝗿 𝗝𝗼𝗯, 𝗕𝘂𝘁 𝘁𝗵𝗲 𝗖𝗼𝗺𝗽𝗮𝗻𝘆 𝗧𝗵𝗶𝗻𝗸𝘀 𝗬𝗼𝘂'𝗿𝗲 𝗕𝘂𝗶𝗹𝗱𝗶𝗻𝗴 𝗜𝘁𝘀 𝗡𝗲𝘅𝘁 𝗖𝗿𝗲𝗮𝘁𝗶𝘃𝗲 𝗔𝗴𝗲𝗻𝗰𝘆! 😂 So, I recently received a test assignment for a Graphic Designer position with a salary of 𝗣𝗞 &nbsp;&nbsp; LinkedIn",
-      "source": "LinkedIn",
-      "match_score": 65,
-      "cv": "graphic_designer_cv",
-      "query": "site:linkedin.com/posts \"Graphic Designer\" Pakistan (hiring OR vacancy OR \"send CV\" OR apply)"
-    },
-    {
-      "title": "Hiring: Senior Visual Designer (Full-Time | Onsite – Islamabad) Islamabad Tea Company is searching for a Senior Visual Designer with 3–4 years of relevant experience to lead high-impact key visuals, digital ads, and brand assets. We are looking for a visual - LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQzk2cVRLZVFfdnFNZmNrS1NpSzY2SmxfcFZWMnMxOE9Zb3hIeE00YjhDTjNVQ1BUMmhMaHpCSXRhQzJ4UExscTAybzFwanRKejctVmdieDdwVGVrZldjNE1SVV8taTRFaGVNcWpSUloxQkFCX2pYSVIzZW5pcGxFaHVWSE1BMFBaV0FKa2I1anNBbzVJenpoOEhJUjVrN180NW9GTlpkamxYY2IzYmtrLUppdEVGSXUyOHJyVmJZS0xsVVBhWUJLbWVR?oc=5",
-      "published": "Wed, 16 Dec 2026 13:30:04 GMT",
-      "description": "Hiring: Senior Visual Designer (Full-Time | Onsite – Islamabad) Islamabad Tea Company is searching for a Senior Visual Designer with 3–4 years of relevant experience to lead high-impact key visuals, digital ads, and brand assets. We are looking for a visual &nbsp;&nbsp; LinkedIn",
-      "source": "LinkedIn",
-      "match_score": 65,
-      "cv": "graphic_designer_cv",
-      "query": "site:linkedin.com/posts \"Visual Designer\" Pakistan (hiring OR vacancy OR \"send CV\" OR apply)"
-    },
-    {
-      "title": "Administrative Assistant II Job at National University - FlexJobs",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNTNQUnlZM1BjdnN2djNnNXZobnJlWFNhYkpLQzJFMlRyTlNGTDZQa0dqOXIyVTN0R1BkalNEeWVSME9xZ0NHd2xwb0o0bV9Hd2RSd1A2bTF6Ml93TFIwcWR2Q2drMEFTTVRBWXAtajA3UVd5RERWc3dOVHZXYW9VeGI5ZGdEak1jNzFPVVpoS0x5a29CY0dRWkFNeHM3Rjhuc3NXeHZPenU4dFRFd0k4b3ZHNHp2V1ZRblhPdm1xUUw5R3Z3eGc?oc=5",
-      "published": "Wed, 16 Dec 2026 13:00:51 GMT",
-      "description": "Administrative Assistant II Job at National University &nbsp;&nbsp; FlexJobs",
-      "source": "FlexJobs",
-      "match_score": 65,
-      "cv": "business_computer_cv",
-      "query": "site:flexjobs.com \"administrative assistant\" remote"
-    },
-    {
-      "title": "Administrative Assistant Job at Cherry Bekaert - FlexJobs",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZHZtcDVpc3pYaUJEMmRRUktZYlNTM3g1Um1EcXhDeWZtNW5mRmJpYllSZVlOaFM0NjhLVE10YnROejNhZVZnRmw0YVRQWl9ILS1vSkNadHhieEQzMmZJaEZibkZrXzY4Z1FNaGNjN3llNmJIY1R3XzQtRngwQ3pfQVhmVEhTemxIdmY1WkJubVBjanJOdHF3MTdVZlhjeEhYZ1RwNlJkc1dPZG9tcWUxV1pxWXlxM1lFUzdz?oc=5",
-      "published": "Wed, 16 Dec 2026 06:28:58 GMT",
-      "description": "Administrative Assistant Job at Cherry Bekaert &nbsp;&nbsp; FlexJobs",
-      "source": "FlexJobs",
-      "match_score": 65,
-      "cv": "business_computer_cv",
-      "query": "site:flexjobs.com \"administrative assistant\" remote"
-    },
-    {
-      "title": "🌟 WE ARE HIRING | Sales Coordinator – Riyadh, Saudi Arabia Plasco Plastic Industries Factory is seeking a Sales Coordinator to work at its site in the Second Industrial City, Riyadh. This opportunity suits recent graduates with a diploma in Executive Secretari - LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRG5pVFFEdHVSODVXZ0dRUER1bm5PRV96SjZDNUFDVGFoWGZyLWZmOVNPUVk3b3Z0S1A2OGgtU0hXZnI1RDgtbFJHZFYzN3BBRWZQcmhuWnNaUVlsakI4UzFOQ09SdWFpaEVDVFg4OTI4Rjk4d0hKOWdDQzdBXzlVeHZCTXpZcl81ckhMYzhpdmliZjFsQXBjQ3NyaTE0UUtBU0d1Q01sbHY0RkYxLXdnVW9JS3ZHLTVuZzlMOVpXUElWME9J?oc=5",
-      "published": "Wed, 16 Dec 2026 05:33:11 GMT",
-      "description": "🌟 WE ARE HIRING | Sales Coordinator – Riyadh, Saudi Arabia Plasco Plastic Industries Factory is seeking a Sales Coordinator to work at its site in the Second Industrial City, Riyadh. This opportunity suits recent graduates with a diploma in Executive Secretari &nbsp;&nbsp; LinkedIn",
-      "source": "LinkedIn",
-      "match_score": 65,
-      "cv": "business_computer_cv",
-      "query": "site:linkedin.com/posts Pakistan hiring \"sales coordinator\" OR \"business coordinator\""
-    },
-    {
-      "title": "Graphic Designer Job at Abacus Service Corporation - FlexJobs",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMXNLNnkxTG9RNEgzNy1UQmFaOEo1M2pSU1RiZnV4cDlCenppRHlBaU0wU3dGZm9ORUFtc1VtZU1rTWdlanltbWMtdzhrUEFQNEZieHBXaWxSRXI3TjJ5MmUtV1JYNkp4US1EeHBHSTJXejM2c0tITy1pTUNvMVAwVkpvYi1Hand5ZHFsbkVoVHlaalBsUk5ONllaU01aZGoyeFBvaUc3U0ZXYkNhZnlwY2MzTlpua1BPOGNMTEhZWWQ?oc=5",
-      "published": "Wed, 16 Dec 2026 05:14:48 GMT",
-      "description": "Graphic Designer Job at Abacus Service Corporation &nbsp;&nbsp; FlexJobs",
-      "source": "FlexJobs",
-      "match_score": 65,
-      "cv": "graphic_designer_cv",
-      "query": "site:flexjobs.com \"graphic designer\" remote"
-    },
-    {
-      "title": "Executive Administrative Assistant Job at ProfitCoach - FlexJobs",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOWE4WHFES08zbjMxVF9XUTJ4alM4bFN3bF9ueVNXYjVKUEtWejd5TUJueGduZ3B2RmtJZFR0Tk9JRFhTOWpOR1VkVXNGSm9CMDlqaTJwQTVONmw5ME5zOWlhb0tLbkZjOVdXRmgyMjJoUUpxdVNjWUw3V0c1RmxtdGF1TUF4OUw4SV9kSWNHRnhxcHpvVzZRSFRHU1ozM3o0OTl1YTYxVnVHMXZDbmxHMlFFTGRjR2pPWmFsUHRKdVkzVGE5?oc=5",
-      "published": "Wed, 16 Dec 2026 03:51:53 GMT",
-      "description": "Executive Administrative Assistant Job at ProfitCoach &nbsp;&nbsp; FlexJobs",
-      "source": "FlexJobs",
-      "match_score": 65,
-      "cv": "business_computer_cv",
-      "query": "site:flexjobs.com \"administrative assistant\" remote"
-    },
-    {
-      "title": "Video & Graphic Designer - jll.wd1.myworkdayjobs.com",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVmF0dWIwVFRGRWZXempQZUhxbTUzblJSWEpmNC03SVA0Y21xUmZfZ1ltUDk5RVlDVG12OFJTY2FObWh6dU1CWXQwRGlVTTJmSHdabExJeU1TUk1aWTI3REt6RE5sRnpZQURQS0ZnSVVNdk1kdkNWSkZ1SE9yRXp6WnltWHVlZ19UVGt5VUV1VQ?oc=5",
-      "published": "Wed, 16 Dec 2026 00:41:12 GMT",
-      "description": "Video & Graphic Designer &nbsp;&nbsp; jll.wd1.myworkdayjobs.com",
-      "source": "jll.wd1.myworkdayjobs.com",
-      "match_score": 65,
-      "cv": "graphic_designer_cv",
-      "query": "site:myworkdayjobs.com \"graphic designer\" remote"
-    },
-    {
-      "title": "Administrative Assistant - School of Electrical Engineering and Computer Science - psu.wd1.myworkdayjobs.com",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQS296MHZrQzNmUWhtT0RUSzZMcms0bGlHcEt1SVp0REVMSEtyV1lMN3Nmc0JOaFpBcEFJQ05EUl84X2VPWDhkcFR1YVNxbUtFbGtUeDByZUtTVTljXzRORll6ZThRMlc3bi1NM2hBU2NlV0xhU3c2SlVzbExqUFk5NTZ5RGQ3ZVhucDJYRDBNMllKQ3ZWdFUwYjhuZjVMNUZkalBvXy1xeFFUN3ZQbkxRSXcyWUtMWUx0NmhPQXRuVHpfcS1aRUNXWG52VkhGU1owTm5uVWNGNWk0eTNsTWFpREFXSmtKdw?oc=5",
-      "published": "Wed, 09 Dec 2026 20:11:40 GMT",
-      "description": "Administrative Assistant - School of Electrical Engineering and Computer Science &nbsp;&nbsp; psu.wd1.myworkdayjobs.com",
-      "source": "psu.wd1.myworkdayjobs.com",
-      "match_score": 65,
-      "cv": "business_computer_cv",
-      "query": "site:myworkdayjobs.com \"administrative assistant\" remote"
-    },
-    {
-      "title": "Graphic Designer - ffpar.wd108.myworkdayjobs.com",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVkQtYUdkNFZFS3Q4RjI1bkdCa21HTDNSb3JqNFFZcFFCSXJUR3prOUVxam1qd1Q4QWM4S0tpTExzcVB3eXBFUEdsVkw4bUV3VlNnQUk1V1FDVWd0M1NtUENWZW1aYVNmZkN2akQ3Z3dRVU5uYVp3ZEtIamhzNUpraFdybmNFWUFxQVE?oc=5",
-      "published": "Wed, 09 Dec 2026 18:04:42 GMT",
-      "description": "Graphic Designer &nbsp;&nbsp; ffpar.wd108.myworkdayjobs.com",
-      "source": "ffpar.wd108.myworkdayjobs.com",
-      "match_score": 65,
-      "cv": "graphic_designer_cv",
-      "query": "site:myworkdayjobs.com \"graphic designer\" remote"
-    },
-    {
-      "title": "Graphic Designer - fabletics.wd1.myworkdayjobs.com",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaHhtOHB0bTFDZFlkbmNrcEpZODg0V0loSlRtVFdReTFwb0hwVGRrSmh2ZUVMdTU4VHBvYmctUGdOWTQ3MTd5dWg0dkdPZ1pZdGdKTzlCZk5zT1VzNml0YkFNaTBXWnFYLWpQY3prODJnWHhabENwVzI3aXhmSXFUV3pDSkJOME0?oc=5",
-      "published": "Wed, 09 Dec 2026 12:03:55 GMT",
-      "description": "Graphic Designer &nbsp;&nbsp; fabletics.wd1.myworkdayjobs.com",
-      "source": "fabletics.wd1.myworkdayjobs.com",
-      "match_score": 65,
-      "cv": "graphic_designer_cv",
-      "query": "site:myworkdayjobs.com \"graphic designer\" remote"
-    },
-    {
-      "title": "Data Entry - Audit Intake Specialist Job at HealthMark Group - FlexJobs",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRDNzRUtxUDNQTkN4SXk5UXI5UE5nZ2tFa0lSVVNqUlZhU19OdFp6Vm1GU1JySnp2YmhJUURYSVg1VkstOUlfOHVzUHJJQUFGdEkyU1pWOFBYTUxDY2Q0SFNKNWtNMkxQSGZfUHBKUUFsclpia1NTTmp2eC1CeWw4UXh6ekpfUXkwLS11NHpnUzhQSWhra2w4Vm1FeHdtRG1JbWlIZEtvVk5hRGR5ZWluQXREbHVVdllSMHAxaEZ5ZG9vZjQ2N3ZCd2VtOA?oc=5",
-      "published": "Wed, 09 Dec 2026 08:00:00 GMT",
-      "description": "Data Entry - Audit Intake Specialist Job at HealthMark Group &nbsp;&nbsp; FlexJobs",
-      "source": "FlexJobs",
-      "match_score": 65,
-      "cv": "business_computer_cv",
-      "query": "site:flexjobs.com \"data entry\" remote"
-    },
-    {
-      "title": "Administrative Assistant Sr. - Cardiothoracic Surgery - mcw.wd503.myworkdayjobs.com",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTGJVaDlubHgySmNxejRsdkNQZ1ZBUEEtME1PdVQ1VjYwU2w4dmxBYi1ybDZqdXl4SlM5ZFZDRXI3aVVpM0o3bUk5N1I5RU1yeXlaLXh2dzJZR0hzSEN6LUwza0Y3Tm5paWZCTlJCek84SHUyUXVvY0JoS2ZQcXdjOGc4cHprRTB0cUVZUnBWbEdWTXJIYk5SRHM3ZVZ1dmhPVUJadzViSFVpdXY5ZUprNS1IYnhTdGF0MWxoaGwyXzg?oc=5",
-      "published": "Wed, 02 Dec 2026 22:06:32 GMT",
-      "description": "Administrative Assistant Sr. - Cardiothoracic Surgery &nbsp;&nbsp; mcw.wd503.myworkdayjobs.com",
-      "source": "mcw.wd503.myworkdayjobs.com",
-      "match_score": 65,
-      "cv": "business_computer_cv",
-      "query": "site:myworkdayjobs.com \"administrative assistant\" remote"
-    },
-    {
-      "title": "Data Entry Clerk Job at Vitae Health Systems - FlexJobs",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPLWFCUjFuRTcwNDVPRzJCczRCNXYwa3dlY1JNc0Vrckt2YWZIYlhnNHRQY2xnNHNRQi1rbDR4RW5xdTRlWjZnTERNM01uYndLNjJYdC05OWxJVWNXWU9jaFpHNGlScFh5QUlaOGFCcXM4amVYamZHRDVSRWk4OXFUcHE3SVc2ZkRKZVJmOEtxZjJFYTBRdEw1d1dqZFUyaDk5QmJlQ0wxN082M1lZekJwODdRQzB0Wmsy?oc=5",
-      "published": "Wed, 02 Dec 2026 12:11:24 GMT",
-      "description": "Data Entry Clerk Job at Vitae Health Systems &nbsp;&nbsp; FlexJobs",
-      "source": "FlexJobs",
-      "match_score": 65,
-      "cv": "business_computer_cv",
-      "query": "site:flexjobs.com \"data entry\" remote"
-    },
-    {
-      "title": "🇨🇦 The job title \"Graphical user interface (GUI) designer\" was moved to a different code and renamed. It is a good example of a title transfer.\n\nOld NOC 2021: GUI designer sits under 21232, Software developers and programmers.\nNew NOC 2026: the same job now sits under 52120, Graphic designers and illustrators, and the title is \"UI designer\".\n\nBoth codes still exist. Only this one title changed homes. \n\nWhat it means in plain terms?\n-A GUI designer is no longer grouped with software developers. NOC 2026 groups UI design with graphic design.\n-The name \"GUI designer\" is retired. The new title is \"UI designer\".\n\n#UIdesigner #NOC2026 - Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOENZcUpNaG5Rb09wVkswWllWaVd6cmlRMjItUmlsSVR1VEZuMXNvcXZlSkJlcm1PQnZIOXhWMUZJanNlZHkyRmZ6dEFGRnJkSkYwZDJfZG43OWI5X1Zic2FvNEpfbGRYVnFXZUlsVU4yUVJTRGhqeU1wajRYb0ludVZmQ0VrZlNKOGNLVFNSUFlDeWlVX0JlOFoyNjRRcXQxbmtUbW0wazBuUkxPYjBNZjRmOF9qdHFXNElhTGFxaW1QTktJOWZFUnJLOVItTkxIVkkzVnJ3?oc=5",
+      "title": "Creative Graphic Designer Job, Lahore, BuraqSystems - Rozee.pk",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNLUt0eDN5eGdTUjUwZVZsTWZGLW1hOVlWclFybWR2Qkhkdy05NHUwazNVZXRXYlMxOWRCUFgxb3NIT2RuZnJ1NV9hSWlYeVhHbk5pMjdZT3NfTTVRUUNxcmpHSm84MktTdjlwWHBvNjBZWGIydlVISkgxN2JqZTl0VzFoTVhJNnczYWxnRm5IUmxRaHdtTWVyRk1oVTE1cE5UR3ZKRTJMRXBQV1B3YzIwVjBJei1Ob2dIRTdQM3E0OG9HckFGWWxBSjRZUUw4MFVIbWdZVS1DeDQtMHBzWFdYREpOMC1xRkhaemRqU3hyMHFyM1hELVVDS3p2MDc1OWxOcHNDSU13?oc=5",
       "published": "Wed, 02 Dec 2026 08:00:00 GMT",
-      "description": "🇨🇦 The job title \"Graphical user interface (GUI) designer\" was moved to a different code and renamed. It is a good example of a title transfer.\n\nOld NOC 2021: GUI designer sits under 21232, Software developers and programmers.\nNew NOC 2026: the same job now sits under 52120, Graphic designers and illustrators, and the title is \"UI designer\".\n\nBoth codes still exist. Only this one title changed homes. \n\nWhat it means in plain terms?\n-A GUI designer is no longer grouped with software developers. NOC 2026 groups UI design with graphic design.\n-The name \"GUI designer\" is retired. The new title is \"UI designer\".\n\n#UIdesigner #NOC2026 &nbsp;&nbsp; Facebook",
-      "source": "Facebook",
+      "description": "Creative Graphic Designer Job, Lahore, BuraqSystems &nbsp;&nbsp; Rozee.pk",
+      "source": "Rozee.pk",
       "match_score": 65,
       "cv": "graphic_designer_cv",
-      "query": "site:facebook.com \"Visual Designer\" Pakistan (hiring OR vacancy OR \"send CV\" OR WhatsApp)"
+      "query": "site:rozee.pk \"Graphic Designer\" Pakistan"
     },
     {
-      "title": "CALLING ALL GRAPHIC DESIGNER‼️ We’re Hiring – Onsite Internship @ Infinite Learning! 🚀 If you’re an active university student looking to gain real hands-on experience in the creative digital industry, this is the perfect opportunity for you! ✨ Infinite Learnin - Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1NczNTTV9XYU9xVFBVczVPRlhBYjI0cGVrUWNLZThCZ2k0bnNsTS1vLTNrRF9GeHQ0NmNRajNPYVF0Q1FNc2xsakdUZUxpeUtaY1E?oc=5",
-      "published": "Wed, 02 Dec 2026 08:00:00 GMT",
-      "description": "CALLING ALL GRAPHIC DESIGNER‼️ We’re Hiring – Onsite Internship @ Infinite Learning! 🚀 If you’re an active university student looking to gain real hands-on experience in the creative digital industry, this is the perfect opportunity for you! ✨ Infinite Learnin &nbsp;&nbsp; Instagram",
-      "source": "Instagram",
-      "match_score": 65,
-      "cv": "graphic_designer_cv",
-      "query": "site:instagram.com Pakistan \"we are hiring\" \"graphic designer\""
-    },
-    {
-      "title": "Sales Coordinator Job at MCI USA - FlexJobs",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTmpXdE9HSGJGRk11dXlfeHNOUi13dmI0UTRvSFBHYkZabDg2VVhzcU9uZHVEblF1OHA3QXhXWDhGbC1lWEVRTUlubkVTMTVzU05JN3JfeXVqMEJrRXAxcS1sblhGb3Q1ZzR6OWNNR2RGZTljbENMcXFmX3RfQ0htbjdxdWxycDhQTEU1UTlzeDBGU3BDSTY4ZU9tdDRvRWNqVzNIOUJBOXo?oc=5",
-      "published": "Wed, 02 Dec 2026 08:00:00 GMT",
-      "description": "Sales Coordinator Job at MCI USA &nbsp;&nbsp; FlexJobs",
-      "source": "FlexJobs",
-      "match_score": 65,
-      "cv": "business_computer_cv",
-      "query": "site:flexjobs.com \"sales coordinator\" remote"
-    },
-    {
-      "title": "COLOMBIA 🇨🇴 We're Hiring | Graphic Designer & Marketing Assistant for Real Estate 📍 100% Remote | Colombia only 🇨🇴 ⏰ Part-time | 4–5 hours per day, Monday through Friday ☀️ Morning availability preferred At Orchid Pros, we're looking for a creative, d - LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZXczLXI5bW9yX3pnMk5jYm94QlVkcTk2eUgyOHJ4Qm94WThkS1RDcklHWVhrQU9pWVB2TUtWVktfSUZGNi1rRGVwUkctUzZKMm4ydmNaaXd0ZGNSVE12WlUtQzJuUDJaSXFWLXZiX1IwVHZxTFhZTFpiTGlnbkY2b3ZRRmpQOHRHMzB2ZC1xSXZiNUctYU5MWk1SR29FR01PSklzUXN0SmI0cnlWV0hEWFBNRkJyb3U0OVdZX2RRQQ?oc=5",
-      "published": "Tue, 15 Dec 2026 23:54:11 GMT",
-      "description": "COLOMBIA 🇨🇴 We're Hiring | Graphic Designer & Marketing Assistant for Real Estate 📍 100% Remote | Colombia only 🇨🇴 ⏰ Part-time | 4–5 hours per day, Monday through Friday ☀️ Morning availability preferred At Orchid Pros, we're looking for a creative, d &nbsp;&nbsp; LinkedIn",
-      "source": "LinkedIn",
-      "match_score": 65,
-      "cv": "graphic_designer_cv",
-      "query": "site:linkedin.com/posts \"Graphic Designer\" Pakistan (hiring OR vacancy OR \"send CV\" OR apply)"
-    },
-    {
-      "title": "Administrative Assistant Supervisor - georgia.wd5.myworkdayjobs.com",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQS01EQXNhRDZZVmpDeUNTVVFuZWxlWnZFR3JmeVY3Tjhjbm4yQWxyVnJmb01sS1FOZ2Q3cHItd3B0U0tOTERBRmt3bWlQRmtQZlp0NDhoMWRMbDVjbmd5LW1RMmtJazlTTlZxcWxJUjNyWXBJR2E0TDdFVklhX2tkUElmMFB5Vm9zMlJJM2hXbERLWW5DNjVOaF8tMlUyNzBBd2dveXVyRWhXdXFraHJoQ00wUjdISm4zR0tkeC04V0JGWHRqU01fY1Z6dWV4RGg3Q1FsZ0JLOWo4VUE3OWhUSFVR?oc=5",
-      "published": "Tue, 15 Dec 2026 21:50:17 GMT",
-      "description": "Administrative Assistant Supervisor &nbsp;&nbsp; georgia.wd5.myworkdayjobs.com",
-      "source": "georgia.wd5.myworkdayjobs.com",
-      "match_score": 65,
-      "cv": "business_computer_cv",
-      "query": "site:myworkdayjobs.com \"administrative assistant\" remote"
-    },
-    {
-      "title": "Graphic Designer Job at Everforth - FlexJobs",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWVpRaFVHTl9yOHk3cGxtUms1LW9RWF9WMEotUUh4UDVMcWx1UlVISldUY0M4a3dpZWVpTG5WRF9LUGM5VmlfOWVhV2NDNEdUOUd6eHhfWWlNYVdmT0EtbHg1eDJua0RpanIwUXcyR0ZzWk5YWXFGaE9UVkVKX1VQd2Q0VDBKd1dtc2tBMjRxczVXRzhHNklmSG9TckRFYlh3Vl9aSGc0d0dublNUYTFaUFM4UXRCRktMbVdBV2duWEdSTzVPRjFuTnQyQXM?oc=5",
-      "published": "Tue, 15 Dec 2026 21:45:07 GMT",
-      "description": "Graphic Designer Job at Everforth &nbsp;&nbsp; FlexJobs",
-      "source": "FlexJobs",
-      "match_score": 65,
-      "cv": "graphic_designer_cv",
-      "query": "site:flexjobs.com \"graphic designer\" remote"
-    },
-    {
-      "title": "Creative Designer Job at UnitedHealth Group - FlexJobs",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeGZvVzgyOTFLakdnOENVdWpNVjZZMmxoSUYxR3BrZnBFLWdSMWtsMFR0Z0p3S2N3U01mSmlyeUVGS2NFZWpvRVp3UVV5STk0dURvWkhicjZISTBEd3IzdnJ6V0JOMFZHajhrU1ZtNjk5aWc3OHhub0o4R25VeE1iX2N6TDVjdXE3ODY3WHpFd3lKX1d0Tk43SzBGSnFjeUF5bHlKanJDMnlXOU1QY0w0aTRFQ1dsSTA?oc=5",
-      "published": "Tue, 15 Dec 2026 20:05:15 GMT",
-      "description": "Creative Designer Job at UnitedHealth Group &nbsp;&nbsp; FlexJobs",
-      "source": "FlexJobs",
-      "match_score": 65,
-      "cv": "graphic_designer_cv",
-      "query": "site:flexjobs.com \"graphic designer\" remote"
-    },
-    {
-      "title": "Junior Administrative Assistant (Disability Hiring) - hitachi.wd1.myworkdayjobs.com",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeXRLQ0pDa2VuQW9zMWJJSm1VRWdaSUxtSExKSlZiV1VkWTJCcmNaN0FoYzVrSjI3RlVBQWpaSnRvWHltT1hSeUhKdVVWMlpxVEEwOXIyNXZ3MTd3OU9uZW5SdDhBZDlIN3RFZEFJd3phbjVzcllvNFdrS084NVlPS3NPRkFaa1RwazdSSEJJYXZ6NzNERThVSlUzUkozOEk2R1cwcDNndEdvMy1hdlZ6cnFxYVZqR3M?oc=5",
-      "published": "Tue, 15 Dec 2026 18:39:19 GMT",
-      "description": "Junior Administrative Assistant (Disability Hiring) &nbsp;&nbsp; hitachi.wd1.myworkdayjobs.com",
-      "source": "hitachi.wd1.myworkdayjobs.com",
-      "match_score": 65,
-      "cv": "business_computer_cv",
-      "query": "site:myworkdayjobs.com \"administrative assistant\" remote"
-    },
-    {
-      "title": "Sales Coordinator, Financial Services Team Job at NielsenIQ - FlexJobs",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTjlqY2tDVjNHOGJENmFWX3NFMW4xcjlXU2FMNC1uWHFTVnJMS2w3dUtiVEFGdU9PcGh6UFFHV1duNlo5V2FhLWYyM0IwcV9hZWM1VDg0eEtsTkxaaFI4bDF1R1M0WFJqQkRzYUZRSjM3ZTMzeWZOOXNXeWQ1eWdVaG5kOHZwdU9SRFQ2M3hFM2x6YzBBN09MYVhIYnIzNzIwN2VQM2xyajJwVnhSdUJxb2tYT1dvNG85eUsyTUUwY3IzelR1UTgybnhJSQ?oc=5",
-      "published": "Tue, 15 Dec 2026 16:57:31 GMT",
-      "description": "Sales Coordinator, Financial Services Team Job at NielsenIQ &nbsp;&nbsp; FlexJobs",
-      "source": "FlexJobs",
-      "match_score": 65,
-      "cv": "business_computer_cv",
-      "query": "site:flexjobs.com \"sales coordinator\" remote"
-    },
-    {
-      "title": "🚨 Hiring Alert | PharmaConnect (Pakistan) Multiple Positions – Genetics Pharmaceuticals 🏢 Genetics Pharmaceuticals 📍 Lahore, Pakistan 🎓 Current Openings Include: ✅ Senior Creative Designer ✅ Assistant Manager Regulatory ✅ Senior Product Manager – - LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUWhoM1ZzdHd1MDNGbmFUQ0hickpUQ0Y1S1NjTVJ3R3hkS1Fwek5QdExWMkZrSHd2dHIxcHZaSkdoWC1td2VkMHNfX0pkVkd2WUlFektOYU9OYlNTRDFKM1V5MUJEZGRHTm5DRGZsS01lQVNDc080SkZETk9MVFFvZHB1RjluUXZfb3FOWUwxdzAtN3ZYT0dlNXlKYnNEMExlQjlkaVBGSVBfclI1SV90SzVIbGlxblpxdWNYVWRXYU4?oc=5",
-      "published": "Tue, 15 Dec 2026 15:01:16 GMT",
-      "description": "🚨 Hiring Alert | PharmaConnect (Pakistan) Multiple Positions – Genetics Pharmaceuticals 🏢 Genetics Pharmaceuticals 📍 Lahore, Pakistan 🎓 Current Openings Include: ✅ Senior Creative Designer ✅ Assistant Manager Regulatory ✅ Senior Product Manager – &nbsp;&nbsp; LinkedIn",
-      "source": "LinkedIn",
-      "match_score": 65,
-      "cv": "graphic_designer_cv",
-      "query": "site:linkedin.com/posts \"Creative Designer\" Pakistan (hiring OR vacancy OR \"send CV\" OR apply)"
-    },
-    {
-      "title": "🚨 Hiring Alert | PharmaConnect (Pakistan) Senior Creative Designer 🏢 Genetics Pharmaceuticals 📍 Genetics Marketing Tower, Sundar Industrial Estate, Lahore 🎓 Qualification: Bachelor's / Master's degree 6–7 years relevant experience Experience in designi - LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaEc1a1cyQUFKWm1kQm94VXozQ2xIQVBlR1VMWFRqS0RwTWNuV2NIR1FKOG1rTVlidVd0YUxXUnNEdVNQVTJjRlc4bllCS2VuZUd1cm1JdHg3OFlpdjRodDRoQ0IzdG5mU1ZGYzdIdGxuTlMzUEc5UzFRUEFPY294djJGWk1tVlRob1NxZEZzdUVjMVFERU83NDl3WVR3bFl6RU5BTC1NdndkRFRwZDVaQ0JYaWRfSWxCQzA5azVSeG0?oc=5",
-      "published": "Tue, 15 Dec 2026 14:55:36 GMT",
-      "description": "🚨 Hiring Alert | PharmaConnect (Pakistan) Senior Creative Designer 🏢 Genetics Pharmaceuticals 📍 Genetics Marketing Tower, Sundar Industrial Estate, Lahore 🎓 Qualification: Bachelor's / Master's degree 6–7 years relevant experience Experience in designi &nbsp;&nbsp; LinkedIn",
-      "source": "LinkedIn",
-      "match_score": 65,
-      "cv": "graphic_designer_cv",
-      "query": "site:linkedin.com/posts \"Creative Designer\" Pakistan (hiring OR vacancy OR \"send CV\" OR apply)"
-    },
-    {
-      "title": "Assistant Graphic Designer, Creative Marketing Job at Abercrombie & Fitch - FlexJobs",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNUUxvVTE0ZExzSmhWQXU1ODVlQ3RsZ2VnYmdTQlJ2M2xjNzhvUFEzUUJZOEU4djJMSEY2RGZQenNNMVh4X3NHWXpIN01YTzd2WG1mWWhtYWY5WENzQUpaeWVaMXpYUktVVlRIaVVMREVkYndRN3pvanpyRW9xNkF2djkyeWVhOENHQ3A1R1p1cG5nVkljaUt2WS1FUDctN1g2VEp6OEt5UWFFSzdyeXVSMlpkRHJvQ3RjSl90X3NFN1Y0dW1xRXlGTEhIVzlWekFtUngzd09rZmY5WXc?oc=5",
-      "published": "Tue, 15 Dec 2026 12:22:13 GMT",
-      "description": "Assistant Graphic Designer, Creative Marketing Job at Abercrombie & Fitch &nbsp;&nbsp; FlexJobs",
-      "source": "FlexJobs",
-      "match_score": 65,
-      "cv": "graphic_designer_cv",
-      "query": "site:flexjobs.com \"graphic designer\" remote"
-    },
-    {
-      "title": "Administrative Assistant - prysmiangroup.wd3.myworkdayjobs.com",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUWZMbWc4WGJfTHpYcm5mT0FBZVhEanBEUVdGa0ZGQ3E1ZG1YQks0LWFwU3pPMFNyUWlJNTBxVTMzVXpDblg2UGZEeDBSWlFkTGItXzJNQlJFbXFJdVVvcU1PZG9lTHBQWFpLTi14X0pWNlJwQkVaNi01VEdHa0QwMTFxSG9BT3NBaFFDYVpLcHJRcng3dUlTUklR?oc=5",
-      "published": "Tue, 15 Dec 2026 06:50:09 GMT",
-      "description": "Administrative Assistant &nbsp;&nbsp; prysmiangroup.wd3.myworkdayjobs.com",
-      "source": "prysmiangroup.wd3.myworkdayjobs.com",
-      "match_score": 65,
-      "cv": "business_computer_cv",
-      "query": "site:myworkdayjobs.com \"administrative assistant\" remote"
-    },
-    {
-      "title": "Administrative Assistant - psu.wd1.myworkdayjobs.com",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOTBoSG93ZTFtSkVkLUdPb25mbExYWW45WlpmeTdfczhVQXMzRkRfQW40MDRvQWJLVk93aWtZVzlVYXRtbmNkMjZKVEVhbm1id0s4YUhzbTE5bU5KZllQSFBUc0R6cE1TbFBSRllzYXd6YlUzWDJUNEJEZzB1UE56a3BfZU1HemV5aWNtYVNpMkZLa2JKV0hoZjcyYw?oc=5",
-      "published": "Tue, 08 Dec 2026 09:38:33 GMT",
-      "description": "Administrative Assistant &nbsp;&nbsp; psu.wd1.myworkdayjobs.com",
-      "source": "psu.wd1.myworkdayjobs.com",
-      "match_score": 65,
-      "cv": "business_computer_cv",
-      "query": "site:myworkdayjobs.com \"administrative assistant\" remote"
-    },
-    {
-      "title": "Administrative Assistant - qnity.wd503.myworkdayjobs.com",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcFJ4M3p0ZWppbElmTWZKRXZZS0VST29YSll5cHhXSVBRYm1QWmloS2lGeFl5TWxNX0xUdUdoNXI2c28yTGt3elplY3ZUdDE1LTNsQU4zNXlVb3VGRmpFSXFEMzBFRVJzYXdPa1VzWnBvYWlyS01GeUc2MVZnUUxHRFpZa1U1Tl8zYm9qOGRiUEo?oc=5",
-      "published": "Tue, 08 Dec 2026 09:09:32 GMT",
-      "description": "Administrative Assistant &nbsp;&nbsp; qnity.wd503.myworkdayjobs.com",
-      "source": "qnity.wd503.myworkdayjobs.com",
-      "match_score": 65,
-      "cv": "business_computer_cv",
-      "query": "site:myworkdayjobs.com \"administrative assistant\" remote"
-    },
-    {
-      "title": "Sales Coordinator, Consumer Sales Job at IGN Entertainment - FlexJobs",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWUpiQzVwWXhPeXpoQ1lWajRKTHlXcjl6YzBpQjNTSDZBLTJZR0NKVXo0MVRfMFRNVlF5M0oyakFfbkF2R2VMWVhna2stUUpNTjBySjNJeldQb3JJaDBMMTNkWHhFbFpLZFRKLV93bGhkTFk2X0V5cmx6dWhTdGhDSGVfdDJ3eF9YbFRnanowYnJpQjNDQloxd1VGNG11Sm9GRFVTWHJHbXgxRExDTUFPdm5PNmtyb0tyeXBxelVsYjI1T0g3dklwNkJR?oc=5",
-      "published": "Tue, 08 Dec 2026 08:00:00 GMT",
-      "description": "Sales Coordinator, Consumer Sales Job at IGN Entertainment &nbsp;&nbsp; FlexJobs",
-      "source": "FlexJobs",
-      "match_score": 65,
-      "cv": "business_computer_cv",
-      "query": "site:flexjobs.com \"sales coordinator\" remote"
-    },
-    {
-      "title": "Administrative Assistant (UAE National) - parsons.wd5.myworkdayjobs.com",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeTQySFFoYldPV0w3TFZBN1EybFRLN3RZY1JiR3NWSnlSSVBlU2NIUWkyTzJwVG8tSUxjeG1PT0JTYXVVazllTS1HM1Z5d0FvQVpDc2tiMk5xT0hZMWh2S3ZKZFBoMjdrX2k0NFFjMkNZQ0J4alpLV2k1UVZFLVMyT2xOMEl2SW90UDVxY0xtNWlnUmIweThONzhZMGR1SnNpZDdfTQ?oc=5",
-      "published": "Thu, 17 Dec 2026 20:15:54 GMT",
-      "description": "Administrative Assistant (UAE National) &nbsp;&nbsp; parsons.wd5.myworkdayjobs.com",
-      "source": "parsons.wd5.myworkdayjobs.com",
-      "match_score": 65,
-      "cv": "business_computer_cv",
-      "query": "site:myworkdayjobs.com \"administrative assistant\" remote"
-    },
-    {
-      "title": "Three remote roles, one company. Statusphere Inc is hiring for these remote roles: • Sr Brand Partnership Manager • Graphic Designer • Sr Agency Partnership Manager See them and apply: https://lnkd.in/eMH8Vnhw - LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSV9idm1DUmJrTGhhVjg4UVRVbXNpSl9tMUdZYlVNSkYxOThPVTkxdWMzUTBhMEJSMWxrV1gwMC1YMVdRdFVmbk5EUGl5ZmstaGN1RTRNNExMbGYwZ09qZFlzV19US0pKT0ZWUGpzRkRiLWswaGM2QzNKckRLd0FOTU5VcVprYWdNakgzWTc5djBiS1JVb2RKaVZXQTRDQmdpdjhQb2s4UGlmdlZCQjhsV19kc1VPRlpLR3VjRXd3?oc=5",
-      "published": "Thu, 17 Dec 2026 13:41:38 GMT",
-      "description": "Three remote roles, one company. Statusphere Inc is hiring for these remote roles: • Sr Brand Partnership Manager • Graphic Designer • Sr Agency Partnership Manager See them and apply: https://lnkd.in/eMH8Vnhw &nbsp;&nbsp; LinkedIn",
-      "source": "LinkedIn",
-      "match_score": 65,
-      "cv": "graphic_designer_cv",
-      "query": "site:linkedin.com/posts \"Graphic Designer\" Pakistan (hiring OR vacancy OR \"send CV\" OR apply)"
-    },
-    {
-      "title": "📢 WE ARE HIRING – GRAPHIC DESIGNER Pakistan Interiors & Furniture Expo (PIF Expo) is looking for a creative, skilled, and detail-oriented Graphic Designer to join our team. Key Responsibilities: Design engaging social media posts, banners, and promoti - LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPX0lwQ1daZl9lT0dHY0pBUnFqZTE5Uzc5QUNucDZUUEZ3LTh4S2dWaEdyZDVzdmxDM3A0NHZHdnpHTE1PSndXVkUwYURFZFVJaHd3RTQtS1llYndNOWx3ZnVjT1l6QWhmekFzeFFnREZlZXQ4TV9DNGNOckk3dHZZQ3dSQ0RPSGJ5ZFdzdnhMTE5IeVBUVE1Ha1VDNzVucmtZQlJ5QWZWekNhS0dZTzVZc19UMHk3NHQtQ2NieGFRU0Z0VkxXY3JjZEk1SXlHSlA5MGNMQ0dobmJ3cFU1ZXR5SXBR?oc=5",
-      "published": "Thu, 17 Dec 2026 12:05:32 GMT",
-      "description": "📢 WE ARE HIRING – GRAPHIC DESIGNER Pakistan Interiors & Furniture Expo (PIF Expo) is looking for a creative, skilled, and detail-oriented Graphic Designer to join our team. Key Responsibilities: Design engaging social media posts, banners, and promoti &nbsp;&nbsp; LinkedIn",
-      "source": "LinkedIn",
-      "match_score": 65,
-      "cv": "graphic_designer_cv",
-      "query": "site:linkedin.com/posts \"Graphic Designer\" Pakistan (hiring OR vacancy OR \"send CV\" OR apply)"
-    },
-    {
-      "title": "Executive Administrative Assistant - medaviehs.wd10.myworkdayjobs.com",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdFE5T3ptc09IUFAtZEZzTmJzOEg0WEstSlJ1QXA3ck5CbENxd2lFRGNZM0tQYWlEU3BqUDI4R0ZobUZZMFpfd1E1ZGwzczBOYUUwMTlhYlRrQi04RlQ2bmhBaWNoYk1HbElLMnpaLU42dHNYUHF6Mmo3b2hFQTJEWXdhbmFEVEVrRmZCVjhuc1p4YTdoT3lsaFNTY0RRTHQ3aXpfX0gyaFlXNVlhdmxGZXF3SkVTdWZ6LUpHMVg1Z3ZTRXM?oc=5",
-      "published": "Thu, 17 Dec 2026 12:01:45 GMT",
-      "description": "Executive Administrative Assistant &nbsp;&nbsp; medaviehs.wd10.myworkdayjobs.com",
-      "source": "medaviehs.wd10.myworkdayjobs.com",
-      "match_score": 65,
-      "cv": "business_computer_cv",
-      "query": "site:myworkdayjobs.com \"administrative assistant\" remote"
-    },
-    {
-      "title": "Visual Designer and Video Editor Job at ICONMA - FlexJobs",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUHNTVXNrMEYzaWV3VGZLNmdnc0ViTW44cUpraEhTeGRoQmVqRGFLOGxWejJZbm16UGJJTUk1d1R6MHhCX2cteVlwWTNBaXRRMzhjYXdWcGJjRUJqV1RCb1ZyOGE4cUpQTnhCakc3ekV1QnVjUzVGdWNWbWUtUFF3UjF6WFhpSmZjRVFWeWx2UElzV0llNjItek1HV3pJRUg1UjhLTXUxOGhFSGprY3lvMWxlNWxqSGJGcVl3?oc=5",
-      "published": "Thu, 17 Dec 2026 11:52:34 GMT",
-      "description": "Visual Designer and Video Editor Job at ICONMA &nbsp;&nbsp; FlexJobs",
-      "source": "FlexJobs",
-      "match_score": 65,
-      "cv": "graphic_designer_cv",
-      "query": "site:flexjobs.com \"visual designer\" remote"
-    },
-    {
-      "title": "Administrative Assistant - Gastroenterology and Hepatology - wisconsin.wd1.myworkdayjobs.com",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNFRCQjZBRzhOUm5Idk1MbGZ4UG0zZFdrUWNBRW1jWS1MVVk5WnBrZGFwSjFfOG9wV2RMa2JBT3pjUFhNWTdQd1ZrVGtLZWV6eWkzUDVvY1A1SEp2dTdFMGRTU2E4YW1CV3hBSFZkMnRTcC1LRXJyVlV4amxtSGw3WlhMM0ZnVFR2VnBVTWt0SkZxdldBNmN4N2lHTC1QRTBUYkNWT3RqYV96YlR3MGduWHdYTlFzc0pVY1ViRnhYc1FKckw0SUpPaE9KUTBMTnVEb0VMUzhlRno?oc=5",
-      "published": "Thu, 17 Dec 2026 11:08:49 GMT",
-      "description": "Administrative Assistant - Gastroenterology and Hepatology &nbsp;&nbsp; wisconsin.wd1.myworkdayjobs.com",
-      "source": "wisconsin.wd1.myworkdayjobs.com",
-      "match_score": 65,
-      "cv": "business_computer_cv",
-      "query": "site:myworkdayjobs.com \"administrative assistant\" remote"
-    },
-    {
-      "title": "Administrative Assistant III Job at Everforth - FlexJobs",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOeS1kMVRrYW1vZjBPX2owbVEySVpKSTZ6T0hhcG5LZWd4UnMtc3BfU3ZKMXdMMURNRkJlSktFNHdZbkhoc0N5bmlWSmZXR2V4cXVRRlEta2Jfb1FBWnBVUW9lbldiVlg2QXMxUlZGaE04VWlqS1htSk1XTFJvOEpGdElTdVFrVlgzT1MxbDZpLWlXWUlBQ1RXbmMzbmtncmxTVjBGdzh2bWQyTy03MDhscmdheDZialdVeWxQSVdPVmY3ZTdUTEdsaGY5MmNrdw?oc=5",
-      "published": "Thu, 10 Dec 2026 13:21:01 GMT",
-      "description": "Administrative Assistant III Job at Everforth &nbsp;&nbsp; FlexJobs",
-      "source": "FlexJobs",
-      "match_score": 65,
-      "cv": "business_computer_cv",
-      "query": "site:flexjobs.com \"administrative assistant\" remote"
-    },
-    {
-      "title": "Jobgether - Video Editor and Graphic Designer Virtual Assistant - Lever",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1Rai1RZGNra2RIZFhabW95M0xWdUhiZElFZERUTWJMVWstd3NGemh5S05HVnUzVVp1UmNPOWx2bFdJUjN2N0NrNWpKVmw4T3U0YW9KaW9kY29BNlZlUUI2RTZTeDR2Vkl4S0JyVGpwcXZyYllSbUZV?oc=5",
-      "published": "Thu, 10 Dec 2026 11:54:13 GMT",
-      "description": "Jobgether - Video Editor and Graphic Designer Virtual Assistant &nbsp;&nbsp; Lever",
-      "source": "Lever",
-      "match_score": 65,
-      "cv": "graphic_designer_cv",
-      "query": "site:jobs.lever.co \"graphic designer\" remote"
-    },
-    {
-      "title": "Data Entry Specialist Job at Aris Solutions - FlexJobs",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdGlLVExSUWNnSkJXX2d6QmUwNE5tUjNWY1FvdHBPTldMQTBhbDc0YU1kN1hDdzBuZHRaQWFNcDhVTE5Wek5hd0J1aDlXTHNJWVBPQlBKVGgwcnBmOHdiRC1Mb3M4V0RhZ3REd0RvczNHZ0NGNGRGd09MVG5adWVsNFp4NHUxZUlZQzE3b0xiM2x2ZDVmcTNKWHYzbWt1N1AxMWpoOE1hZmN0R0ZYS045UzVTZ2JnNlU?oc=5",
-      "published": "Thu, 10 Dec 2026 09:27:06 GMT",
-      "description": "Data Entry Specialist Job at Aris Solutions &nbsp;&nbsp; FlexJobs",
-      "source": "FlexJobs",
-      "match_score": 65,
-      "cv": "business_computer_cv",
-      "query": "site:flexjobs.com \"data entry\" remote"
-    },
-    {
-      "title": "Senior Visual Designer Job at Aquent - FlexJobs",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQUdNS1MxSmZKQUFnam8zT2t2akF6MkM0VGFZSEx0R3hMNjBtVEtKMVlVREU1VmhoTVM4aEZwZ2tRNHFhNnEwaUhWMU0tRTllbGpvUEpJT1R6ZmIzY0dROHNDVy1ib2FEYnVDdzB0ZUl4YnRFYk5JLW9lMXFnakZ5aTdRQWxOTG1JUTRsc0MtbEdreE8wN21jSnV5a3hpU00tTGhHVEluVnJnTC1rT3c?oc=5",
+      "title": "Graphic Designer Job, Faisalabad, Revolux Digital - Rozee.pk",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQZ0ZhSzdHdy05dGlRN2cxMHFpVDkydHdldVV1OF9GeGt6RGxFOE1pcndWeUx1RzlDT2o2TlZFNzIyRjRERWhqby1nQnpCOGNxclNKSjFfdVZJYVBZQmZZWFVDOVd3WkMxTWNCc2VzNVlUTmxsSG5FYXdvNE5sY0JHZDd3aGROUGF1SzJiMzlvbnZPZW11YXUzV3JlRVlnTFpoM29zaDltdWFaYkprQkg4LWR6MGJNUkRPbUFmRld4S3YxWmptQkFaS1haa0tMRnhudzhiU0JQUUt1RkZBd3ppQ1VpQUladWhHUWJUVUxiV09oVWdQRW4waldVbnotMWpGYVNqdjI4N3BkbUVV?oc=5",
       "published": "Thu, 10 Dec 2026 08:00:00 GMT",
-      "description": "Senior Visual Designer Job at Aquent &nbsp;&nbsp; FlexJobs",
-      "source": "FlexJobs",
+      "description": "Graphic Designer Job, Faisalabad, Revolux Digital &nbsp;&nbsp; Rozee.pk",
+      "source": "Rozee.pk",
       "match_score": 65,
       "cv": "graphic_designer_cv",
-      "query": "site:flexjobs.com \"visual designer\" remote"
-    },
-    {
-      "title": "🎨 Turn Your Creativity into a Professional Career with Arena Multimedia! Dream of becoming a Graphic Designer, Visual Artist, or Creative Professional? It's time to turn your passion into powerful skills! 🚀 Diploma in Visual Communication (DIVC) 📚 1 Year Co - Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE52dVZ6X0doeEVGM1dKeFV3T0ZaREhWaVJVa0x2LUduVEhSR002b0dkeDB5dGJWdGluRENsbm5PanY4eWZoUjhuTERGY0lQLWM4WGc?oc=5",
-      "published": "Thu, 10 Dec 2026 05:00:08 GMT",
-      "description": "🎨 Turn Your Creativity into a Professional Career with Arena Multimedia! Dream of becoming a Graphic Designer, Visual Artist, or Creative Professional? It's time to turn your passion into powerful skills! 🚀 Diploma in Visual Communication (DIVC) 📚 1 Year Co &nbsp;&nbsp; Instagram",
-      "source": "Instagram",
-      "match_score": 65,
-      "cv": "graphic_designer_cv",
-      "query": "site:instagram.com \"Visual Designer\" Pakistan (hiring OR vacancy OR \"send CV\" OR WhatsApp)"
-    },
-    {
-      "title": "Superior University is looking to hire for below roles across Lahore.\n\nFor University Campus – Kot Araian Campus\n\n1. HR Executive Healthcare\n2. MTO HR (HR relevant degree only)\n3. Assistant (Min Intermediate)\n4. Graphics Designer Intern\n5. Graphics Designer (Male)\n6. Senior Graphic Designer\n7. Gym Instructor (Female)\n8. Social Media Executive*\n9. Sports Executive\n10. Assistant Manager Sports\n11. Security Guards (Males)\n12.Security Guards (Female)\n13. Office Boy\n\nFor Corporate Office – Gulberg\n14. Accounts Officer (1-3 years)\n15. Procurement Executive\n16. Procurement Intern\n\nApply now\nhttps://talenthubsol.com/jobs/multiple-position-at-superior-university/\n\nFor more jobs alerts follow talent hub sol\nhttps://whatsapp.com/channel/0029VbBWmdNFi8xUlH0cZO3b\n\n#SuperiorUniversity #HiringAlert #JobsInLahore #LahoreJobs #CareerOpportunities #JobVacancies #HRJobs #GraphicDesignerJobs #AccountsJobs #ProcurementJobs #TeachingUniversityJobs #FreshGraduates #ApplyNow #TalentHubSol #PakistanJobs - Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPcDdHZThHZW1Sd1R4cWtxOVhkTy03c3RpSXpQRkI4dGhaWlNka3B2RlE5Q2dEYXdHSkRYSVE3aW1xaTdOdWpDdEo5UVoxem5qZzlvNGVRb1ZYQzAyT0Y3VFVBVHhHSmJSVmRCSy1hOTZGQWpTanhaU1lmZVNycTRtWXFwNmZJRlo2T3k5Z0pQVEZyYzNXR3o1UHNmNUxKcm5JaWZWUzBUQzNYSHBJdVBBdkVVOUp1Unh5OXp4RDJYMi1HT1dGT0VuZzJCZ0Nrc2M3YXgzaFBscEwyRzJu?oc=5",
-      "published": "Thu, 10 Dec 2026 04:30:56 GMT",
-      "description": "Superior University is looking to hire for below roles across Lahore.\n\nFor University Campus – Kot Araian Campus\n\n1. HR Executive Healthcare\n2. MTO HR (HR relevant degree only)\n3. Assistant (Min Intermediate)\n4. Graphics Designer Intern\n5. Graphics Designer (Male)\n6. Senior Graphic Designer\n7. Gym Instructor (Female)\n8. Social Media Executive*\n9. Sports Executive\n10. Assistant Manager Sports\n11. Security Guards (Males)\n12.Security Guards (Female)\n13. Office Boy\n\nFor Corporate Office – Gulberg\n14. Accounts Officer (1-3 years)\n15. Procurement Executive\n16. Procurement Intern\n\nApply now\nhttps://talenthubsol.com/jobs/multiple-position-at-superior-university/\n\nFor more jobs alerts follow talent hub sol\nhttps://whatsapp.com/channel/0029VbBWmdNFi8xUlH0cZO3b\n\n#SuperiorUniversity #HiringAlert #JobsInLahore #LahoreJobs #CareerOpportunities #JobVacancies #HRJobs #GraphicDesignerJobs #AccountsJobs #ProcurementJobs #TeachingUniversityJobs #FreshGraduates #ApplyNow #TalentHubSol #PakistanJobs &nbsp;&nbsp; Facebook",
-      "source": "Facebook",
-      "match_score": 65,
-      "cv": "graphic_designer_cv",
-      "query": "site:facebook.com \"hiring in Lahore\" \"graphic designer\" OR \"office assistant\""
-    },
-    {
-      "title": "Senior Graphic Designer - Multidisciplinary Job at Pluralsight - FlexJobs",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNeVhPTm1HV04yZUxNdnFBbWJoc2xvZk0tQmFVck1NY1BtcUtLVUF0Y1h5MHA2ZzdnT1VXZ0cyMzd3RS1oUWJGNEJad1BQNEJJaER0R21NdUJ6WnhRMUhzeklVLXZlQ3N0Ym5ld1FEM0JvYm1mS0lUNXY3RUVrbGNzV0lRNmIzUzJQVnZHbm1BcWVhZnJNbWlfVjZKNDdtTHBUZEwzLVhEd20tdnE3bi02NEltcHhFOVNUUzZHMXNmdUJfQkhhbmlKNkpNenYxZw?oc=5",
-      "published": "Thu, 03 Dec 2026 17:10:26 GMT",
-      "description": "Senior Graphic Designer - Multidisciplinary Job at Pluralsight &nbsp;&nbsp; FlexJobs",
-      "source": "FlexJobs",
-      "match_score": 65,
-      "cv": "graphic_designer_cv",
-      "query": "site:flexjobs.com \"graphic designer\" remote"
-    },
-    {
-      "title": "Senior Graphic Designer, Digital Job at Clark Associates - FlexJobs",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdHNvdC1pQXFnek5oQzZZaC1HdlhiVFBxZEoxSHdkWWM0bTZQMkJya2NVZmJWTXRxUVFNZ2tVQzBKZnQ4ZVFjTmVoanViWHVwZjQ0WHhvblcwTm5wOHk4VTd6TWFRZE1lb2dQaTNxWUxWWTRqblpkR3B1T2R4b3RTc2ktd3dlQVFaVnd2M0xjVFdTZVZSOFM0eEV4RmkyV0xWWS1YQW1LQkVDZ2UzMUdkdlFYS2pFejgtOWdFZmEyNWJFS1dvNV9Z?oc=5",
-      "published": "Thu, 03 Dec 2026 14:39:44 GMT",
-      "description": "Senior Graphic Designer, Digital Job at Clark Associates &nbsp;&nbsp; FlexJobs",
-      "source": "FlexJobs",
-      "match_score": 65,
-      "cv": "graphic_designer_cv",
-      "query": "site:flexjobs.com \"graphic designer\" remote"
-    },
-    {
-      "title": "Senior Sales Administrative Assistant - National Accounts Job at Grainger - FlexJobs",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZUhSaE5lRDYwd2xINHVMeV90YjNsOHpPSl8tQi1pVDIzdDRjSWJsRlBCWlhCdGk2UmM3SFN3Wnd3YnQ4cWZjLU9GdFFnZ1FOZktoNXFyaGtlMnQtaEowRE9lX1hUa1dVZW1DVUEtdWtkUHVJeDN4UGJuQkZrY2dUMmVRc2d5T3VsVHQwbVVucXhMMllncWZLZlVnbGtPOHE5eHR1c2lENUE0VXQ3V2N4ajV2cm5LcXlzdkRYb2JqRW1SaGI0d1NvdTJRWFdJZVdDVldYbG9OZFVZNkdv?oc=5",
-      "published": "Thu, 03 Dec 2026 09:59:07 GMT",
-      "description": "Senior Sales Administrative Assistant - National Accounts Job at Grainger &nbsp;&nbsp; FlexJobs",
-      "source": "FlexJobs",
-      "match_score": 65,
-      "cv": "business_computer_cv",
-      "query": "site:flexjobs.com \"administrative assistant\" remote"
-    },
-    {
-      "title": "Senior Visual Designer - collegeboard.wd1.myworkdayjobs.com",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPdDBDRXZMalFzcGctNmJ1Z1BpWm43UnV6ejFvSlNoSGRvYTB4OTdtRFRpOFRYRDVUcTAyV2sxVkhKVnN2a212aTlZNjQ0ZmpXVmdIZjRsd2VHWDJrZm94YlBIT3c5bVpRRzVrUF9wTTM0M2lzbVdvR01sb1pVMlRyVVJpeTFBM2lMMUFDR0I2WGlhSUV4cEFzYWRkZTRmc09MNHctYS1VbUlHc2lNbjFZWkhDcHpIdklfdjFHRXVvaW5DQllUVVJFM2pJSDZQbV9paGxpaWN6R1Iwd2x5TGJERmo3Rmg?oc=5",
-      "published": "Sun, 20 Dec 2026 06:20:02 GMT",
-      "description": "Senior Visual Designer &nbsp;&nbsp; collegeboard.wd1.myworkdayjobs.com",
-      "source": "collegeboard.wd1.myworkdayjobs.com",
-      "match_score": 65,
-      "cv": "graphic_designer_cv",
-      "query": "site:myworkdayjobs.com \"visual designer\" remote"
-    },
-    {
-      "title": "We're Hiring: Remote Graphic Designer One of our clients is looking for a creative and skilled Graphic Designer to join their team remotely. Job Type: Remote Salary: Market Competitive Requirements: Proficiency in graphic design tools (Adobe Photoshop, Illu - LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNV0RoQ0lSTDZfYUdQSGhPYWFIYXpRZG1uaWRzQWg3UmFGUTNYcTVkLXkwU0d4dEh2SC0zZFlkRXJqTUJ0M3c2eTlYdVVUTG1jdmRXZXcxMFZNekVORmZxZGlPNFJzVjg3VV95bHhaZHFkV0d0LVI0RnNHNldZaFJ4QjhDZ1dVdHYxVlZ4Ny10SFBiVGdqZW55NGVHa1h6ZkRrZjdMbjZSd0lCckcxdENxZjV2OXB5ekd3Y2ZHQ1ln?oc=5",
-      "published": "Sun, 13 Dec 2026 18:57:12 GMT",
-      "description": "We're Hiring: Remote Graphic Designer One of our clients is looking for a creative and skilled Graphic Designer to join their team remotely. Job Type: Remote Salary: Market Competitive Requirements: Proficiency in graphic design tools (Adobe Photoshop, Illu &nbsp;&nbsp; LinkedIn",
-      "source": "LinkedIn",
-      "match_score": 65,
-      "cv": "graphic_designer_cv",
-      "query": "site:linkedin.com/posts \"Graphic Designer\" Pakistan (hiring OR vacancy OR \"send CV\" OR apply)"
-    },
-    {
-      "title": "Seasonal Administrative Assistant - cbh.wd12.myworkdayjobs.com",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQT3NzbGh4eHg3bEFYZmVSX29qU2JVeXN5aUJGMWl2YXM3dmxXY0liUmxXZXIwT1E5Skw4VGNqR3BhM1Q1MXdaR0ZBRWpJVUozcDA1MF9QTUV5YXItNmE2VTJiM2Z1ajFsOGhER2hSVk5hcUlRRGRnc0JMTGlOV2ZLZlpLemdTTXIyYllGd2FLc3pPbWVPYjQ4T1NHVUh3aGxJSFBWMUhB?oc=5",
-      "published": "Sun, 13 Dec 2026 18:02:50 GMT",
-      "description": "Seasonal Administrative Assistant &nbsp;&nbsp; cbh.wd12.myworkdayjobs.com",
-      "source": "cbh.wd12.myworkdayjobs.com",
-      "match_score": 65,
-      "cv": "business_computer_cv",
-      "query": "site:myworkdayjobs.com \"administrative assistant\" remote"
-    },
-    {
-      "title": "Seasonal Administrative Assistant - Assembly - cbh.wd12.myworkdayjobs.com",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRlRzYkRRRWZSdWZDSktSR1ZxLS1mZWlmaEU4Vkw4TU1RNTNtb2p6S09GcG9BblRSWW95YVlYVGxBWkNXNUNNcV9veHhLUW1pVEVQNDBGVzNLNDN5Y1dSUnM0MDFVOWhsRFNrUi00aC02QlpQdml0LU0xZHk2X2x5Y0hLandodWNocGdpNmkxb2ZSMW54enJJTkVTbmEzNktWZEwwR2JzR1FsVG5tdk5SblVzQ1k?oc=5",
-      "published": "Sun, 13 Dec 2026 12:03:41 GMT",
-      "description": "Seasonal Administrative Assistant - Assembly &nbsp;&nbsp; cbh.wd12.myworkdayjobs.com",
-      "source": "cbh.wd12.myworkdayjobs.com",
-      "match_score": 65,
-      "cv": "business_computer_cv",
-      "query": "site:myworkdayjobs.com \"administrative assistant\" remote"
-    },
-    {
-      "title": "We're Hiring! Pakistan & Bangladesh! 🇵🇰🇧🇩 We're looking for creative talents to join our growing remote team! 💼 *Senior Multimedia Creative Designer* 💼 *Senior Graphic Designer* 🌍 *Remote Work | Urdu & Bengali Speakers Preferred* ⭐ iGaming Industry - LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTGJwcEFFU1puaS1DRjZWbmdwclFkU0drNFFHWHJ5YmpBUjZCLXp3U05rN2lFMVh3VFVxVUpTMmFkVjlST1lFUWJzMl9ZbzJRT3ZncV9HZ296d3BtVzFxQ3E2WTN6aXVtc3BBTTNlNlBOWVdkdmFGUTcyX3hDRUNhcDF5TDlZdktZbVVjUUNWZVlEQjZ2TzF0Y0pkNzZiSVNUNm1sUzVBR3BMalcweEhoTTFB?oc=5",
-      "published": "Sun, 13 Dec 2026 11:39:29 GMT",
-      "description": "We're Hiring! Pakistan & Bangladesh! 🇵🇰🇧🇩 We're looking for creative talents to join our growing remote team! 💼 *Senior Multimedia Creative Designer* 💼 *Senior Graphic Designer* 🌍 *Remote Work | Urdu & Bengali Speakers Preferred* ⭐ iGaming Industry &nbsp;&nbsp; LinkedIn",
-      "source": "LinkedIn",
-      "match_score": 65,
-      "cv": "graphic_designer_cv",
-      "query": "site:linkedin.com/posts \"Creative Designer\" Pakistan (hiring OR vacancy OR \"send CV\" OR apply)"
+      "query": "site:rozee.pk \"Graphic Designer\" Pakistan"
     },
     {
       "title": "Billingual Graphic Designer - jll.wd1.myworkdayjobs.com",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQcENLa3lZUnZaZzhnRnhrOFh5UDdYVkFNOFcwWUVlaDZneVZlZFFIT2U0NlZvTUQtN3RXc2FsakJvWnFXcXJSUldBZ2toYXU4c2VLMXZudUp1Q2NaZmdlWGgtV2ZKQTZwaDlZdkZWU0VoQUNFdWdFakJtbmpDUnJnYTB0bEF5UlR3NnYwdFVJMi1oTHB4Ym81OEEzR2dRZTdXaU5QbE16b20wYTF3Vkk0QXZ1NzNsRUJCR3lpV2w2bGctSnR2TG5BNnZfNHNsNEk4OTZaYkREbk8?oc=5",
-      "published": "Sun, 13 Dec 2026 09:12:38 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRGNGOUwtRWJOeHVWOGg0MERGcS10LTBwVWJwM05VU3p3bE9fWWNHQThnX3Z5Ykt2YjVlSlhXcy0zclJOS3FwU0hNTUpGblFXc3o3cWVrMHBnODlaTExqalR2MWFvM0tDWDg0cGpOak52eU5IWmJVUWw3aWhEdUJtYXFQb2NIRlphNXpwTEk2VnFBdzZlTTZMUC1UdUVmU184Mmc?oc=5",
+      "published": "Sat, 12 Dec 2026 12:51:42 GMT",
       "description": "Billingual Graphic Designer &nbsp;&nbsp; jll.wd1.myworkdayjobs.com",
       "source": "jll.wd1.myworkdayjobs.com",
       "match_score": 65,
       "cv": "graphic_designer_cv",
-      "query": "site:myworkdayjobs.com \"graphic designer\" remote"
-    },
-    {
-      "title": "Administrative Assistant - sumitomopharma.wd5.myworkdayjobs.com",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaWdJSVc0c2t1WmE2REtvcXg2X3YzS2M5THIzLWNvR25OdUNrNmZXUElnU2JZOXFiTXIwTkk2SjZLOE1BdnFXN3hCT1M2ZmVkVkZuSHJYeldQX3Q0YjBWUmVSeDV6Qk1pQW00bDEzUFhsSVJoRFk5QzJMMlZ0Vy1CcV9SUDNjeDZlb3lmbU9zeFUtZ0Nha3RCNm5XSUhJdzFReFNR?oc=5",
-      "published": "Sun, 13 Dec 2026 00:06:15 GMT",
-      "description": "Administrative Assistant &nbsp;&nbsp; sumitomopharma.wd5.myworkdayjobs.com",
-      "source": "sumitomopharma.wd5.myworkdayjobs.com",
-      "match_score": 65,
-      "cv": "business_computer_cv",
-      "query": "site:myworkdayjobs.com \"administrative assistant\" remote"
-    },
-    {
-      "title": "Senior Administrative Assistant - seattleu.wd108.myworkdayjobs.com",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObmR1Ym9tbGpkNFRmclFJZlpFVlNiTGVhLUhIYmpHVzlLSVp3UWRUMGF3b1ZLTXZ1YnhkS2xOeFV4UHhvTmx6Y0dub3Z6ODZWelFrNGdzaXo5a0ZxLVZIemJ1R2poR3VqRDdqSVJkMms5SkJfY0o4bGlEeENkOF9XbnZSYVpxdjlsYlpKS1JsNDYtZ0tydFNBUTh1TEV4VWoxal8zT2NLWQ?oc=5",
-      "published": "Sun, 06 Dec 2026 21:55:31 GMT",
-      "description": "Senior Administrative Assistant &nbsp;&nbsp; seattleu.wd108.myworkdayjobs.com",
-      "source": "seattleu.wd108.myworkdayjobs.com",
-      "match_score": 65,
-      "cv": "business_computer_cv",
-      "query": "site:myworkdayjobs.com \"administrative assistant\" remote"
-    },
-    {
-      "title": "𝗝𝗼𝗯 𝗧𝗶𝘁𝗹𝗲: Graphic Designer 𝗖𝗼𝗺𝗽𝗮𝗻𝘆: Saylani IT 𝗟𝗼𝗰𝗮𝘁𝗶𝗼𝗻: Karachi, Pakistan 𝗥𝗲𝗾𝘂𝗶𝗿𝗲𝗺𝗲𝗻𝘁𝘀: • 1-2 years of design experience • Photoshop, Illustrator or Canva and portfolio required • Good working knowledge of ChatGPT and Claude Code 𝗥 - LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxOX25pU3RYWHJtZlk5NEhKX1QzVkp0UHhFQWF4amR3VmxoUnVEc2l1bEwzczZ4THBhUGxRVG84UUhqVXcyMVI0MHNUNUZuRDFVdXZMTkE0aV9UNk5YMHRKamd1MElJZEZRbFRIM25iaHVDRk9SSGJRTGxKS2hrai0ySGFST1RTQWFvWUFPUEdtZkJDWHpieTVBYUdDZWFnWldIa1p5QWtaQy1WV0R1SXBGWDJvcFR2TjRPaGpRQU1jZnVTVmRzcDVMaXByLTM0czBYNnc4dHByalJ1UTE1YWxXR2lGMkJ0M2p0MmhGLXZvc3dOMDhQYmRvaklMSGNYMnRIaE5KV3JFTy11LUxwLWJieU12LUpPQlpyM2lrbDZ6QTcyV2xSODRVcnlOV3lqbFdLaUJiT1BOTFdVSGdWR1FkNHN1d2xpUmNKSEpZbWloWkhpSzNVeGtpLTJydmhacTV1a0ZBbkRUV2JnQmxNMzlzWkMtMU1HRGkxMENxNHRhb1E2YXlwSWlFREhxRkdOVGxNektyNnh3?oc=5",
-      "published": "Sat, 19 Dec 2026 20:00:24 GMT",
-      "description": "𝗝𝗼𝗯 𝗧𝗶𝘁𝗹𝗲: Graphic Designer 𝗖𝗼𝗺𝗽𝗮𝗻𝘆: Saylani IT 𝗟𝗼𝗰𝗮𝘁𝗶𝗼𝗻: Karachi, Pakistan 𝗥𝗲𝗾𝘂𝗶𝗿𝗲𝗺𝗲𝗻𝘁𝘀: • 1-2 years of design experience • Photoshop, Illustrator or Canva and portfolio required • Good working knowledge of ChatGPT and Claude Code 𝗥 &nbsp;&nbsp; LinkedIn",
-      "source": "LinkedIn",
-      "match_score": 65,
-      "cv": "graphic_designer_cv",
-      "query": "site:linkedin.com/posts \"Graphic Designer\" Pakistan (hiring OR vacancy OR \"send CV\" OR apply)"
-    },
-    {
-      "title": "Assistant Graphic Designer, Creative Marketing - A&F Co. (Remote) - abercrombie.wd108.myworkdayjobs.com",
-      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNTUlfanFnRVNfalF1QzFoTlVXMDZWRlAxTVl1aGFEVVJDR2pDTnh0ZkZLdWw1RkhzN0JwZWJfYy1rUHdYa3J3Zy1GLU92QS1yVjFPclVOblI0N2plc2Y3WEJueW9wWFRzaUhHbTRoVzFUeDZtRGc2aGY1c1RYRUxHRnhiNTlTdG5JTC1FSnlUNTB6ZjAyTURFSklVc0hhUHkzVm9keE1Xb3Zrc1B0MVI1SzJFalU0eThub0RHZEpTVnhLNlhIa2E3QUZzbzFlNVpDeUpHSGExbmVoVXR6R0I0YS13Z3BweDhnc2QzTktZNGQyLXp6Q3czOWJqOVl2U21FQmZHc1IzcE9vcXJsQ1JwYnVXY0U?oc=5",
-      "published": "Sat, 19 Dec 2026 16:24:02 GMT",
-      "description": "Assistant Graphic Designer, Creative Marketing - A&F Co. (Remote) &nbsp;&nbsp; abercrombie.wd108.myworkdayjobs.com",
-      "source": "abercrombie.wd108.myworkdayjobs.com",
-      "match_score": 65,
-      "cv": "graphic_designer_cv",
-      "query": "site:myworkdayjobs.com \"graphic designer\" remote"
-    },
-    {
-      "title": "🎨 We're Hiring: Graphic Designer We're looking for a creative and passionate Graphic Designer to join our team! 📍 Job Type: Remote 💼 Experience: 1–3 Years Key Responsibilities: - Create eye-catching social media posts and graphics. - Design banners, flye - LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNlhpdEhSRERJY2RUZWJ5YWFNVWJ1OHFGUmk4Qk9kcms1T0kyLVl4QktyNUVQWWZZWkIzMUlTZGphVk9PUUV0VVh1TE9XUHYwcmV1MTZDbEdqUm9kdlRPbkRWY3RMaUFLQU41TEZZZ3haaUx5cExNTjhpU3VkeGNPcjRWTTA2M3RFMGctMEl0QVVvdVhwTC1qVGdZMDE5UEpLLURvcEhVMlVXR0NJTUl3TlgyeEpFQjh4elFSZHJIdTBWSXdRRFlRTUd4dWRxX01nYTRNVQ?oc=5",
-      "published": "Sat, 19 Dec 2026 12:00:15 GMT",
-      "description": "🎨 We're Hiring: Graphic Designer We're looking for a creative and passionate Graphic Designer to join our team! 📍 Job Type: Remote 💼 Experience: 1–3 Years Key Responsibilities: - Create eye-catching social media posts and graphics. - Design banners, flye &nbsp;&nbsp; LinkedIn",
-      "source": "LinkedIn",
-      "match_score": 65,
-      "cv": "graphic_designer_cv",
-      "query": "site:linkedin.com/posts \"Graphic Designer\" Pakistan (hiring OR vacancy OR \"send CV\" OR apply)"
-    },
-    {
-      "title": "Graphic Designer - Remote - tti.wd1.myworkdayjobs.com",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQXV6d1h2b01KUnJWTWdUVUZzcnZDQm1TWEJGa3k2amIzbHJnQjZKdkkybFZtWkdILTAtOVhrbnNiYkFqbkY4N3FqVFFYLVNPTTZldk5LVjgyZGQyYk9BbjBzMDNDd3dIUTVIZ2s2aVdzdHVoWXZKV19LLW5nQ0hYRm5YOFRvR3RpUVFOTzJNOA?oc=5",
-      "published": "Sat, 19 Dec 2026 10:03:31 GMT",
-      "description": "Graphic Designer - Remote &nbsp;&nbsp; tti.wd1.myworkdayjobs.com",
-      "source": "tti.wd1.myworkdayjobs.com",
-      "match_score": 65,
-      "cv": "graphic_designer_cv",
-      "query": "site:myworkdayjobs.com \"graphic designer\" remote"
-    },
-    {
-      "title": "Sr. Administrative Assistant - jj.wd5.myworkdayjobs.com",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcXRSM0hNdXR1QXZ4VzR3WUFDVU11WVF5eWdMamdxVUo3UXF2YjdrM0dyeGg3a3BHQmVTR2Zvb1ZEaUFhM0d0OVo3cUhoZzMxN0FzSU90MHdGT05XR3dpU1RNZnlMZENIWmoweVpxb195VXdlSVdRU2lybndZY1EwOEZvNndxaHFLcHplVg?oc=5",
-      "published": "Sat, 19 Dec 2026 09:49:39 GMT",
-      "description": "Sr. Administrative Assistant &nbsp;&nbsp; jj.wd5.myworkdayjobs.com",
-      "source": "jj.wd5.myworkdayjobs.com",
-      "match_score": 65,
-      "cv": "business_computer_cv",
-      "query": "site:myworkdayjobs.com \"administrative assistant\" remote"
-    },
-    {
-      "title": "Hiring | Creative Designer Al-Fatah Shopping Malls invites applications for the position of Creative Designer. 📍 Location: Lahore, Pakistan 💼 Experience: 3+ Years Employment Type: Full-Time Interested candidates may share their CVs and portfolio at: 📩 Recr - LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOREVqUW1Bb3RreVNHdkxqRDNjQmFHZThJTE9OZ1ZUS0R2NlVQS3gtU21aTTQyRWxBUUNDZ1ItRnlGM1AyUGRYMTQ2RGtZMlpMWVIwMUhRcDBVOXBlYlRDU3RHVlVxbmlsUWZ1QWZVSnNvN2hlV0pmNHBRbktVY0Fqbk9NOWltV25zd1Z5dUF6U3NCTWgzOWVTak9XX1lhb2lLRlZjVlNNTmdDTlREVVBBVDdzNGc2dnRaVmhqRg?oc=5",
-      "published": "Sat, 19 Dec 2026 08:09:52 GMT",
-      "description": "Hiring | Creative Designer Al-Fatah Shopping Malls invites applications for the position of Creative Designer. 📍 Location: Lahore, Pakistan 💼 Experience: 3+ Years Employment Type: Full-Time Interested candidates may share their CVs and portfolio at: 📩 Recr &nbsp;&nbsp; LinkedIn",
-      "source": "LinkedIn",
-      "match_score": 65,
-      "cv": "graphic_designer_cv",
-      "query": "site:linkedin.com/posts \"Creative Designer\" Pakistan (hiring OR vacancy OR \"send CV\" OR apply)"
-    },
-    {
-      "title": "🎨 WE'RE HIRING: Intermediate Graphic Designer We're looking for a Graphic Designer to join our client's team, which is a DTC footwear brand. What We're Looking For: 3+ years of graphic design experience. Strong skills in typography, layout, and visual story - LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQR2FQMVFBWlZyN25FV3NvSDRiSWc3eGJTbFVaSlM1eVNYaUJ0SDMtTXFZZEs2dWNXb1puMEItWFFwTW85SU9fenBvN09aSTgwaEk0bndhLXNWZWFoemdSY05XcG9FZHFpUG9SQmw1VXVaTHdlSGx5Y1daMUdWTVRtNGU3aHU2aTh5ODEwVFhINFNKRzRPNzZsS0RJTkxVSm9fcldBdW1zZENYRU43MThORUJB?oc=5",
-      "published": "Sat, 19 Dec 2026 03:43:28 GMT",
-      "description": "🎨 WE'RE HIRING: Intermediate Graphic Designer We're looking for a Graphic Designer to join our client's team, which is a DTC footwear brand. What We're Looking For: 3+ years of graphic design experience. Strong skills in typography, layout, and visual story &nbsp;&nbsp; LinkedIn",
-      "source": "LinkedIn",
-      "match_score": 65,
-      "cv": "graphic_designer_cv",
-      "query": "site:linkedin.com/posts \"Graphic Designer\" Pakistan (hiring OR vacancy OR \"send CV\" OR apply)"
-    },
-    {
-      "title": "Sr. Administrative Assistant-Pediatrics - umiami.wd1.myworkdayjobs.com",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWkNWbl81QU1xN0g4UDBHN1ZzM3FwYVNERTVEZ0p5VFkwN3c3YzZSUWMzOHpYVVU1ZDVQTkVZem5tOF8tVnhmRDBDS1BjSmd5UE93N2ppN21FMWVaX3hrZHpKYUxuT2FQVFdWXzVocWgxU2F5Z1VTZ1ptZGppOXVsaUVCYUlYVVJ0YkFXZlFTWE4tMG9SWW9kdGZkVnFCUFFoNjhzbWVaWW9qQmY2bjlj?oc=5",
-      "published": "Sat, 19 Dec 2026 00:42:02 GMT",
-      "description": "Sr. Administrative Assistant-Pediatrics &nbsp;&nbsp; umiami.wd1.myworkdayjobs.com",
-      "source": "umiami.wd1.myworkdayjobs.com",
-      "match_score": 65,
-      "cv": "business_computer_cv",
-      "query": "site:myworkdayjobs.com \"administrative assistant\" remote"
-    },
-    {
-      "title": "Administrative Assistant - Full Time for Food and Nutrition Services - massgeneralbrigham.wd1.myworkdayjobs.com",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNMHM2NWZ0QlBPS2lRYVhtSlhaVk5QeXVfeGZIeEZRN2g2MWI4S3h5bWJNbTBWaUcxSHdzX29xRTRBLVdsOVRxa1NzSHdrX0prSHVrYktiSzJKamtoSHZfQ1J1Y3R1MlROa3RwLWl2R3lwdDZ3bkpvbjczdEpOTUVxbk5aZmc0bTRLWEhiWFhPcnJSZDdscENXYU5ITTE1MF9LT1hwcllQd0pNOWVRaEpYOHZoVUZpUTBjYVBuMklMOC13bVA2aTlwX3JMcXY2S2ozdkdEcnBxc24xN1MyR1pVeVYtQ29lZw?oc=5",
-      "published": "Sat, 12 Dec 2026 20:18:39 GMT",
-      "description": "Administrative Assistant - Full Time for Food and Nutrition Services &nbsp;&nbsp; massgeneralbrigham.wd1.myworkdayjobs.com",
-      "source": "massgeneralbrigham.wd1.myworkdayjobs.com",
-      "match_score": 65,
-      "cv": "business_computer_cv",
-      "query": "site:myworkdayjobs.com \"administrative assistant\" remote"
-    },
-    {
-      "title": "Child Care Administrative Assistant - brighthorizons.wd5.myworkdayjobs.com",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNHhVM3pMb2E5c296MGUyeWNyUjlWc3pDMzhWRjdsbnhkam9TeUpZUEk5TnNiSFNJYnQzZVJzTXoxdjBJZ2o5bDFfNEhrRlhHSS1VcmtkSDFyS0ZHdGpCSGNKSDJtcHowdTlLdTh2cHRzeE5FbUtCUWdBenVkTmhMMHM3d3NnLU1teXJsRmJQLU5Za2dVR3c2MlkzQXJjTGJwU2ZyTnJ2UW9uWWRRQnVxSUNVN2YtQnp4VWEtMUJ6QQ?oc=5",
-      "published": "Sat, 12 Dec 2026 04:25:34 GMT",
-      "description": "Child Care Administrative Assistant &nbsp;&nbsp; brighthorizons.wd5.myworkdayjobs.com",
-      "source": "brighthorizons.wd5.myworkdayjobs.com",
-      "match_score": 65,
-      "cv": "business_computer_cv",
-      "query": "site:myworkdayjobs.com \"administrative assistant\" remote"
+      "query": "site:myworkdayjobs.com \"graphic designer\" UK"
     },
     {
       "title": "Graphic Designer - cw.wd1.myworkdayjobs.com",
@@ -682,327 +52,57 @@
       "source": "cw.wd1.myworkdayjobs.com",
       "match_score": 65,
       "cv": "graphic_designer_cv",
-      "query": "site:myworkdayjobs.com \"graphic designer\" remote"
+      "query": "site:myworkdayjobs.com \"graphic designer\" UK"
     },
     {
-      "title": "Graphic Designer, Electronic Publishing Design Specialist II Job at State of Oregon - FlexJobs",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOXzhKc1F0VFMtNWItVW9RVDB4d0ZveXJEWU5hY0k5MDJrVTc0UjI5TGZmd2NZUnhjQ1pyYVoxZ3V5dnVLMXVlYU9PMzV0alVEWGN4Q0V2dmxObW1Sd2F6dXA4NTktOW1lOHp5WGZHZDdHdWFQVFlFSm5OTC1XVlNaNi11SFk3X3NpZEdKZ0x5cWtFU291VUFidmc5d3d3azJDT0ZFTDR6UUhMUm1mR0tlNjhEV1hmX2E0S1hLeDJtbXBpYnYzVUl2V284UWdlenQxM1ZxVEhfSkRyYVMtVmpLbkI3M1oweHlnY3Nn?oc=5",
-      "published": "Sat, 05 Dec 2026 17:42:21 GMT",
-      "description": "Graphic Designer, Electronic Publishing Design Specialist II Job at State of Oregon &nbsp;&nbsp; FlexJobs",
-      "source": "FlexJobs",
+      "title": "Senior Graphic Designer - ingrammicro.wd5.myworkdayjobs.com",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbGhQZ0VpVGpDYkF1T0VLdXlSME95Y3lsRl9oVWwteFhMamVELURrX29sb0pNZFl6V3NNWURzdFhDZ2w4ZS1MS2hlRm9pWkVyZVZEeXRPTndpN2tHdDFCb2Ftb1FfUXd5SE05ajkyT0ZzS3FDWWNkSWkxMkRyZ0htVkIxNjZTNFk2ZUhBM2tGQUIwUEt1NWJTMHZfVG1tWU4xeGVNRjc3Mm9FY245U0I2cUZHMGVUQXNYU3haMTBhSQ?oc=5",
+      "published": "Mon, 21 Dec 2026 08:24:06 GMT",
+      "description": "Senior Graphic Designer &nbsp;&nbsp; ingrammicro.wd5.myworkdayjobs.com",
+      "source": "ingrammicro.wd5.myworkdayjobs.com",
       "match_score": 65,
       "cv": "graphic_designer_cv",
-      "query": "site:flexjobs.com \"graphic designer\" remote"
+      "query": "site:myworkdayjobs.com \"graphic designer\" UK"
     },
     {
-      "title": "Administrative Assistant Job at IAT Insurance Group - FlexJobs",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOODA5RDNCeTJTSjlWM2I3eWZRNG1TYXlCY3ZvSkZrdlA3aEtrYzZXU3NFLTAxZFlqLU90SkFHbjU4ZWlNbVpwTVBqeTdFcU5qME5NVUhDVmRWVlRmNHBuQVdQSWJLRS1jQXBaSGFnMDQxMG9YNm5SSFRadlZqSGxTaGxUSmVNUS1tUnB2eTZlUXYzemk3a0JhTGg2RmFwR2lvREV4Z0JuZG1rd2xJaDV6Q2FFWUxMdmlidDBablQyMmZ0dw?oc=5",
-      "published": "Sat, 05 Dec 2026 08:00:00 GMT",
-      "description": "Administrative Assistant Job at IAT Insurance Group &nbsp;&nbsp; FlexJobs",
-      "source": "FlexJobs",
-      "match_score": 65,
-      "cv": "business_computer_cv",
-      "query": "site:flexjobs.com \"administrative assistant\" remote"
-    },
-    {
-      "title": "Unit Administrative Assistant - houstonmethodist.wd12.myworkdayjobs.com",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxON3Y4VFV1RXhoYTlKeTdyU2Q3SmVyamNfOEdCanJHaFFHc2prdTRDZ2EzamVQNUxPd21YZUtNRWEzLW40ZEp6b3c5dzFCNGJhZWhTTlhvYjhJQXlBOHhHMW9rUjU2UXFLQ2M0cWozdno4UFhKaHFRV3pHNnRnWWJLSkJsdDZRNXlvMmVkUE9SMk50VjlzejFNOWdlTnFpZ1JIdlE?oc=5",
-      "published": "Sat, 05 Dec 2026 00:48:57 GMT",
-      "description": "Unit Administrative Assistant &nbsp;&nbsp; houstonmethodist.wd12.myworkdayjobs.com",
-      "source": "houstonmethodist.wd12.myworkdayjobs.com",
-      "match_score": 65,
-      "cv": "business_computer_cv",
-      "query": "site:myworkdayjobs.com \"administrative assistant\" remote"
-    },
-    {
-      "title": "Administrative Assistant - Office Manager - psu.wd1.myworkdayjobs.com",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSkFZN3duUlZ2QXJpSnEzNUVYZWVhTDV1cGZjTDAxZEpYU3N3T2ZLX0hyRnEtMFJfSGVEV2dINmZxajYzVndSRzB5VnlGS1RSLWdQRHlZSlZoUHZZNUFYZldOa2o4S0NmRjM3SGdPbE9vUFN4Y3I2Ri1QLVFZbnhlNGUydE5RVF9CZVlTMWw1Rm8wdkpVNWdwWWx4WEx3aDVGTDVEeHhxQW1HRzA3aHJhUlV6RHZJVXhKN3hUT0lRdi12VkNnT2VJTFFR?oc=5",
-      "published": "Mon, 21 Dec 2026 19:34:07 GMT",
-      "description": "Administrative Assistant - Office Manager &nbsp;&nbsp; psu.wd1.myworkdayjobs.com",
-      "source": "psu.wd1.myworkdayjobs.com",
-      "match_score": 65,
-      "cv": "business_computer_cv",
-      "query": "site:myworkdayjobs.com \"administrative assistant\" remote"
-    },
-    {
-      "title": "Senior Executive Administrative Assistant Job at Stryker - FlexJobs",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNa1BodmN4REZmZlFTcDVQdzZXZ1hLWC1nNm44OXNTVjBYMlZnZzBPV1hCRGkwcGpTVFNjbm53VnA1MXVIc2dJNjUtSVI5cW5ZWm4wOFNrNkRkeFJteEdnaTh4eUFvSkREQU9zV3YzVHlVWmVadVJUcXo3ZlRhSUREYUZDUmZScDNjd0UxQkg1dTRxQTlTOUw2QS1CVTZvR0lKTlVpWGowODlpQUNGU2RnQTB3T3B4NEVCU21QR2MtM2dRVW8zemNjMQ?oc=5",
-      "published": "Mon, 21 Dec 2026 14:10:34 GMT",
-      "description": "Senior Executive Administrative Assistant Job at Stryker &nbsp;&nbsp; FlexJobs",
-      "source": "FlexJobs",
-      "match_score": 65,
-      "cv": "business_computer_cv",
-      "query": "site:flexjobs.com \"administrative assistant\" remote"
-    },
-    {
-      "title": "Urgently Hiring | Business Coordinator –Girly One of my Connection is looking for a fresh graduate Girly to join her team in Garden Town, Lahore. The role will primarily involve business coordination and managing corporate cycling club activities. Requirement - LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMzBYQlJQUEZEeDV4andoX3VwS2syZDRQeGp1ODRtSEhFLW85WDdLZnZ5V1FOeklSWDZxZm5lYVd1LWRydXFkV0YtUHV2WGEzU2VrRGRBY3Y3Q1NORnkxTEQ2d2s3dEVMUmNZTXJxbXF4SXpEdEZBV3JyQ1JrTTBlbDhVMFMwOUJzM1puVkFGV1RzOGxoamw1ZGk5Q3YzcnRCQVp1alNWSTltVk41RTFoLWdnanVMTG9oSXVpc1Fpbw?oc=5",
-      "published": "Mon, 21 Dec 2026 09:30:52 GMT",
-      "description": "Urgently Hiring | Business Coordinator –Girly One of my Connection is looking for a fresh graduate Girly to join her team in Garden Town, Lahore. The role will primarily involve business coordination and managing corporate cycling club activities. Requirement &nbsp;&nbsp; LinkedIn",
-      "source": "LinkedIn",
-      "match_score": 65,
-      "cv": "business_computer_cv",
-      "query": "site:linkedin.com/posts Pakistan hiring \"sales coordinator\" OR \"business coordinator\""
-    },
-    {
-      "title": "Lead Federal Graphic Designer Job at SuperbTech - FlexJobs",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSTdaOG5VUWZfaW0xLXFIdzUxTmJmTWQyVnhXRWZBMWpBQXR5dl9oMGg4YTVISDdVZDRFcUFNRGY1bEhUb3h5MlZYMDAtQU9FWlg4QmJHSE5jclNrdkRhV3lGM0NKSFFzRzJrbjk5QkZycDVEY3pKQmZQUjF5ZVJ5UGQxUjVGcW1rNzhaTmhjMkxSN003Z2JwSGc4YV9vOXhMYUc2SDFBYVc3emJhakIwa0Jxb0FIaFFYSTVVUA?oc=5",
-      "published": "Mon, 14 Dec 2026 23:50:52 GMT",
-      "description": "Lead Federal Graphic Designer Job at SuperbTech &nbsp;&nbsp; FlexJobs",
-      "source": "FlexJobs",
+      "title": "Graphic Designer Job, Lahore, Digital Pocket - Rozee.pk",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5NNEI4MkphX2g4SGk4UUI5amVub3JCQ2FyWm54YkdmQXhfM2ZZQ25XSFFtTEtqM2ZpTzNGZy1mQWxXbHhveWxua2hKcTZMR3NMNjM3SjVkNm43d19rai04NFl0SlRJWWphRlpMT05tZ1hZcGZEVzRvN2pEcmU?oc=5",
+      "published": "Mon, 14 Dec 2026 08:00:00 GMT",
+      "description": "Graphic Designer Job, Lahore, Digital Pocket &nbsp;&nbsp; Rozee.pk",
+      "source": "Rozee.pk",
       "match_score": 65,
       "cv": "graphic_designer_cv",
-      "query": "site:flexjobs.com \"graphic designer\" remote"
+      "query": "site:rozee.pk \"Graphic Designer\" Pakistan"
     },
     {
-      "title": "This is a job post i applied to and this is the assessment they sent via whatsapp :”) Also its due in 24 Hours. Wish me luck 😂 Assessment for the role of “Graphic Designer” CREATIVE AGENCY – COMPLETE BRAND IDENTITY TASK Project: Creative Agency Br - LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZTRDbEY0d1llWDZWM3NiOVFoZE5ZUzRuLUhZelpRNlFFYlZaREk5RVNENE5vVUV4UEhheW9tM2ExNmljblVBSzZMcGpjTm9iNlpzNlc1NXA4RjNZcGNaYWM2cEtOelpNSWtfZmFweVd4bE1wMW03V0lrZXNySThFTWtydUltb3UzQ2RSaXQyUDluQVZUSDEtdFBxem5IUDMtYV9UczdPanAzeVBBdHRsdXdWNVBXSXk1ZUE?oc=5",
-      "published": "Mon, 14 Dec 2026 16:33:27 GMT",
-      "description": "This is a job post i applied to and this is the assessment they sent via whatsapp :”) Also its due in 24 Hours. Wish me luck 😂 Assessment for the role of “Graphic Designer” CREATIVE AGENCY – COMPLETE BRAND IDENTITY TASK Project: Creative Agency Br &nbsp;&nbsp; LinkedIn",
-      "source": "LinkedIn",
+      "title": "Graphic Designer Job, Micro - Rozee.pk",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1DdVB5OWhpOUtzNjFYX1F0YzNscWF6Q0ZRT1Vkak9xdWZUVVdYY1kxQTZ5TXZQVWxKaWtnVG8ySGJmUENvN0dFMDRyUU5IQmlGT21Jd1VwaEZiaXJUWENHT093YXgtVHc?oc=5",
+      "published": "Mon, 14 Dec 2026 08:00:00 GMT",
+      "description": "Graphic Designer Job, Micro &nbsp;&nbsp; Rozee.pk",
+      "source": "Rozee.pk",
       "match_score": 65,
       "cv": "graphic_designer_cv",
-      "query": "site:linkedin.com/posts Pakistan hiring \"graphic designer\" email OR WhatsApp"
+      "query": "site:rozee.pk \"Graphic Designer\" Pakistan"
     },
     {
-      "title": "Administrative Assistant II - wisconsin.wd1.myworkdayjobs.com",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZmViUkxpNDBORkhZOUxiMzQ2OVVZZjJTOVU0bnc4amdLdW5id25SNE5LRG9vak52dUdib3NuUzgtMEtpc2gzdWVDNXE4aUQzSWIxc3RJRmwzdWpVZ3RqTFdYMzdCd2JTalplSkNwRTRPQnFyUnVGR3BSOEJlckgtOWNub2VfUmFHVl9lQUZyOFhrWnYwZjdxLWFuYUozTjhxQVZNcE45dWdrUQ?oc=5",
-      "published": "Mon, 14 Dec 2026 14:58:59 GMT",
-      "description": "Administrative Assistant II &nbsp;&nbsp; wisconsin.wd1.myworkdayjobs.com",
-      "source": "wisconsin.wd1.myworkdayjobs.com",
-      "match_score": 65,
-      "cv": "business_computer_cv",
-      "query": "site:myworkdayjobs.com \"administrative assistant\" remote"
-    },
-    {
-      "title": "We're Hiring | Join Global Bloom! Global Bloom is expanding, and we're looking for motivated and talented professionals to join our growing team. Current Openings 📍 On-site – Karachi Video Editor + Graphic Designer Social Media Executive 🌍 Remote Positi - LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRG53MTF1ODFqMGhXaXRDY1BUdF9iRjFsdmU5NGpMb09pd3NZMTRWZ3RxcUxiUThONG5rcjRDRW1FejR3bXpRcXRKamZzV09SOFpuVkpMNDZXczJkNFZoMm1OUDNMeTRvZVNpSk5VeVcwUjVVT0Ztdm8yREc4V1VyWEY0MDBJNTF6ck1MT041R0Z5QjgySnZEWWRXV3NpTllwQmxYSU9NLVFuYlVmMU9MWFNn?oc=5",
-      "published": "Mon, 14 Dec 2026 10:12:48 GMT",
-      "description": "We're Hiring | Join Global Bloom! Global Bloom is expanding, and we're looking for motivated and talented professionals to join our growing team. Current Openings 📍 On-site – Karachi Video Editor + Graphic Designer Social Media Executive 🌍 Remote Positi &nbsp;&nbsp; LinkedIn",
-      "source": "LinkedIn",
-      "match_score": 65,
-      "cv": "graphic_designer_cv",
-      "query": "site:linkedin.com/posts \"Graphic Designer\" Pakistan (hiring OR vacancy OR \"send CV\" OR apply)"
-    },
-    {
-      "title": "🚨 WE'RE HIRING! WALK-IN INTERVIEWS ARE HERE! 🎨 Are you creative, passionate about design, and ready to turn ideas into visuals? We're looking for a Graphic Designer Associate to join our team at Soft Enterprise! If you have a good design sense, creat - Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBwSm1Rc1R4RnU1YlFCM0xSZnpQTHhmVEI1RThiOV9aRE5YRmp1ZU45V1FQUVVTYjIyVVBwZjRNel9Ca1FJRDlrVXhPRzJTT2VSY1E?oc=5",
-      "published": "Mon, 14 Dec 2026 07:28:44 GMT",
-      "description": "🚨 WE'RE HIRING! WALK-IN INTERVIEWS ARE HERE! 🎨 Are you creative, passionate about design, and ready to turn ideas into visuals? We're looking for a Graphic Designer Associate to join our team at Soft Enterprise! If you have a good design sense, creat &nbsp;&nbsp; Instagram",
-      "source": "Instagram",
-      "match_score": 65,
-      "cv": "graphic_designer_cv",
-      "query": "site:instagram.com \"Graphic Designer\" Pakistan (hiring OR vacancy OR \"send CV\" OR WhatsApp)"
-    },
-    {
-      "title": "🚨 WE'RE HIRING! WALK-IN INTERVIEWS ARE HERE! 🎨 Are you creative, passionate about design, and ready to turn ideas into visuals? We're looking for a Graphic Designer Associate to join our team at Soft Enterprise! If you have a good design sense, creat - LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMi10UGlEa0RTeUNubHZLMEVyUjlVSEt3cWR3Tk1lczN0bXo4YTI3TTJndUJWcmRlcWZtQVljYmJTbHpfV1R6SElpb01LRE9FNlVlNTFsSkcwQkRDb01QekpJQldZbFFSWk9QdzVxNW9wUXI0UWFBYTFKa0hPNWlZM25Kc2ZVQ3loWEZGWkVqSEU3aVJYMmJKTVktNVFlci1ZeEpUd0F1cHE0S01nMkZ0dzc5Ni1QZ1NRblRPMHVR?oc=5",
-      "published": "Mon, 14 Dec 2026 07:01:36 GMT",
-      "description": "🚨 WE'RE HIRING! WALK-IN INTERVIEWS ARE HERE! 🎨 Are you creative, passionate about design, and ready to turn ideas into visuals? We're looking for a Graphic Designer Associate to join our team at Soft Enterprise! If you have a good design sense, creat &nbsp;&nbsp; LinkedIn",
-      "source": "LinkedIn",
-      "match_score": 65,
-      "cv": "graphic_designer_cv",
-      "query": "site:linkedin.com/posts \"Graphic Designer\" Pakistan (hiring OR vacancy OR \"send CV\" OR apply)"
-    },
-    {
-      "title": "Project Administrative Assistant - Modular - Data Center Job at Cupertino Electric, Inc. - FlexJobs",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQOGFPeHdSbkdRakdNODBhUF9CVEJfd0I5QTdydkNlLUFPN2hkRU1TLW9GR25IWHpGemJiQzBCZldHT2Y2M0tmbXJhRnE4V05jMmFreUFvVkRwMmlJMmZvZ0ZBWDRrQ1liZWZNV21ET085aGQxOWxWU2poV0IyUlMtQVJWU2o3UDFVRnVUMWlKSXZ3aEVQaGNZek5jVjhYR3FxZktJN1NVUDdYOF80bUE0ZHBGY005ekE3ZklBWlBIQWNsbGliTC1JankzWEN0U2cyOTJyZ2o5VkgtdXlPZkFNUXQ5WDYtdXM5ZEJB?oc=5",
+      "title": "Graphic Designer Job, Islamabad, Spark Solar Pvt Limited - Rozee.pk",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQY2o2alZrakZZWEFGQU1vaHlWR0FzNXl2ZTJ4ZjJWdVp1ZVY0Rm5Pc3dDRlJDSGhXel9UT1ZQRm83ZEw3aUhMRWlidFdsWWxzSXhFSkowbVVWTzdOX3k1NUZDUnpvMVBmOVN2R3Y5WHRBSjlscjhIZXNVOEpOdmJKTExRMA?oc=5",
       "published": "Mon, 07 Dec 2026 08:00:00 GMT",
-      "description": "Project Administrative Assistant - Modular - Data Center Job at Cupertino Electric, Inc. &nbsp;&nbsp; FlexJobs",
-      "source": "FlexJobs",
-      "match_score": 65,
-      "cv": "business_computer_cv",
-      "query": "site:flexjobs.com \"administrative assistant\" remote"
-    },
-    {
-      "title": "Administrative Assistant Associate - univofky.wd108.myworkdayjobs.com",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWXpVWHRFS0g0dWUwT3ZGTkhJaV8tMFdGX3RmdC0wem1RSGNlUTl1c3NjTEtqYVB6MTZxQ2VNMVgtQWNyWmNPOVV1aEQzdXR3ODRUU2VqZTN6VGtVSzFLb0xQUXd4Wm5WZ25QNmdqelVLREJ6akZNcW1reXIwaENPNjRxcUM0RkhDLUpvM0ZHS2J0VEZOdjVhX3dHNnN6dzQzb1JyVg?oc=5",
-      "published": "Mon, 07 Dec 2026 07:04:59 GMT",
-      "description": "Administrative Assistant Associate &nbsp;&nbsp; univofky.wd108.myworkdayjobs.com",
-      "source": "univofky.wd108.myworkdayjobs.com",
-      "match_score": 65,
-      "cv": "business_computer_cv",
-      "query": "site:myworkdayjobs.com \"administrative assistant\" remote"
-    },
-    {
-      "title": "Data Entry Associate Job at Conduent - FlexJobs",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVU8zRVowekliZFBFZFBMMUNPa1VVUVk0OXV1R3BWVS1MQkdvbFUzaVV1NWVYX0Zzc0lSRXgtN1ZWX2Z5OGQ1NjRlT0NZcGk3REMzTXM1bG9CLUVzTWM5UWtwZkF5TFd4ZHpVUUNpQ05DNXFkMktnT1M3TTJVRWtTTHZzSmI5NmUxNkdXSDlZaHM4YXh5WE1TMVo2VHdnaFpTR2xsWHJ1Z25TR3FJNUE?oc=5",
-      "published": "Fri, 18 Dec 2026 21:57:52 GMT",
-      "description": "Data Entry Associate Job at Conduent &nbsp;&nbsp; FlexJobs",
-      "source": "FlexJobs",
-      "match_score": 65,
-      "cv": "business_computer_cv",
-      "query": "site:flexjobs.com \"data entry\" remote"
-    },
-    {
-      "title": "Provider Enrollment Administrative Assistant Job at Labcorp - FlexJobs",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZ0d5aFJiYVhBMDIzQVdEYzgybFJOa3hMWU1JZk9IX0lmSDJ4bWpOMjdnNnlncWlwcDY5Z0FuN1B0ZDI5dVQyWVdTMlZSLXhQX0gtcnM0QnZzbVQ3VzZYbTh6eHZqNDhuWWhKN1lhUlhZV1lYb0dZSDIwUG1OZ3o1RUw3WHFMRXBLMy1LMFNyVlpJSW9PTEdOWm5hZXlkdTQ4c2VXSXR6SUdReExlU0dLanFiNTBsRFZBRXZ5SjFBSFNWMXQza2xvcHR5WEE?oc=5",
-      "published": "Fri, 18 Dec 2026 21:57:51 GMT",
-      "description": "Provider Enrollment Administrative Assistant Job at Labcorp &nbsp;&nbsp; FlexJobs",
-      "source": "FlexJobs",
-      "match_score": 65,
-      "cv": "business_computer_cv",
-      "query": "site:flexjobs.com \"administrative assistant\" remote"
-    },
-    {
-      "title": "Administrative Assistant - warnerbros.wd5.myworkdayjobs.com",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeDRuWlREeFlkSE5VLXc2WGlQYmRrdlhFWXQ2emttak91UnBfU2NNelVwSDZiNFZrNDJxUE95UXVkdXVGamlWc3BxUWRicld5cVRDalctOS1CWkF2OHV6YklVMzYtSlZuSEJmYmFfUXk4RDBJbjVVUnBiRnZIQVRIbVZLSzNKZjhPMVBKRXRLM1JyVWZn?oc=5",
-      "published": "Fri, 18 Dec 2026 21:34:03 GMT",
-      "description": "Administrative Assistant &nbsp;&nbsp; warnerbros.wd5.myworkdayjobs.com",
-      "source": "warnerbros.wd5.myworkdayjobs.com",
-      "match_score": 65,
-      "cv": "business_computer_cv",
-      "query": "site:myworkdayjobs.com \"administrative assistant\" remote"
-    },
-    {
-      "title": "Administrative Assistant - Process Trainee - ameriprise.wd5.myworkdayjobs.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOV3hTYmFQLTVFSWFHemlvZHV4LXg0ZVhaU2VtZjNWaml2cWtJSmdSZWNQUlJ4b3hQanVRVmpWX2dfdVJiY182MWkwcG9VNkNPWVloTkdXMDJYcXpodHFRUFhZYVBaejZSMjhwa2h5QWFEMFdhRUpyYXZfM1M0QzJ2RU5ucWhNNDF5U1N2WXlsUEUwR3ZIMk5pcFFVTDBYMzZ0Zm5sVkFmaE5WbHIyNmxUWGx1RQ?oc=5",
-      "published": "Fri, 18 Dec 2026 15:39:38 GMT",
-      "description": "Administrative Assistant - Process Trainee &nbsp;&nbsp; ameriprise.wd5.myworkdayjobs.com",
-      "source": "ameriprise.wd5.myworkdayjobs.com",
-      "match_score": 65,
-      "cv": "business_computer_cv",
-      "query": "site:myworkdayjobs.com \"administrative assistant\" remote"
-    },
-    {
-      "title": "Clinic Administrative Assistant - freseniusmedicalcare.wd3.myworkdayjobs.com",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWnNhUHd1T2g3S3ZPREl0a2w2NTNwbkYtbVI0YUJTRThPSmg2U3pxLVNBWmd6RnBBUFZJVnlncEd3bUZ4clVaMUJRSDk1aVV6SUJrUEpGYWstV211clF6ZDJOMFZ6dzFKSnh2c2pDc21IcUtqMS1TZ0U5Sk9fZVM1c2RzRVNBWmItbUpmX1hGNlk3bXpvRmpmdnp0MUx1NTJwX093eWRWVnBaVFp1a3IzQVg1enRoMzdUVXMzdkJkaw?oc=5",
-      "published": "Fri, 18 Dec 2026 15:29:06 GMT",
-      "description": "Clinic Administrative Assistant &nbsp;&nbsp; freseniusmedicalcare.wd3.myworkdayjobs.com",
-      "source": "freseniusmedicalcare.wd3.myworkdayjobs.com",
-      "match_score": 65,
-      "cv": "business_computer_cv",
-      "query": "site:myworkdayjobs.com \"administrative assistant\" remote"
-    },
-    {
-      "title": "Administrative Assistant, Policy & Advocacy and Marketing & Mobilization - theirc.wd1.myworkdayjobs.com",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPbWF0bFBISWJObDdCSHF5cS1WTy1yRzQ0ZXh6dWh6VzVGUTNaNk5Bd2RtVXM5Tm5nVldycDFJdm5KeVhEOFV5NU9nZHB6QmZFX2RXNWhjemc3T0E0ajkxMF9XcUgzYzRKWGNla1d4ZDhPam9maDNDUmZIcVItZTlrQXhZUUR1clUyY0lpZXFyVkhrbVZxaWZheWprOVgtaUJEWHNzMTh1S0ZDWGNBTHhQNUVzMEpOYXhrT0VLcmJGczBRZ0Z3Y29pWGFqcnRBSjRoa3RBdEdkbHE0WnBTYkFaUg?oc=5",
-      "published": "Fri, 18 Dec 2026 09:57:46 GMT",
-      "description": "Administrative Assistant, Policy & Advocacy and Marketing & Mobilization &nbsp;&nbsp; theirc.wd1.myworkdayjobs.com",
-      "source": "theirc.wd1.myworkdayjobs.com",
-      "match_score": 65,
-      "cv": "business_computer_cv",
-      "query": "site:myworkdayjobs.com \"administrative assistant\" remote"
-    },
-    {
-      "title": "FAQs About Graphic Designer Jobs at PETA - People for the Ethical Treatment of Animals - FlexJobs",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZ3l6SEo1LW9tOVo3MkhQQnNNZ0VHdTk3S3NtZHBwMXlyZ2Fqa2dXcVFYbjVuS0h6YTN5N1lpeVM4RmVEZUlFSFROMHk4azN3YTAtMVpwb3gybzlKdW1Ic3MzdElBbHBSMDJsN2JMRzNhbE1vY1Nvd3NDOWJFTTlyZ014ODI2MTFDeEtmQUNwVE9UZ2pzVnVOWFdHUmdTTFp2emRhYXlLUXdQRWUzTW14S3pzWEFzVTFjWEVHMlNQVlh6MWVDX01pdjEycjY0UER5RWlDdmNSNkpTX01ISXc?oc=5",
-      "published": "Fri, 18 Dec 2026 08:00:26 GMT",
-      "description": "FAQs About Graphic Designer Jobs at PETA - People for the Ethical Treatment of Animals &nbsp;&nbsp; FlexJobs",
-      "source": "FlexJobs",
+      "description": "Graphic Designer Job, Islamabad, Spark Solar Pvt Limited &nbsp;&nbsp; Rozee.pk",
+      "source": "Rozee.pk",
       "match_score": 65,
       "cv": "graphic_designer_cv",
-      "query": "site:flexjobs.com \"graphic designer\" remote"
+      "query": "site:rozee.pk \"Graphic Designer\" Pakistan"
     },
     {
-      "title": "Graphic Designer Job at Hilb Group - FlexJobs",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZzVOdGk4NzFIblgwY0hzSHE0N2FsaXZYanFyYjBZNzg3RnJjYmtnNEs0ZzJlMHNYZzVIeDRCT3dSUVJySElLQmcteGxNUUMzcnNLN2djUVNUaWJGMTFJNjc2R0hnWjNHaWZCVk55SGZxMTBJc0JjYzRwemI2RHJ5SGVkNk8yRDR5RFlwRW5qVnVLLUJwZl9ia3prakVvaUljdnZqMlliWHRWakU?oc=5",
-      "published": "Fri, 18 Dec 2026 07:15:23 GMT",
-      "description": "Graphic Designer Job at Hilb Group &nbsp;&nbsp; FlexJobs",
-      "source": "FlexJobs",
+      "title": "Digital Graphic / Creative Designer Job, Kharian, RemitRio - Rozee.pk",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPY1NZYVBJcFpCQWtfc2x3REJnV0tuRDJSYllqMVVwSzVPanNSejB4TFVTLTFrbHhsZXV2Z0Z1cl9Fd0txUHhYV3hnQ2Q5bkZhdHJLdTRIeGExSVVNNTlkMjMtN3UwUXNtdzJuYU5FYU1QUmlQdUtfdC1XVl9CeVh0UDBtX203VjV4VUNYcl9oVEVPVkg3dXNRWEpETDhRbGtTOTBvbl9wNE5TVjBFQlg3bGJMcFUwbll1RkQ2amt0VE51VjhxOFV2cktfX3ktM3lkQTF5RVBwU3lGS2ItTTk0NlFmUGphQy03d1M0c1lLSlJHWmJScFdnYUNSX2ZZRXdVODNoZnMtQWp6MlE?oc=5",
+      "published": "Fri, 18 Dec 2026 10:29:42 GMT",
+      "description": "Digital Graphic / Creative Designer Job, Kharian, RemitRio &nbsp;&nbsp; Rozee.pk",
+      "source": "Rozee.pk",
       "match_score": 65,
       "cv": "graphic_designer_cv",
-      "query": "site:flexjobs.com \"graphic designer\" remote"
-    },
-    {
-      "title": "Jobgether - Senior Graphic Designer - Lever",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5DSGlmS25uYUtKZEtaQ3k1bmpGM2VNM1ZaMm9oZlZ4RFVRNHVzbFlRVTAxU2NiX1hLMk5zdnVyaWNfcVJvdTM4djF0ZHFyX2tXT0QyOE1DQkRabldFMHJ6TDh2QW9DdHRTdHc1cVhqU3V1bF95dnRR?oc=5",
-      "published": "Fri, 18 Dec 2026 06:01:34 GMT",
-      "description": "Jobgether - Senior Graphic Designer &nbsp;&nbsp; Lever",
-      "source": "Lever",
-      "match_score": 65,
-      "cv": "graphic_designer_cv",
-      "query": "site:jobs.lever.co \"graphic designer\" remote"
-    },
-    {
-      "title": "#HIRING | 3D Motion Graphic Designer Talentive HR is looking for a creative 3D Motion Graphic Designer with strong SaaS/Tech experience to create engaging product animations, launch videos, social media content, and more. 🎯 Looking For: 2+ years of rel - LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcWthdTY0RjZZZnlkV1BKbUFySnVGTUpZVGRWVVAyWGg3RmhoanBhbWlsVGM1T2l5OTZqcVZxU1hyZTVhWmFCc1BJYWp5RExwNFpta0tBcDRaNVE2ZWs4MURMcEtGYTcxcGdfUmMtd0ZTVGJNQkdyRVhuX2xLNXJleWwtV3JkYWhMV2lCbG1YNA?oc=5",
-      "published": "Fri, 18 Dec 2026 05:46:44 GMT",
-      "description": "#HIRING | 3D Motion Graphic Designer Talentive HR is looking for a creative 3D Motion Graphic Designer with strong SaaS/Tech experience to create engaging product animations, launch videos, social media content, and more. 🎯 Looking For: 2+ years of rel &nbsp;&nbsp; LinkedIn",
-      "source": "LinkedIn",
-      "match_score": 65,
-      "cv": "graphic_designer_cv",
-      "query": "site:linkedin.com/posts \"Graphic Designer\" Pakistan (hiring OR vacancy OR \"send CV\" OR apply)"
-    },
-    {
-      "title": "Drug Rebate Data Entry Clerk Job at Gainwell Technologies - FlexJobs",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTFBCOVlXVk12bnFXU2ZLMU5ITHNZYjJHSWdURW84QjdBTzFjNXFlNHVUTTBySmM3b3dTcl9MUHJLMFExNUxFbnN0a3d1Nm16WVcxRFZxRmFqZktHWFNWY3Rsd0xMU2dPM3RnVHhNSzhtdGN5NENLeWN5VEhZN1lKRFFNMktrUHRQVnZDSTVMb25DbEE0QnFGSTcwc25yc195U1hOSUdJRVNGN0ZQYXBIajZxZ3pIc0NmcWw4MWR0Z3J4MkdtdlpRWW5B?oc=5",
-      "published": "Fri, 11 Dec 2026 21:38:57 GMT",
-      "description": "Drug Rebate Data Entry Clerk Job at Gainwell Technologies &nbsp;&nbsp; FlexJobs",
-      "source": "FlexJobs",
-      "match_score": 65,
-      "cv": "business_computer_cv",
-      "query": "site:flexjobs.com \"data entry\" remote"
-    },
-    {
-      "title": "26-084.U1 - Executive Administrative Assistant - hec.wd5.myworkdayjobs.com",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdzA1NzR0Tnp4M0FCcUpLQ0xGTW5Da0NXeGJlWUl1M1dPQ09rdF9hTHpjUEtMdm90Q2ppNjcweHVFR2kxQmlickdjY0I1UkItN1FRTU5VZzBOSHRCZGl1dXRsaWZsM0w3S3RnVlhYbWloVDFsV1pobklxREk4ZHo2MmtjWmJCMFVxSzhveHdOSVdiVTliYlZTUFdqRXpRY2xaY2NDcEI3WmVkU3dDUWhqRkRoZUJocl8zR2dZamEwQzY?oc=5",
-      "published": "Fri, 11 Dec 2026 18:51:32 GMT",
-      "description": "26-084.U1 - Executive Administrative Assistant &nbsp;&nbsp; hec.wd5.myworkdayjobs.com",
-      "source": "hec.wd5.myworkdayjobs.com",
-      "match_score": 65,
-      "cv": "business_computer_cv",
-      "query": "site:myworkdayjobs.com \"administrative assistant\" remote"
-    },
-    {
-      "title": "We're Hiring | Graphic Designer Intern At Tomber, we believe great ideas deserve great execution. We're looking for a Graphic Designer Intern who can think creatively, communicate visually, and turn concepts into compelling designs. If you have an eye for de - LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ2dpZEhfeXNzVUk5YVE0OFhLMHE0MGZCVWJHakxDSzZXV3drdS1PM1B5eE9iU09YdVhPcXpDaDJwN3BmQk5RbW14eHZXcDYxY3BtRWtZRjdPU0JkTUpjSXdOU3JqZk9GRkF2U05jaktid0QtY1dtb2x6ejJBODA2QUxfc3gtWklrTVJfWGVkdEswdVNPVWEwbUpBS0wtaWlHdW5KTVMwTWYwcFpxYXc4?oc=5",
-      "published": "Fri, 11 Dec 2026 17:52:26 GMT",
-      "description": "We're Hiring | Graphic Designer Intern At Tomber, we believe great ideas deserve great execution. We're looking for a Graphic Designer Intern who can think creatively, communicate visually, and turn concepts into compelling designs. If you have an eye for de &nbsp;&nbsp; LinkedIn",
-      "source": "LinkedIn",
-      "match_score": 65,
-      "cv": "graphic_designer_cv",
-      "query": "site:linkedin.com/posts \"Graphic Designer\" Pakistan (hiring OR vacancy OR \"send CV\" OR apply)"
-    },
-    {
-      "title": "Administrative Assistant, Legal - burlington.wd5.myworkdayjobs.com",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQb0tPWDJMV2JJa2hMQ2tBNDFlNUlUdjhZUjFESlc2amZiRXBqUzZILVJVOWp3MDhKUXNXbDZPOHBDVjd4YV9ucUp4RkRjSU15dDVtbC10Q2hhcVRKc2hYc3U1cnBWLXNBeFFTM2NldUR0UWR6SlNkMlN5ODlWN0pmVnRfcTN2OXl5SVE0SEx2eXVVT0lUbHlLMWV0Z3VvM3d6MU1ZRjZlOVRjbTJK?oc=5",
-      "published": "Fri, 11 Dec 2026 08:50:05 GMT",
-      "description": "Administrative Assistant, Legal &nbsp;&nbsp; burlington.wd5.myworkdayjobs.com",
-      "source": "burlington.wd5.myworkdayjobs.com",
-      "match_score": 65,
-      "cv": "business_computer_cv",
-      "query": "site:myworkdayjobs.com \"administrative assistant\" remote"
-    },
-    {
-      "title": "Senior Graphic Designer Job at Milliman - FlexJobs",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMFRneV83UUVFZFlmTGtfYkhpLURUOXZaRFVyYmJoRW94WjliNlBjU3R6dGlYYTJrNXZ3OF9LZDlvcFRkeVFSVlR0OG9rVERocmdzTWlmMG00V0czZzV2SzFvaF9vSDlRYk5NR0dpWE5MM1VTMHMwcnZFd0s2RjhfV3ZhSDZ1QzVMb1BYSkVEX1dFaENDbDBiU2NJZkhiMzhUb1hSb3Z1VEx2V1l5bTJ0cUp3?oc=5",
-      "published": "Fri, 11 Dec 2026 08:00:00 GMT",
-      "description": "Senior Graphic Designer Job at Milliman &nbsp;&nbsp; FlexJobs",
-      "source": "FlexJobs",
-      "match_score": 65,
-      "cv": "graphic_designer_cv",
-      "query": "site:flexjobs.com \"graphic designer\" remote"
-    },
-    {
-      "title": "Administrative Assistant Job at Recording Academy - FlexJobs",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMUwzQk9HNUdzeFp1SDExLW8wVDVJMk15S3ZMQVVmU3o1eFBIWVo1VjdpUjZhRGtPUVZQWjluSzlYWWc2OXZwNUE1Q1BDem42T0JEWkVMLW5RNjc0dDVTUXpsbWNuUkRna0VEQkZyRzJEU29IdHptUlFLNWxZc1ZKZ3BadGNuanRFdkJ3ZjBldHdEZnlRNlFMQmxSNl90cmRlNDFHbFlwSF9hZFZIdlplVC1IcFNLLWd2bFl6RU5VYw?oc=5",
-      "published": "Fri, 11 Dec 2026 08:00:00 GMT",
-      "description": "Administrative Assistant Job at Recording Academy &nbsp;&nbsp; FlexJobs",
-      "source": "FlexJobs",
-      "match_score": 65,
-      "cv": "business_computer_cv",
-      "query": "site:flexjobs.com \"administrative assistant\" remote"
-    },
-    {
-      "title": "Jobgether - B2B Graphic Designer - Lever",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBjWlgxVUtFNjdUenFwMTI2S1ktZnJFdE9Cemo0TE9aUnFPRjhqYnhlVHRHa3hpR1RfYVZPYmNLVHdKREhneXp5R3ZLVFdxbmcwZnkzMTRjdnZmTFRrUWFwWmxKcFZmSndHbkhhZlFoYVQ0ODhDUGdz?oc=5",
-      "published": "Fri, 11 Dec 2026 03:58:48 GMT",
-      "description": "Jobgether - B2B Graphic Designer &nbsp;&nbsp; Lever",
-      "source": "Lever",
-      "match_score": 65,
-      "cv": "graphic_designer_cv",
-      "query": "site:jobs.lever.co \"graphic designer\" remote"
-    },
-    {
-      "title": "Administrative Assistant - Underwriting Operations & Accounts Receivable - bbinsurance.wd1.myworkdayjobs.com",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOVE9pYVNVdU1ELUpFUkZJalR4SDRBRnpIbFBWamVwNlBORGRfeFhvQXJJdFp3MEdsRWhHREo1VGtiSFhDYmhyMkYtNE1SbmJpcnFYX1h4YXlQaW84SkpZTEdLQjFiS3J0WUtzS0R0bV96VmM3dWdTRzk0ZHJpRS1xUVRNbWlJbXR2Y19nUkZOVWdlcTdOQmo3b0tyTWY5cExadVFUb2gtU1B2Rk1zXzVUTklIRnl0Z25EdVNhS3hWeFJmTEthUUpxOHh5eUc5T1RvbTcyeWJBaVdwYksyd1QwQjdDOEEta1lyYUF5TA?oc=5",
-      "published": "Fri, 11 Dec 2026 00:02:33 GMT",
-      "description": "Administrative Assistant - Underwriting Operations & Accounts Receivable &nbsp;&nbsp; bbinsurance.wd1.myworkdayjobs.com",
-      "source": "bbinsurance.wd1.myworkdayjobs.com",
-      "match_score": 65,
-      "cv": "business_computer_cv",
-      "query": "site:myworkdayjobs.com \"administrative assistant\" remote"
+      "query": "site:rozee.pk \"Graphic Designer\" Pakistan"
     },
     {
       "title": "Office Assistant — Meta job advertisement",
@@ -1044,7 +144,7 @@
     "remote_search": true
   },
   "meta_ad_library_search": {
-    "checked_at_utc": "2026-12-21T20:49:07.497096+00:00",
+    "checked_at_utc": "2026-12-22T03:05:01.946865+00:00",
     "queries_attempted": 36,
     "ad_cards_seen": 1,
     "matching_ads_added": 1,
