@@ -1,62 +1,13 @@
 {
-  "generated_at": "2026-12-25T19:33:00.965230+00:00",
+  "generated_at": "2026-12-25T23:40:46.968616+00:00",
   "recent_window_days": 20,
   "salary_preference_pkr": 70000,
   "company_size_policy": "Do not reject small, local, startup, newly established, or lesser-known employers merely because of company size. Also actively target established national companies and international multinationals.",
-  "jobs": [
-    {
-      "title": "Administrative Assistant | Team Georgia Careers",
-      "url": "https://www.bing.com/ck/a?!&&p=03e53a20365dcc1acfded21ee884195388c7668ed81858b2d33b4e4ec8db09f2JmltdHM9MTc5ODE1NjgwMA&ptn=3&ver=2&hsh=4&fclid=1784bfdd-2482-65d8-20a6-a7e7255d647e&u=a1aHR0cHM6Ly93d3cuY2FyZWVycy5nYS5nb3YvYWRtaW5pc3RyYXRpdmUtYXNzaXN0YW50&ntb=1",
-      "published": "",
-      "description": "The Georgia Department of Education is searching for an experienced Administrative Assistant to provide professional administrative … Read more",
-      "source": "Bing indexed web search",
-      "match_score": 65,
-      "cv": "business_computer_cv",
-      "query": "\"administrative assistant\" remote worldwide hiring after:2026-12-05",
-      "indexed_search": true,
-      "date_unverified": true,
-      "meta_ad_candidate": false,
-      "meta_paid_status": "unverified",
-      "discovered_contact_emails": [],
-      "email_application_invited": false
-    },
-    {
-      "title": "Administrative Assistant for Human Resources | Team Georgia Careers",
-      "url": "https://www.bing.com/ck/a?!&&p=322e73dbb77bc7ebc40b455fcf46f301fce4688f4b13f264df3a4aa04840145fJmltdHM9MTc5ODE1NjgwMA&ptn=3&ver=2&hsh=4&fclid=1784bfdd-2482-65d8-20a6-a7e7255d647e&u=a1aHR0cHM6Ly93d3cuY2FyZWVycy5nYS5nb3YvYWRtaW5pc3RyYXRpdmUtYXNzaXN0YW50LWh1bWFuLXJlc291cmNlcw&ntb=1",
-      "published": "",
-      "description": "The Administrative Assistant for Human Resources provides administrative and operational support to the Vice President for Human … Read more",
-      "source": "Bing indexed web search",
-      "match_score": 65,
-      "cv": "business_computer_cv",
-      "query": "\"administrative assistant\" remote worldwide hiring after:2026-12-05",
-      "indexed_search": true,
-      "date_unverified": true,
-      "meta_ad_candidate": false,
-      "meta_paid_status": "unverified",
-      "discovered_contact_emails": [],
-      "email_application_invited": false
-    },
-    {
-      "title": "Administrative Support 2 | Team Georgia Careers",
-      "url": "https://www.bing.com/ck/a?!&&p=0c425e33d78f54adff464149fd6452754280a04d4ba23e8c67f672091f35a2c4JmltdHM9MTc5ODE1NjgwMA&ptn=3&ver=2&hsh=4&fclid=1784bfdd-2482-65d8-20a6-a7e7255d647e&u=a1aHR0cHM6Ly9jYXJlZXJzLmdhLmdvdi9hZG1pbmlzdHJhdGl2ZS1zdXBwb3J0LTI&ntb=1",
-      "published": "",
-      "description": "Georgia State Government is a large enterprise, composed of various agencies and entities with a common goal to improve the lives … Read more",
-      "source": "Bing indexed web search",
-      "match_score": 60,
-      "cv": "business_computer_cv",
-      "query": "\"administrative assistant\" remote worldwide hiring after:2026-12-05",
-      "indexed_search": true,
-      "date_unverified": true,
-      "meta_ad_candidate": false,
-      "meta_paid_status": "unverified",
-      "discovered_contact_emails": [],
-      "email_application_invited": false
-    }
-  ],
+  "jobs": [],
   "public_web_search": {
     "provider": "bing",
     "queries_attempted": 118,
-    "added_this_run": 3,
+    "added_this_run": 0,
     "failures": 0,
     "source_specific_boards": [
       "Indeed",
@@ -73,7 +24,7 @@
     "remote_search": true
   },
   "meta_ad_library_search": {
-    "checked_at_utc": "2026-12-25T19:37:13.948755+00:00",
+    "checked_at_utc": "2026-12-25T23:45:11.312197+00:00",
     "queries_attempted": 36,
     "ad_cards_seen": 3,
     "matching_ads_added": 0,
