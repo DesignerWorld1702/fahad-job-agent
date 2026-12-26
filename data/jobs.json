@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T23:40:46.968616+00:00",
+  "generated_at": "2026-12-26T04:23:43.559378+00:00",
   "recent_window_days": 20,
   "salary_preference_pkr": 70000,
   "company_size_policy": "Do not reject small, local, startup, newly established, or lesser-known employers merely because of company size. Also actively target established national companies and international multinationals.",
@@ -24,9 +24,9 @@
     "remote_search": true
   },
   "meta_ad_library_search": {
-    "checked_at_utc": "2026-12-25T23:45:11.312197+00:00",
+    "checked_at_utc": "2026-12-26T04:27:58.555118+00:00",
     "queries_attempted": 36,
-    "ad_cards_seen": 3,
+    "ad_cards_seen": 0,
     "matching_ads_added": 0,
     "failures": 0,
     "login_or_access_blocks": 0,
