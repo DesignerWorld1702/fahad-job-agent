@@ -1,30 +1,9 @@
 {
-  "generated_at": "2026-12-28T15:28:47.300310+00:00",
+  "generated_at": "2026-12-29T00:26:03.731131+00:00",
   "recent_window_days": 20,
   "salary_preference_pkr": 70000,
   "company_size_policy": "Do not reject small, local, startup, newly established, or lesser-known employers merely because of company size. Also actively target established national companies and international multinationals.",
-  "jobs": [
-    {
-      "title": "Sales Coordinator Job, Gujranwala, Gujranwala Incubation Center - Rozee.pk",
-      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQaGlnYzhqQXk0YUs5MllhdlJMVDk0YlJzOVFDdjJ0WXNLQWRjdkJHdzFaSHFaM3FOSk9EMXd5WFJWTWRXZllxOHQ1amRZSjl1NkR2bDNLamduMFg5LU1UX05Dc3VxSnBtZ1Q0NFhpUkNVMDU0R0QtUWlJZnhPV3UyT1RhWVpmeVdIZnpYV1U2U0RhVXJOTENjQ19PMkZrTk81aDRaY3VfZHA1TXdYWHRqeVp6TVA3ZjRQT2k0QVJwUlV4V0dPT1lsSmFfYnNiUjRqMUFSX0dVbXI1TldRcjlCNlIxTUs5dElqTm1GekllYzdOOHh3WmRHdFUwS0hvMWQybWFib2lRWWctVVRkS1gtelV1bEhPbHJUX1pXZ1BUWQ?oc=5",
-      "published": "Thu, 24 Dec 2026 06:08:22 GMT",
-      "description": "Sales Coordinator Job, Gujranwala, Gujranwala Incubation Center &nbsp;&nbsp; Rozee.pk",
-      "source": "Rozee.pk",
-      "match_score": 65,
-      "cv": "business_computer_cv",
-      "query": "site:rozee.pk \"Sales Coordinator\" \"Lahore\""
-    },
-    {
-      "title": "Graphic Designer Job, Faisalabad, Revolux Digital - Rozee.pk",
-      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQZ0ZhSzdHdy05dGlRN2cxMHFpVDkydHdldVV1OF9GeGt6RGxFOE1pcndWeUx1RzlDT2o2TlZFNzIyRjRERWhqby1nQnpCOGNxclNKSjFfdVZJYVBZQmZZWFVDOVd3WkMxTWNCc2VzNVlUTmxsSG5FYXdvNE5sY0JHZDd3aGROUGF1SzJiMzlvbnZPZW11YXUzV3JlRVlnTFpoM29zaDltdWFaYkprQkg4LWR6MGJNUkRPbUFmRld4S3YxWmptQkFaS1haa0tMRnhudzhiU0JQUUt1RkZBd3ppQ1VpQUladWhHUWJUVUxiV09oVWdQRW4waldVbnotMWpGYVNqdjI4N3BkbUVV?oc=5",
-      "published": "Thu, 10 Dec 2026 08:00:00 GMT",
-      "description": "Graphic Designer Job, Faisalabad, Revolux Digital &nbsp;&nbsp; Rozee.pk",
-      "source": "Rozee.pk",
-      "match_score": 65,
-      "cv": "graphic_designer_cv",
-      "query": "site:rozee.pk \"Graphic Designer\" \"Lahore\""
-    }
-  ],
+  "jobs": [],
   "public_web_search": {
     "provider": "bing",
     "queries_attempted": 118,
@@ -45,7 +24,7 @@
     "remote_search": true
   },
   "meta_ad_library_search": {
-    "checked_at_utc": "2026-12-28T15:33:13.442931+00:00",
+    "checked_at_utc": "2026-12-29T00:30:30.248544+00:00",
     "queries_attempted": 36,
     "ad_cards_seen": 0,
     "matching_ads_added": 0,
