@@ -1,6 +1,6 @@
 # Fahad Job Agent Report
 
-Generated matches: **1**
+Generated matches: **0**
 
 Active Meta Ad Library matches: **0** (these are active ad-library results, not merely Google/Bing indexed mentions).
 
@@ -27,4 +27,3 @@ Confirmed email applications: **26**; confirmed web-form applications: **0**.
 
 | Score | CV | Mode | Web status | Job | Source | Hiring email | Contacts | WhatsApp | Application |
 |---:|---|---|---|---|---|---|---|---|
-| 65 | business_computer_cv | WEB_APPLICATION | not_checked | Administrative Assistant | Global South Opportunities | — |  | — | [Open application](https://news.google.com/rss/articles/CBMicEFVX3lxTE1JdzFXSW9wMEFCSkhpZ1lUM0lRYlE3ai1fMEgxbXhyc3dhZ3RIUlNoeUpnVkxuck1pZzYxMU1Kb2huaUZKWFJhSTJvS3RRekxIN0hZZ0xSSVBiNnZmbHVMSW5nTFlidWFLb3drbXA4VXk?oc=5) |
