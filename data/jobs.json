@@ -1,9 +1,20 @@
 {
-  "generated_at": "2026-12-30T04:45:16.003556+00:00",
+  "generated_at": "2026-12-30T13:36:33.560206+00:00",
   "recent_window_days": 20,
   "salary_preference_pkr": 70000,
   "company_size_policy": "Do not reject small, local, startup, newly established, or lesser-known employers merely because of company size. Also actively target established national companies and international multinationals.",
-  "jobs": [],
+  "jobs": [
+    {
+      "title": "European Institute of Peace Administrative Assistant Job 2027 in Belgium – Apply for an International NGO Position - Global South Opportunities",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1JdzFXSW9wMEFCSkhpZ1lUM0lRYlE3ai1fMEgxbXhyc3dhZ3RIUlNoeUpnVkxuck1pZzYxMU1Kb2huaUZKWFJhSTJvS3RRekxIN0hZZ0xSSVBiNnZmbHVMSW5nTFlidWFLb3drbXA4VXk?oc=5",
+      "published": "Fri, 18 Dec 2026 16:11:56 GMT",
+      "description": "European Institute of Peace Administrative Assistant Job 2027 in Belgium – Apply for an International NGO Position &nbsp;&nbsp; Global South Opportunities",
+      "source": "Global South Opportunities",
+      "match_score": 65,
+      "cv": "business_computer_cv",
+      "query": "\"Administrative Assistant\" \"Belgium\" (\"visa sponsorship\" OR \"visa sponsor\" OR relocation OR \"overseas applicants\")"
+    }
+  ],
   "public_web_search": {
     "provider": "bing",
     "queries_attempted": 118,
@@ -24,7 +35,7 @@
     "remote_search": true
   },
   "meta_ad_library_search": {
-    "checked_at_utc": "2026-12-30T04:49:24.484068+00:00",
+    "checked_at_utc": "2026-12-30T13:40:50.745069+00:00",
     "queries_attempted": 36,
     "ad_cards_seen": 0,
     "matching_ads_added": 0,
